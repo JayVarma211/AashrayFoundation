@@ -1,347 +1,278 @@
-/* ===== ABOUT PAGE ===== */
+/* =========================================================
+   About
+   ========================================================= */
+
 .page-about {
-  background: #eff3ff;
   overflow-x: hidden;
+  background: var(--paper);
 }
 
-/* ===== HERO ===== */
+/* Page header (below the kept banner) */
 .about-hero {
-  position: relative;
-  padding: 140px 24px 80px;
-  overflow: hidden;
-  background: #eff3ff;
-}
-
-.about-hero-shape {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(80px);
-  opacity: 0.3;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.about-hero-shape--1 {
-  top: 10%;
-  right: -80px;
-  width: 400px;
-  height: 400px;
-  background: #4a6fa5;
-}
-
-.about-hero-shape--2 {
-  bottom: 10%;
-  left: -80px;
-  width: 300px;
-  height: 300px;
-  background: #2e2c8a;
-  opacity: 0.15;
+  padding: clamp(40px, 5vw, 64px) 0 clamp(28px, 4vw, 40px);
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
 }
 
 .about-hero-content {
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  max-width: 720px;
-  margin: 0 auto;
+  max-width: 760px;
 }
 
 .about-hero-badge {
-  display: inline-block;
-  padding: 10px 24px;
-  border-radius: 9999px;
-  color: #2e2c8a;
-  font-weight: 700;
-  font-size: 13px;
-  margin-bottom: 24px;
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--space-3);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--indigo);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  box-shadow: none;
+}
+
+.about-hero-badge::before {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--sun);
 }
 
 .about-hero-content h1 {
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  font-size: 56px;
-  line-height: 1.1;
-  color: #2e2c8a;
-  margin-bottom: 20px;
-  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+  color: var(--indigo-ink);
+  font-size: var(--fs-h1);
 }
 
 .about-hero-content p {
-  font-family: "Work Sans", "Segoe UI", sans-serif;
-  font-size: 18px;
-  color: #464651;
-  line-height: 1.7;
-  max-width: 580px;
-  margin: 0 auto;
+  max-width: 58ch;
+  color: var(--text-mid);
+  font-size: var(--fs-lead);
+  line-height: 1.6;
 }
 
-/* ===== MISSION ===== */
-.about-mission {
-  padding: 60px 24px;
-}
-
-.about-mission-content {
-  text-align: center;
-  max-width: 800px;
-  margin: 0 auto;
-}
-
-.about-mission-content h2 {
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  font-size: 42px;
-  color: #2e2c8a;
-  margin-bottom: 20px;
-}
-
-.about-mission-content p {
-  font-size: 16px;
-  line-height: 1.9;
-  color: #464651;
-}
-
-/* ===== TEAM ===== */
-.about-team {
-  padding: 40px 24px 80px;
-}
-
-.about-team h2 {
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  font-size: 42px;
-  color: #2e2c8a;
-  text-align: center;
-  margin-bottom: 48px;
-}
-
-.about-team-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 28px;
-}
-
-.about-team-card {
-  border-radius: 25px;
-  padding: 32px 24px;
-  text-align: center;
-  box-shadow: 0 10px 30px rgba(63, 64, 149, 0.08);
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
-
-.about-team-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 50px rgba(63, 64, 149, 0.18);
-}
-
-.about-team-avatar {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  background: rgba(46, 44, 138, 0.08);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  font-size: 28px;
-  font-weight: 700;
-  color: #2e2c8a;
-  margin: 0 auto 20px;
-}
-
-.about-team-card h3 {
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  font-size: 18px;
-  color: #2e2c8a;
-  margin-bottom: 4px;
-}
-
-.about-team-role {
-  display: block;
-  font-size: 13px;
-  color: #4a6fa5;
-  font-weight: 600;
-  margin-bottom: 12px;
-}
-
-.about-team-card p {
-  font-size: 14px;
-  color: #464651;
-  line-height: 1.7;
-}
-
-/* ===== INTRO ===== */
+/* Intro */
 .about-intro {
-  padding: 40px 24px 60px;
+  padding: clamp(40px, 5vw, 64px) 0;
+  background: var(--surface);
 }
 
 .about-intro-content {
-  max-width: 800px;
-  margin: 0 auto;
-  text-align: center;
+  max-width: 660px;
 }
 
 .about-intro-content p {
-  font-size: 17px;
-  line-height: 1.8;
-  color: #464651;
-  margin-bottom: 20px;
+  color: var(--text-mid);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  text-align: left;
 }
 
-/* ===== SECTORS ===== */
+.about-intro-content p + p {
+  margin-top: 16px;
+}
+
+/* Seven pillars */
 .about-sectors {
-  padding: 100px 24px 80px;
-  background: rgba(255, 255, 255, 0.3);
+  padding: var(--section-y) 0;
+  background: var(--wash);
 }
 
 .about-sectors h2 {
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  font-size: 42px;
-  color: #2e2c8a;
-  text-align: center;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
+  color: var(--indigo-ink);
+  font-size: var(--fs-h2);
 }
 
 .about-sectors-subtitle {
-  text-align: center;
-  font-size: 16px;
-  color: #464651;
-  margin-bottom: 48px;
+  margin-bottom: 32px;
+  color: var(--muted);
+  font-size: var(--fs-body);
 }
 
 .about-sectors-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-  gap: 24px;
-  max-width: 900px;
-  margin: 0 auto;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
 }
 
 .about-sector-card {
-  padding: 32px 16px;
-  border-radius: 24px;
-  text-align: center;
-  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 16px;
+  border-radius: var(--r-md);
+  transition:
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
 }
 
 .about-sector-card:hover {
-  transform: translateY(-6px);
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-sm);
 }
 
 .about-sector-card .material-symbol {
-  font-size: 40px;
-  color: #2e2c8a;
-  margin-bottom: 16px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--wash);
+  color: var(--indigo);
+  font-size: 22px;
 }
 
 .about-sector-card h3 {
-  font-size: 14px;
-  color: #2e2c8a;
-  font-weight: 700;
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
-/* ===== MISSION & VISION ===== */
+/* Mission & vision */
 .about-mv {
-  padding: 80px 24px;
+  padding: var(--section-y) 0;
+  background: var(--surface);
 }
 
 .about-mv-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  max-width: 1000px;
-  margin: 0 auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
 }
 
 .about-mv-card {
-  padding: 48px;
-  border-radius: 40px;
+  padding: 36px;
+  border-radius: var(--r-lg);
 }
 
 .about-mv-card-offset {
-  transform: translateY(48px);
+  transform: none;
 }
 
 .about-mv-card h2 {
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  font-size: 32px;
-  margin-bottom: 24px;
+  margin-bottom: 14px;
   color: #fff;
+  font-size: 1.5rem;
 }
 
 .about-mv-card p {
-  font-size: 17px;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 0.9375rem;
   line-height: 1.7;
-  opacity: 0.9;
-  color: #fff;
 }
 
-/* ===== FOUNDER ===== */
+/* Founder */
 .about-founder {
-  padding: 60px 24px 100px;
+  padding: var(--section-y) 0;
+  background: var(--paper);
 }
 
 .about-founder-grid {
   display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 64px;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
   align-items: center;
-  max-width: 1000px;
-  margin: 0 auto;
-}
-
-.about-founder-image {
-  position: relative;
+  gap: clamp(32px, 5vw, 64px);
+  max-width: 1040px;
+  margin-inline: auto;
 }
 
 .about-founder-frame {
-  padding: 12px;
-  border-radius: 32px;
-  transform: rotate(-2deg);
-  transition: transform 0.5s ease;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  padding: 0;
+  border-radius: var(--r-lg);
+  transform: none;
+  background: var(--surface-soft);
 }
 
 .about-founder-frame:hover {
-  transform: rotate(0deg);
+  transform: none;
 }
 
 .about-founder-frame img {
   width: 100%;
-  height: 400px;
+  height: 100%;
   object-fit: cover;
-  border-radius: 24px;
-  display: block;
-}
-
-.about-founder-tag {
-  color: #4a6fa5;
-  font-weight: 700;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
-  margin-bottom: 12px;
-  display: inline-block;
+  object-position: center top;
+  border-radius: 0;
 }
 
 .about-founder-text h2 {
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  font-size: 38px;
-  color: #2e2c8a;
-  margin-bottom: 24px;
+  margin-bottom: 16px;
+  color: var(--indigo-ink);
+  font-size: var(--fs-h2);
 }
 
 .about-founder-text p {
-  font-size: 16px;
-  line-height: 1.8;
-  color: #464651;
-  margin-bottom: 20px;
+  color: var(--text-mid);
+  font-size: 0.9375rem;
+  line-height: 1.75;
 }
 
-/* ===== RESPONSIVE ===== */
-@media (max-width: 768px) {
-  .about-hero { padding: 120px 16px 60px; }
-  .about-hero-content h1 { font-size: 36px; }
-  .about-hero-content p { font-size: 15px; }
-  .about-mission-content h2,
-  .about-team h2 { font-size: 32px; }
-  .about-team { padding: 30px 16px 60px; }
-  .about-mission { padding: 40px 16px; }
+.about-founder-text .btn-primary-glass {
+  margin-top: 8px;
+}
+
+@media (max-width: 1024px) {
+  .about-sectors-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .about-mv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-founder-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-founder-frame {
+    max-width: 380px;
+    aspect-ratio: 4 / 4.5;
+  }
+}
+
+@media (max-width: 680px) {
+  .about-sectors-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .about-sector-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+  }
+
+  .about-sector-card .material-symbol {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  .about-sector-card h3 {
+    font-size: 0.9375rem;
+  }
+
+  .about-mv-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-sectors-grid {
+    grid-template-columns: 1fr;
+  }
 }

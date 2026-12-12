@@ -19,8 +19,6 @@ export default function Contact() {
         </picture>
       </section> */}
       <section className="contact-hero">
-        <div className="contact-hero-shape contact-hero-shape--1" />
-        <div className="contact-hero-shape contact-hero-shape--2" />
         <div className="section-container">
           <div className="contact-hero-content">
             <span className="contact-hero-badge glass">Get In Touch</span>
@@ -35,12 +33,11 @@ export default function Contact() {
         <div className="section-container">
           <div className="contact-grid">
             <div className="contact-info">
-              {/* <h2>Get in Touch</h2>
-              <p className="contact-info-desc">
-                Have a question, want to volunteer, or need more information?
-                We're here to help.
-              </p> */}
+              <div className="contact-info-header">
+                <h2>Contact details</h2>
+              </div>
 
+              <div className="contact-info-card">
               <div className="contact-info-item glass">
                 <div className="contact-info-icon">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -100,6 +97,7 @@ export default function Contact() {
                     <strong>IFSC:</strong> UTIB0004707
                   </p>
                 </div>
+              </div>
               </div>
             </div>
 

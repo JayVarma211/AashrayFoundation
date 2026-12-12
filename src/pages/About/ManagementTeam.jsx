@@ -47,7 +47,7 @@ function ManagementTeam() {
       {/* TEAM */}
       <section className="management-team">
         <div className="section-container">
-          <h2>Board of Trustees / Executive Committee</h2>
+          <h1>Board of Trustees / Executive Committee</h1>
           <p className="management-subtitle">
             The following individuals constitute the Board of Trustees and Executive Committee, entrusted with the governance, administration, strategic planning, and smooth functioning of the Trust.
           </p>
@@ -61,12 +61,13 @@ function ManagementTeam() {
                     <img
                       src={member.photo}
                       alt={stripPrefix(member.name)}
+                      loading="lazy"
                       onError={() => setImgError((prev) => ({ ...prev, [member.id]: true }))}
                     />
                   )}
                 </div>
                 <div className="management-card-info">
-                  <h3>{stripPrefix(member.name)}</h3>
+                  <h2>{stripPrefix(member.name)}</h2>
                   <span className="management-card-role">{member.role}</span>
                 </div>
               </div>

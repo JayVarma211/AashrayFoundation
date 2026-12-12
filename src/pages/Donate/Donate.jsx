@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import QrCode from "../../components/Common/QrCode";
 import "./Donate.css";
 
 const RAZORPAY_TEST_KEY = "rzp_live_T1vEMMkRqw3jrw";
@@ -51,7 +52,7 @@ const causes = [
     id: "education",
     label: "Education",
     icon: causeIcons.education,
-    color: "#4a6fa5",
+    color: "#2e2c8a",
     title: "Support Education for Every Child",
     description:
       "Your donation helps provide quality education, school supplies, and learning opportunities to underprivileged children. Every child deserves access to knowledge and the chance to build a brighter future.",
@@ -66,7 +67,7 @@ const causes = [
     id: "women",
     label: "Women Empowerment",
     icon: causeIcons.women,
-    color: "#e8485b",
+    color: "#2e2c8a",
     title: "Empower Women, Transform Lives",
     description:
       "Help us empower women with skills training, livelihood opportunities, and confidence to lead independent and dignified lives. Your support creates ripples of change that transform entire communities.",
@@ -81,7 +82,7 @@ const causes = [
     id: "food",
     label: "Food Kit",
     icon: causeIcons.food,
-    color: "#f59e0b",
+    color: "#2e2c8a",
     title: "Fight Hunger, Provide Nourishment",
     description:
       "Your contribution provides nutritious food kits to families struggling with hunger and food insecurity. No one should sleep hungry — together we can ensure every family has a meal.",
@@ -96,7 +97,7 @@ const causes = [
     id: "medical",
     label: "Medical",
     icon: causeIcons.medical,
-    color: "#10b981",
+    color: "#2e2c8a",
     title: "Save Lives with Critical Medical Care",
     description:
       "Support life-saving surgeries, medical treatments, and healthcare access for children and individuals who cannot afford care. Every heartbeat counts — your donation can save a life.",
@@ -111,7 +112,7 @@ const causes = [
     id: "oldage",
     label: "Old Age Home (Sahara)",
     icon: causeIcons.oldage,
-    color: "#8b5cf6",
+    color: "#2e2c8a",
     title: "Give Dignity to Our Elders",
     description:
       "Your donation helps provide care, companionship, food, and medical support to elderly individuals in old-age homes. Help us ensure our seniors live their golden years with dignity and respect.",
@@ -126,7 +127,7 @@ const causes = [
     id: "ashra",
     label: "Project Ashra",
     icon: causeIcons.ashra,
-    color: "#06b6d4",
+    color: "#2e2c8a",
     title: "Empower a Child Through Education",
     description:
       "Your donation supports Project Ashra — a haven of free education for underprivileged children. We provide shelter, school supplies, and a nurturing environment where every child gets the chance to learn, grow, and dream of a brighter future.",
@@ -153,6 +154,7 @@ export default function Donate() {
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
   const [submitted, setSubmitted] = useState(false);
   const [hoveredCause, setHoveredCause] = useState(null);
+  const customInputRef = useRef(null);
 
   const cause = causes.find((c) => c.id === activeTab);
 
@@ -163,6 +165,11 @@ export default function Donate() {
 
   const handleCustomChange = (e) => {
     setCustomAmount(e.target.value);
+    setSelectedAmount(null);
+  };
+
+  // Choosing the custom field clears any preset selection, even before typing.
+  const handleCustomFocus = () => {
     setSelectedAmount(null);
   };
 
@@ -213,7 +220,7 @@ export default function Donate() {
         cause: cause.label,
         message: form.message || "",
       },
-      theme: { color: "#4a6fa5" },
+      theme: { color: "#2e2c8a" },
       handler: function () {
         setSubmitted(true);
       },
@@ -277,6 +284,18 @@ export default function Donate() {
 
       <section className="donate-main">
         <div className="container">
+          <div className="donate-mobile-select">
+            <label htmlFor="donate-cause">Choose a cause</label>
+            <select
+              id="donate-cause"
+              value={activeTab}
+              onChange={(event) => setActiveTab(event.target.value)}
+            >
+              {causes.map((c) => (
+                <option key={c.id} value={c.id}>{c.label}</option>
+              ))}
+            </select>
+          </div>
           <div className="donate-tabs">
             {causes.map((c) => (
               <button
@@ -294,12 +313,11 @@ export default function Donate() {
 
           <div className="donate-content">
             <div className="donate-info">
-              <div className="donate-info-header" style={{ borderBottomColor: cause.color }}>
+              <div className="donate-info-header">
                 <div className="donate-info-icon" style={{ background: cause.color }}>
                   {cause.icon}
                 </div>
                 <div>
-                  <span className="donate-info-badge" style={{ background: cause.color }}>Support This Cause</span>
                   <h2>{cause.title}</h2>
                 </div>
               </div>
@@ -307,11 +325,13 @@ export default function Donate() {
               <p className="donate-info-desc">{cause.description}</p>
 
               <div className="donate-impact-list">
-                <h4>Your donation will help:</h4>
+                <h3>Your donation will help:</h3>
                 <ul>
                   {cause.impact.map((item, i) => (
                     <li key={i}>
-                      <span className="impact-emoji">{item.emoji}</span>
+                      <svg className="impact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
                       <span>{item.text}</span>
                     </li>
                   ))}
@@ -319,7 +339,7 @@ export default function Donate() {
               </div>
 
               <div className="donate-trust">
-                <h4>Donate with confidence:</h4>
+                <h3>Donate with confidence:</h3>
                 <div className="donate-trust-item">
                   <span className="material-symbol">verified</span>
                   <div className="donate-trust-text">
@@ -363,15 +383,21 @@ export default function Donate() {
                     <span className="donate-amount-desc">{amt.desc}</span>
                   </button>
                 ))}
-                <div className="donate-custom-amount">
+                <div
+                  className={`donate-custom-amount ${customAmount ? "active" : ""}`}
+                  onClick={() => customInputRef.current?.focus()}
+                >
                   <span className="donate-amount-value">Custom</span>
                   <div className="donate-custom-input-wrap">
                     <span className="donate-currency">₹</span>
                     <input
+                      ref={customInputRef}
                       type="number"
                       placeholder="Enter amount"
+                      aria-label="Custom donation amount"
                       value={customAmount}
                       onChange={handleCustomChange}
+                      onFocus={handleCustomFocus}
                     />
                   </div>
                 </div>
@@ -440,7 +466,11 @@ export default function Donate() {
               </ul>
             </div>
             <div className="bank-qr">
-              <img src="/images/qr-code.jpeg" alt="Donation QR Code" />
+              <QrCode
+                src="/images/qr-code.jpeg"
+                alt="Donation QR code"
+                className="donate-qr"
+              />
               <p>Scan to donate via UPI</p>
             </div>
           </div>

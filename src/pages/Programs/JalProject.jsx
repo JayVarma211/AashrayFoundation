@@ -49,13 +49,9 @@ export default function JalProject() {
   }, []);
 
   return (
-    <div className="jal-page" style={{ '--hero-img': 'url(/images/jal/jal.jpg)' }}>
+    <div className="jal-page" style={{ '--hero-img': 'url(/images/jal/jal2.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
-        <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile2.png" />
-          <img src="/images/jal/jal.jpg" alt="Project Jal" />
-        </picture>
         <div className="detail-hero-shape detail-hero-shape--1" />
         <div className="detail-hero-shape detail-hero-shape--2" />
         <div className="section-container">
@@ -74,7 +70,7 @@ export default function JalProject() {
         <div className="section-container">
           <div className="detail-intro-grid">
             <div className="detail-intro-text">
-              <span className="detail-section-tag">WELCOME TO</span>
+              <span className="detail-section-tag">Welcome to</span>
               <h2>Project Jal</h2>
               <p>
                 In a world where clean drinking water is a basic necessity, the{" "}
@@ -114,9 +110,8 @@ export default function JalProject() {
             Through Project Jal, we are fighting to ensure clean water access for all
           </p>
           <div className="detail-mission-grid">
-            {missions.map((m, i) => (
-              <div key={i} className="detail-mission-card glass">
-                <div className="detail-mission-num">{String(i + 1).padStart(2, "0")}</div>
+            {missions.map((m) => (
+              <div key={m.title} className="detail-mission-card glass">
                 <h3>{m.title}</h3>
                 <p>{m.desc}</p>
               </div>
@@ -129,7 +124,7 @@ export default function JalProject() {
       <section className="detail-impact" ref={(el) => (sectionRefs.current[5] = el)}>
         <div className="section-container">
           <div className="detail-impact-content">
-            <span className="detail-section-tag">OUR IMPACT</span>
+            <span className="detail-section-tag">Our impact</span>
             <h2>Bringing Clean Water, Restoring Hope</h2>
             <p>
               Through Project Jal, we have witnessed the transformation of communities. Families who

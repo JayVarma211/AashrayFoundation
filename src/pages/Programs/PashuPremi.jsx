@@ -57,13 +57,9 @@ export default function PashuPremi() {
   }, []);
 
   return (
-    <div className="pashu-page" style={{ '--hero-img': 'url(/images/Pashu/pashu.jpg)' }}>
+    <div className="pashu-page" style={{ '--hero-img': 'url(/images/Pashu/img2.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
-        <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile5.png" />
-          <img src="/images/Pashu/pashu.jpg" alt="Project Pashu Premi" />
-        </picture>
         <div className="detail-hero-shape detail-hero-shape--1" />
         <div className="detail-hero-shape detail-hero-shape--2" />
         <div className="section-container">
@@ -82,7 +78,7 @@ export default function PashuPremi() {
         <div className="section-container">
           <div className="detail-intro-grid">
             <div className="detail-intro-text">
-              <span className="detail-section-tag">WELCOME TO</span>
+              <span className="detail-section-tag">Welcome to</span>
               <h2>Project Pashu Premi</h2>
               <p>
                 At <strong>AFLF (Ashray for Life Foundation)</strong>, we are dedicated to
@@ -118,9 +114,8 @@ export default function PashuPremi() {
             Dedicated to creating a safer and more compassionate world for animals
           </p>
           <div className="detail-mission-grid">
-            {missions.map((m, i) => (
-              <div key={i} className="detail-mission-card glass">
-                <div className="detail-mission-num">{String(i + 1).padStart(2, "0")}</div>
+            {missions.map((m) => (
+              <div key={m.title} className="detail-mission-card glass">
                 <h3>{m.title}</h3>
                 <p>{m.desc}</p>
               </div>
@@ -133,7 +128,7 @@ export default function PashuPremi() {
       <section className="detail-impact" ref={(el) => (sectionRefs.current[5] = el)}>
         <div className="section-container">
           <div className="detail-impact-content">
-            <span className="detail-section-tag">OUR IMPACT</span>
+            <span className="detail-section-tag">Our impact</span>
             <h2>Building a More Humane World</h2>
             <p>
               Every animal rescued, fed, and cared for is a victory for compassion. Through

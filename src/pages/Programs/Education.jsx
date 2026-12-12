@@ -48,14 +48,10 @@ export default function Education() {
     return () => observer.disconnect();
   }, []);
 
-  return ( <div className="education-page" style={{ '--hero-img': 'url(/images/education/Educationhome.jpg)' }}>
+  return ( <div className="education-page" style={{ '--hero-img': 'url(/images/education/Education2.jpg)' }}>
    
       {/* HERO */}
       <section className="detail-hero">
-        <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile3.png" />
-          <img src="/images/education/Educationhome.jpg" alt="Education for All" />
-        </picture>
         <div className="detail-hero-shape detail-hero-shape--1" />
         <div className="detail-hero-shape detail-hero-shape--2" />
         <div className="section-container">
@@ -74,7 +70,7 @@ export default function Education() {
         <div className="section-container">
           <div className="detail-intro-grid">
             <div className="detail-intro-text">
-              <span className="detail-section-tag">WELCOME TO</span>
+              <span className="detail-section-tag">Welcome to</span>
               <h2>Project Vidhyalay</h2>
               <p>
                 At <strong>AFLF (Ashray for Life Foundation)</strong>, we are committed to breaking the cycle
@@ -104,9 +100,8 @@ export default function Education() {
             Through Project Vidhyalay, we are dedicated to creating lasting change
           </p>
           <div className="detail-mission-grid">
-            {missions.map((m, i) => (
-              <div key={i} className="detail-mission-card glass">
-                <div className="detail-mission-num">{String(i + 1).padStart(2, "0")}</div>
+            {missions.map((m) => (
+              <div key={m.title} className="detail-mission-card glass">
                 <h3>{m.title}</h3>
                 <p>{m.desc}</p>
               </div>
@@ -119,7 +114,7 @@ export default function Education() {
       <section className="detail-impact" ref={(el) => (sectionRefs.current[5] = el)}>
         <div className="section-container">
           <div className="detail-impact-content">
-            <span className="detail-section-tag">OUR IMPACT</span>
+            <span className="detail-section-tag">Our impact</span>
             <h2>Transforming Lives Through Education</h2>
             <p>
               Through Project Vidhyalay, we have witnessed the transformation of lives. We've seen

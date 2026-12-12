@@ -74,10 +74,10 @@ const iconMap = {
 };
 
 const typeColors = {
-  Certificate: { bg: "#dce6f5", border: "#4a6fa5", text: "#2e5077" },
-  Tax: { bg: "#fef3e2", border: "#f5a623", text: "#b87a10" },
-  "Tax Exemption": { bg: "#e8e5f5", border: "#2e2c8a", text: "#1f1d66" },
-  Government: { bg: "#e0e8f0", border: "#0f3460", text: "#0a243f" },
+  Certificate: { bg: "#eef1fa", border: "#2e2c8a", text: "#2e2c8a" },
+  Tax: { bg: "#fdf3df", border: "#f6b73c", text: "#96670a" },
+  "Tax Exemption": { bg: "#eef1fa", border: "#2e2c8a", text: "#2e2c8a" },
+  Government: { bg: "#eef1fa", border: "#4a6fa5", text: "#1a1658" },
 };
 
 function LegalDocuments() {
@@ -95,6 +95,17 @@ function LegalDocuments() {
 
   useEffect(() => {
     setLoadError(false);
+  }, [modalDoc]);
+
+  useEffect(() => {
+    if (!modalDoc) return undefined;
+
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") setModalDoc(null);
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
   }, [modalDoc]);
 
   return (
@@ -121,7 +132,7 @@ function LegalDocuments() {
       {/* DOCUMENTS */}
       <section className="legal-docs">
         <div className="section-container">
-          <h2>Certificates & Registrations</h2>
+          <h1>Certificates &amp; Registrations</h1>
           <p className="legal-subtitle">
             All our legal documents are publicly available for transparency. Click any document to view or download.
           </p>
@@ -133,14 +144,22 @@ function LegalDocuments() {
                   key={doc.id}
                   className="legal-card glass"
                   style={{ "--card-accent": colors.border }}
+                  role="button"
+                  tabIndex={0}
                   onClick={() => setModalDoc(doc)}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                      event.preventDefault();
+                      setModalDoc(doc);
+                    }
+                  }}
                 >
                   <div className="legal-card-icon" style={{ background: colors.bg, color: colors.text }}>
                     {iconMap[doc.type]}
                   </div>
                   <div className="legal-card-body">
-                    <span className="legal-card-type" style={{ background: colors.bg, color: colors.text }}>{doc.type}</span>
-                    <h3>{doc.title}</h3>
+                    <span className="legal-card-type">{doc.type}</span>
+                    <h2>{doc.title}</h2>
                     <p>{doc.desc}</p>
                     <span className="legal-card-link">
                       View Document
@@ -169,7 +188,7 @@ function LegalDocuments() {
                 </div>
                 <div>
                   <h3>{modalDoc.title}</h3>
-                  <span className="legal-modal-type" style={{ background: typeColors[modalDoc.type]?.bg || "#e8f4fd", color: typeColors[modalDoc.type]?.text || "#1565C0" }}>{modalDoc.type}</span>
+                  <span className="legal-modal-type">{modalDoc.type}</span>
                 </div>
               </div>
               <div className="legal-modal-actions">

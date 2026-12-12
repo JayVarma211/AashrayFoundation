@@ -118,7 +118,7 @@ const allProjects = [
     title: "Project Sahara",
     desc: "Creating opportunities for self-reliance.",
     tag: "Disability Support",
-    image: "/images/medical/img4.jpg",
+    image: "/images/Sahara/img2.jpg",
   },
   {
     id: 7,
@@ -162,25 +162,23 @@ function Home() {
   }, []);
 
   return (
-    <>
+    <main>
 
 <section className="bsct-home-hero-section">
   <picture>
     <source
       media="(max-width: 768px)"
-      srcSet="/images/banner-mobile.jpeg"
+      srcSet="/images/banner-mobile-photo.jpg"
     />
     <img
       src="/images/banner.jpg" 
-      alt="BSCT Banner"
+      alt="Ashray for Life Foundation volunteers"
     />
   </picture>
 </section>
 
       {/* ===== HERO ===== */}
       <section className="home-hero">
-        <div className="hero-shape hero-shape--1" />
-        <div className="hero-shape hero-shape--2" />
         <div className="hero-container">
           <div className="hero-text-col">
             <span className="hero-badge">Empowering Lives Since 2022</span>
@@ -205,9 +203,9 @@ function Home() {
               <img
                 src="/images/banner1.jpg"
                 alt="Children smiling"
+                loading="lazy"
               />
             </div>
-            <div className="hero-decor" />
           </div>
         </div>
       </section>
@@ -217,7 +215,7 @@ function Home() {
         <div className="section-container">
           <div className="stats-grid">
             <div className="stats-text-col">
-              <h2 className="stats-title">Who We Are<br /></h2>
+              <h2 className="stats-title">Who We Are</h2>
               <p className="stats-desc">
                 Ashray for Life Foundation (AFLF), established in 2022 by Mr. Naresh Bhanushali in Vadodara, Gujarat, is a non-profit organization (NGO) dedicated to making a lasting impact on society. We focus on seven key sectors: Education, Zero Hunger Drive, Water Conservation, Women Empowerment, Orphanage, Medical Aid, and Old-Age Homes.
               </p>
@@ -237,7 +235,6 @@ function Home() {
               </div>
             </div>
             <div className="stats-cards-col">
-              <div className="stats-bg-glow" />
               <div className="stat-feature-card glass-dark">
                 <h3>Our Institutional Trust</h3>
                 <p>Partnered with over 30 corporate entities to ensure transparency and high-impact delivery of every single rupee donated.</p>
@@ -246,21 +243,21 @@ function Home() {
                 <div className="feature-icon">
                   <span className="material-symbol">verified</span>
                 </div>
-                <h4>Transparency</h4>
+                <h3>Transparency</h3>
                 <p>100% auditable funds allocation across all sectors.</p>
               </div>
               <div className="stat-feature-card glass">
                 <div className="feature-icon">
                   <span className="material-symbol">groups</span>
                 </div>
-                <h4>Community</h4>
+                <h3>Community</h3>
                 <p>Driven by 500+ dedicated volunteers nationwide.</p>
               </div>
               <div className="stat-feature-card glass">
                 <div className="feature-icon">
                   <span className="material-symbol">monitoring</span>
                 </div>
-                <h4>Impact</h4>
+                <h3>Impact</h3>
                 <p>Measurable outcomes across 7 sectors with 100+ grassroots projects delivered.</p>
               </div>
             </div>
@@ -284,10 +281,10 @@ function Home() {
           <div className="projects-grid">
             <div className="projects-track">
               {[...projects, ...projects].map((project, i) => (
-                <div key={`${project.id}-${i}`} className="project-card-wrapper">
+                <div key={`${project.id}-${i}`} className="project-card-wrapper" aria-hidden={i >= projects.length}>
                   <div className="project-card glass">
                     <div className="project-card-image">
-                      <img src={project.image} alt={project.title} />
+                      <img src={project.image} alt={project.title} loading="lazy" />
                     </div>
                     <h3 className="project-card-title">{project.title}</h3>
                     <p className="project-card-desc">{project.desc}</p>
@@ -302,10 +299,6 @@ function Home() {
 
       {/* ===== MISSION & VISION ===== */}
       <section className="mv-section-new">
-        <div className="mv-bg-new"></div>
-        <div className="mv-overlay-new"></div>
-        <div className="mv-glow-new mv-glow-new-1"></div>
-        <div className="mv-glow-new mv-glow-new-2"></div>
         <div className="mv-container-new">
           <div>
             <h2 className="mv-heading-new">
@@ -338,7 +331,7 @@ function Home() {
             </div>
           </div>
           <div className="reveal mv-image-wrap-new">
-            <img src="/images/mission-bg.jpg" alt="Our mission in action" />
+            <img src="/images/mission-bg.jpg" alt="Our mission in action" loading="lazy" />
           </div>
         </div>
       </section>
@@ -393,7 +386,7 @@ function Home() {
             {stories.map((story, i) => (
               <article key={story.id} className="story-article">
                 <div className="story-image-wrap asymmetric-card">
-                  <img src={story.image} alt={story.title} />
+                  <img src={story.image} alt={story.title} loading="lazy" />
                   <div className="story-image-overlay" />
                 </div>
                 <div className="story-content">
@@ -415,10 +408,6 @@ function Home() {
 
 {/* ===== TESTIMONIALS ===== */}
 <section className="tm-section">
-  {/* ambient glows */}
-  <div className="tm-glow tm-glow--1" />
-  <div className="tm-glow tm-glow--2" />
-
   <div className="section-container">
     <div className="tm-header">
       <span className="tm-eyebrow">Stories of impact</span>
@@ -443,7 +432,7 @@ function Home() {
           <div className="tm-author">
             <div className="tm-avatar">{t.initials}</div>
             <div className="tm-author-info">
-              <h4 className="tm-name">{t.name}</h4>
+              <h3 className="tm-name">{t.name}</h3>
               <p className="tm-role">{t.role}</p>
             </div>
           </div>
@@ -487,19 +476,8 @@ function Home() {
         </div>
       </section> */}
 
-      {/* ===== NEWSLETTER ===== */}
-      <section className="newsletter glass">
-        <div className="section-container">
-          <h3>Sign up for newsletter</h3>
-          <form className="newsletter-form" onSubmit={(e) => { e.preventDefault(); const i = e.target.querySelector("input"); const b = e.target.querySelector("button"); if (i.value.trim()) { b.textContent = "Subscribed!"; b.style.background = "#2e7d32"; i.value = ""; setTimeout(() => { b.textContent = "Sign Up"; b.style.background = ""; }, 3000); } }}>
-            <input type="email" placeholder="Your email" required />
-            <button type="submit">Sign Up</button>
-          </form>
-        </div>
-      </section>
-
       <Partners />
-    </>
+    </main>
   );
 }
 

@@ -61,13 +61,9 @@ export default function WomenEmpowerment() {
   }, []);
 
   return (
-    <div className="womens-page" style={{ '--hero-img': 'url(/images/NariTarang/naariiiii.jpg)' }}>
+    <div className="womens-page" style={{ '--hero-img': 'url(/images/NariTarang/img2.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
-        <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile1.png" />
-          <img src="/images/NariTarang/naariiiii.jpg" alt="Women Empowerment" />
-        </picture>
         <div className="detail-hero-shape detail-hero-shape--1" />
         <div className="detail-hero-shape detail-hero-shape--2" />
         <div className="section-container">
@@ -86,7 +82,7 @@ export default function WomenEmpowerment() {
         <div className="section-container">
           <div className="detail-intro-grid">
             <div className="detail-intro-text">
-              <span className="detail-section-tag">WELCOME TO</span>
+              <span className="detail-section-tag">Welcome to</span>
               <h2>Project Nari Tarang</h2>
               <p>
                 At <strong>AFLF (Ashray for Life Foundation)</strong>, we are dedicated to the cause
@@ -122,9 +118,8 @@ export default function WomenEmpowerment() {
             Through Project Nari Tarang, we create lasting change for women and girls
           </p>
           <div className="detail-mission-grid detail-mission-grid-6">
-            {focusAreas.map((m, i) => (
-              <div key={i} className="detail-mission-card glass">
-                <div className="detail-mission-num">{String(i + 1).padStart(2, "0")}</div>
+            {focusAreas.map((m) => (
+              <div key={m.title} className="detail-mission-card glass">
                 <h3>{m.title}</h3>
                 <p>{m.desc}</p>
               </div>
@@ -137,7 +132,7 @@ export default function WomenEmpowerment() {
       <section className="detail-impact" ref={(el) => (sectionRefs.current[5] = el)}>
         <div className="section-container">
           <div className="detail-impact-content">
-            <span className="detail-section-tag">OUR IMPACT</span>
+            <span className="detail-section-tag">Our impact</span>
             <h2>Transforming Lives, Building Futures</h2>
             <p>
               Through Project Nari Tarang, we have witnessed the transformation of countless women.
