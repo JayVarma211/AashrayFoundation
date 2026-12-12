@@ -1,222 +1,256 @@
-/* PAGE */
+/* =========================================================
+   Medical appeals (LIFE-LINE)
+   ========================================================= */
+
 .medical-page {
   width: 100%;
-  background: #eff3ff;
   overflow-x: hidden;
+  background: var(--paper);
 }
 
-/* HERO SECTION */
+/* Hero */
 .medical-hero {
-  width: 90%;
-  max-width: 1300px;
-  height: 550px;
-  margin: 40px auto;
-  border-radius: 80px 0 80px 0;
-  overflow: hidden;
-
-  background: linear-gradient(
-      rgba(0, 0, 0, 0.45),
-      rgba(0, 0, 0, 0.45)
-    ),
-    url("/images/medical/img6.jpeg");
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-
+  position: relative;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
+  width: 100%;
+  height: clamp(360px, 44vw, 500px);
+  margin: 0;
+  overflow: hidden;
+  border-radius: 0;
+  background: url("/images/medical/img2.jpeg") center 35% / cover no-repeat;
+}
+
+.medical-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 18, 51, 0.62);
 }
 
 .overlay {
-  max-width: 650px;
-  padding: 60px;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: 0 var(--gutter) clamp(32px, 5vw, 56px);
   color: #fff;
 }
 
-.overlay h4 {
-  font-size: 18px;
+.medical-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   margin-bottom: 10px;
-  color: #ffd700;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.medical-eyebrow::before {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--sun);
 }
 
 .overlay h1 {
-  font-size: 52px;
-  line-height: 1.2;
-  margin-bottom: 20px;
+  max-width: 18ch;
+  margin-bottom: 12px;
+  color: #fff;
+  font-size: var(--fs-h1);
+  line-height: 1.1;
 }
 
 .overlay p {
-  font-size: 18px;
-  line-height: 1.8;
+  max-width: 58ch;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: var(--fs-lead);
+  line-height: 1.6;
 }
 
-/* ABOUT */
+/* About */
 .medical-about {
-  width: 90%;
-  max-width: 1200px;
-  margin: 60px auto;
-  background: #fff;
-  padding: 50px;
-  border-radius: 40px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  padding: var(--section-y) 0;
+  background: var(--surface);
+}
+
+.medical-about-inner {
+  max-width: 600px;
 }
 
 .medical-about h2 {
-  font-size: 38px;
-  margin-bottom: 20px;
-  color: #0f172a;
+  margin: 0 0 12px;
+  color: var(--indigo-ink);
+  font-size: var(--fs-h2);
 }
 
 .medical-about p {
-  font-size: 17px;
-  line-height: 1.9;
-  color: #555;
+  margin: 0;
+  color: var(--text-mid);
+  font-size: 0.9375rem;
+  line-height: 1.75;
 }
 
-/* MISSION */
+/* Mission */
 .medical-mission {
-  width: 90%;
-  max-width: 1200px;
-  margin: 60px auto;
+  padding: var(--section-y) 0;
+  background: var(--wash);
 }
 
 .medical-mission h2 {
+  margin-bottom: 28px;
+  color: var(--indigo-ink);
+  font-size: var(--fs-h2);
   text-align: center;
-  font-size: 40px;
-  margin-bottom: 40px;
-  color: #0f172a;
 }
 
 .mission-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
 }
 
 .mission-box {
-  background: #fff;
-  padding: 35px;
-  border-radius: 35px;
-  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
-  transition: 0.3s ease;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  transition:
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease),
+    transform var(--dur) var(--ease);
 }
 
 .mission-box:hover {
-  transform: translateY(-8px);
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
 }
 
 .mission-box h3 {
-  margin-bottom: 15px;
-  color: #0f172a;
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 600;
 }
 
 .mission-box p {
-  color: #555;
-  line-height: 1.8;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.65;
 }
 
-/* APPEALS */
+/* Appeals */
 .appeal-section {
-  width: 90%;
-  max-width: 1300px;
-  margin: 70px auto;
+  padding: var(--section-y) 0;
+  background: var(--surface);
 }
 
 .appeal-section h2 {
+  margin-bottom: 28px;
+  color: var(--indigo-ink);
+  font-size: var(--fs-h2);
   text-align: center;
-  font-size: 40px;
-  margin-bottom: 40px;
-  color: #0f172a;
 }
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 30px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
 }
 
 .card {
-  background: white;
-  padding: 30px;
-  border-radius: 40px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
-  transition: 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  transition:
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease),
+    transform var(--dur) var(--ease);
 }
 
 .card:hover {
-  transform: translateY(-8px);
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
 }
 
 .card-header h3 {
-  font-size: 24px;
-  margin-bottom: 15px;
-  color: #0f172a;
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .cost {
-  font-size: 18px;
-  font-weight: 700;
-  color: #000;
-  margin-bottom: 15px;
+  margin-bottom: 8px;
+  color: var(--indigo);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }
 
 .desc {
-  color: #555;
-  line-height: 1.8;
-  margin-bottom: 25px;
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
 }
 
 .donate-btn {
-  background: #2e2c8a;
-  color: white;
-  border: none;
-  padding: 14px 28px;
-  border-radius: 50px;
-  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-height: 44px;
+  margin-top: auto;
+  padding: 0 22px;
+  border: 1px solid var(--indigo);
+  border-radius: var(--r-sm);
+  background: var(--indigo);
+  color: #fff;
+  font-size: 0.875rem;
   font-weight: 600;
-  transition: 0.3s;
+  transition: background-color var(--dur) var(--ease);
 }
 
 .donate-btn:hover {
-  transform: scale(1.05);
+  background: var(--indigo-deep);
 }
 
+@media (max-width: 900px) {
+  .mission-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 
-
-/* RESPONSIVE */
-@media (max-width: 992px) {
+@media (max-width: 680px) {
   .mission-grid,
   .card-grid {
     grid-template-columns: 1fr;
   }
 
-  .overlay h1 {
-    font-size: 38px;
-  }
-
   .medical-hero {
-    height: auto;
-    min-height: 450px;
+    height: 420px;
+    align-items: center;
   }
-}
 
-@media (max-width: 768px) {
   .overlay {
-    padding: 30px;
-  }
-
-  .overlay h1 {
-    font-size: 30px;
-  }
-
-  .medical-about,
-  .mission-box,
-  .card {
-    border-radius: 25px;
-  }
-
-  .medical-hero {
-    border-radius: 40px 0 40px 0;
+    padding-block: 24px;
   }
 }

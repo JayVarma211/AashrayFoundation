@@ -1,6 +1,6 @@
 @import "./DetailCommon.css";
 
 .medical-page {
-  background: #eff3ff;
+  background: var(--paper);
   overflow-x: hidden;
 }

@@ -1,0 +1,150 @@
+/* =========================================================
+   QR code trigger + full-screen viewer
+   ========================================================= */
+
+.qr-trigger {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  background: #fff;
+  line-height: 0;
+  cursor: zoom-in;
+  transition:
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
+}
+
+.qr-trigger:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.qr-trigger img {
+  display: block;
+}
+
+/* Viewer */
+.qr-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 4000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(20, 18, 51, 0.9);
+  overscroll-behavior: contain;
+  animation: qr-lightbox-fade var(--dur-slow) var(--ease) both;
+}
+
+.qr-lightbox-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 520px;
+  max-height: 92vh;
+  padding: 20px;
+  border-radius: var(--r-lg);
+  background: #fff;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28);
+  animation: qr-lightbox-rise var(--dur-slow) var(--ease) both;
+}
+
+.qr-lightbox-panel:focus,
+.qr-lightbox-panel:focus-visible {
+  outline: none;
+}
+
+.qr-lightbox-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.qr-lightbox-image img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 68vh;
+  border-radius: var(--r-sm);
+  object-fit: contain;
+}
+
+.qr-lightbox-caption {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.qr-lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--r-sm);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transition:
+    background-color var(--dur) var(--ease),
+    border-color var(--dur) var(--ease);
+}
+
+.qr-lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.qr-lightbox-close svg {
+  width: 20px;
+  height: 20px;
+}
+
+@keyframes qr-lightbox-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes qr-lightbox-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .qr-lightbox {
+    padding: 16px;
+  }
+
+  .qr-lightbox-panel {
+    padding: 14px;
+  }
+
+  .qr-lightbox-close {
+    top: 12px;
+    right: 12px;
+  }
+}

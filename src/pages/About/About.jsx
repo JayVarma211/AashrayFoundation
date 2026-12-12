@@ -16,14 +16,12 @@ function About() {
     <main className="page-about">
       <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile1.png" />
+          <source media="(max-width: 768px)" srcSet="/images/banner-mobile-photo.jpg" />
           <img src="/images/banner.jpg" alt="About Us" />
         </picture>
       </section>
       {/* HERO */}
       <section className="about-hero">
-        <div className="about-hero-shape about-hero-shape--1" />
-        <div className="about-hero-shape about-hero-shape--2" />
         <div className="section-container">
           <div className="about-hero-content">
             <span className="about-hero-badge glass">About Us</span>
@@ -91,11 +89,11 @@ function About() {
           <div className="about-founder-grid">
             <div className="about-founder-image">
               <div className="about-founder-frame glass">
-                <img src="/images/team/naresh-bhanushali.jpg" alt="Mr. Naresh Bhanushali" />
+                <img src="/images/team/naresh-bhanushali.jpg" alt="Mr. Naresh Bhanushali" loading="lazy" />
               </div>
             </div>
             <div className="about-founder-text">
-              <span className="about-founder-tag">FOUNDER</span>
+              <span className="about-founder-tag">Founder</span>
               <h2>Mr. Naresh Bhanushali</h2>
               <p>
                 Shri Naresh Bhanushali, the founder of Ashray for Life Foundation (AFLF), is a passionate

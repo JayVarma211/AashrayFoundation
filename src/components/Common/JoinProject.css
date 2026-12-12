@@ -1,55 +1,74 @@
+/* =========================================================
+   Join the project band
+   ========================================================= */
+
 .join-cta {
-  background: #4a6fa5;
+  background: var(--indigo);
   padding: 28px 0;
 }
+
 .join-cta-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 24px;
 }
+
 .join-cta-text {
-  color: #fff;
-  font-size: 1.3rem;
-  font-weight: 700;
   margin: 0;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.35;
 }
+
 .join-donate-btn {
-  display: inline-block;
-  background: #2e2c8a;
-  color: #fff;
-  padding: 12px 32px;
-  border-radius: 50px;
-  font-weight: 700;
-  font-size: 1rem;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 4px 14px rgba(46,44,138,0.25);
+  min-height: 44px;
+  padding: 0 24px;
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  color: var(--indigo);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  transition:
+    background-color var(--dur) var(--ease),
+    color var(--dur) var(--ease),
+    transform var(--dur) var(--ease);
 }
+
 .join-donate-btn:hover {
-  background: #3d3a9e;
-  transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(46,44,138,0.4);
-  color: #fff;
+  background: var(--sun);
+  color: var(--indigo-ink);
+  transform: translateY(-1px);
 }
 
 .join-tax {
-  background: #c6dbef;
-  padding: 16px 0;
-  text-align: center;
-}
-.join-tax p {
-  color: #000;
-  font-size: 0.95rem;
-  font-weight: 600;
-  margin: 0;
+  background: var(--wash);
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
 }
 
-@media (max-width: 600px) {
+.join-tax p {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
   .join-cta-inner {
     flex-direction: column;
     text-align: center;
+  }
+
+  .join-donate-btn {
+    width: 100%;
   }
 }

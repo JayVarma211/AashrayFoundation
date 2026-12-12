@@ -32,13 +32,13 @@ export default function Partners() {
           <div className="partners-track-inner">
             {logos.map((logo) => (
               <div key={logo.id} className="partner-logo">
-                <img src={logo.src} alt={`Partner ${logo.id}`} />
+                <img src={logo.src} alt={`Partner ${logo.id}`} loading="lazy" />
               </div>
             ))}
 
             {logos.map((logo) => (
-              <div key={`dup-${logo.id}`} className="partner-logo">
-                <img src={logo.src} alt={`Partner ${logo.id}`} />
+              <div key={`dup-${logo.id}`} className="partner-logo" aria-hidden="true">
+                <img src={logo.src} alt="" loading="lazy" />
               </div>
             ))}
           </div>

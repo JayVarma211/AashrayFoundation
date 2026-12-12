@@ -1,7 +1,7 @@
 @import "./DetailCommon.css";
 
 .pashu-page {
-  background: #eff3ff;
+  background: var(--paper);
   overflow-x: hidden;
 }
 

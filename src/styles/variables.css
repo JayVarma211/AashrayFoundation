@@ -1,13 +1,93 @@
+/* =========================================================
+   Ashray for Life Foundation — design tokens
+   The brand palette values are unchanged from the original
+   site (indigo, blue, sky, wash, yellow, ink). Only their
+   usage is made disciplined.
+   ========================================================= */
+
 :root {
-  --red: #e2231a;
-  --dark-red: #b71c1c;
+  /* Brand */
+  --indigo: #2e2c8a;
+  --indigo-deep: #1a1658;
+  --indigo-ink: #141233;
+  --blue: #4a6fa5;
+  --sky: #c6dbef;
+  --wash: #eff3ff;
+  --sun: #f6b73c;
+  --sun-strong: #96670a;
+
+  /* Ink & text */
+  --ink: #1a1a2e;
+  --text: #3a3b4d;
+  --text-mid: #464651;
+  --text-light: #6b6d80;
+  --muted: #6b6d80;
+
+  /* Surfaces */
+  --paper: #f6f7fb;
+  --surface: #ffffff;
+  --surface-soft: #f1f4fa;
+  --line: rgba(26, 26, 46, 0.1);
+  --line-strong: rgba(26, 26, 46, 0.16);
+
+  /* Semantic */
+  --success: #2e7d32;
+  --danger: #b42318;
+
+  /* Legacy aliases kept for older components */
+  --red: #b42318;
+  --dark-red: #921a12;
   --white: #ffffff;
-  --off-white: #f9f6f2;
-  --light-gray: #f4f4f4;
-  --mid-gray: #e0e0e0;
-  --text: #1a1a1a;
-  --text-mid: #444;
-  --text-light: #666;
-  --font-display: 'Playfair Display', Georgia, serif;
-  --font-body: 'Source Sans 3', 'Segoe UI', sans-serif;
+  --off-white: var(--paper);
+  --light-gray: var(--surface-soft);
+  --mid-gray: #dfe2ea;
+
+  /* Type */
+  --font-display: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --font-body: "Work Sans", "Segoe UI", sans-serif;
+  --fs-display: clamp(2.25rem, 4.4vw, 3.5rem);
+  --fs-h1: clamp(2rem, 3.6vw, 3rem);
+  --fs-h2: clamp(1.6rem, 2.6vw, 2.25rem);
+  --fs-h3: clamp(1.15rem, 1.5vw, 1.35rem);
+  --fs-lead: clamp(1.05rem, 1.35vw, 1.2rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.75rem;
+
+  /* Spacing — 4px scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  --container: 1200px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --section-y: clamp(56px, 7vw, 96px);
+
+  /* Shape */
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-pill: 999px;
+
+  /* Depth — one soft neutral shadow */
+  --shadow-sm: 0 1px 2px rgba(20, 18, 51, 0.05);
+  --shadow-md: 0 1px 2px rgba(20, 18, 51, 0.04), 0 12px 32px rgba(20, 18, 51, 0.07);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --dur: 180ms;
+  --dur-slow: 320ms;
+
+  --nav-h: 76px;
 }

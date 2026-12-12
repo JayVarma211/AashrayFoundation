@@ -91,33 +91,23 @@ export default function Volunteer() {
 
   return (
     <main className="volunteer-page">
-      {/* <section className="bsct-home-hero-section">
-        <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile8.png" />
-          <img src="/images/banner.jpg" alt="Volunteer" />
-        </picture>
-      </section> */}
-      {/* HERO
-      <section className="detail-hero volunteer-hero">
-        <div className="detail-hero-shape detail-hero-shape--1" />
-        <div className="detail-hero-shape detail-hero-shape--2" />
+      <section className="volunteer-hero">
         <div className="section-container">
-          <div className="detail-hero-content">
-            <span className="detail-hero-badge glass" ref={(el) => (sectionRefs.current[0] = el)}>GET INVOLVED</span>
-            <h1 ref={(el) => (sectionRefs.current[1] = el)}>Volunteer With Us,<br />Be the Change</h1>
-            <p ref={(el) => (sectionRefs.current[2] = el)}>
-              Join our mission to create a Just, Equitable and Humane Society. Your time and skills can transform lives.
-            </p>
-          </div>
+          <span className="detail-section-tag">Get involved</span>
+          <h1>Volunteer With Us, Be the Change</h1>
+          <p>
+            Join our mission to create a Just, Equitable and Humane Society. Your
+            time and skills can transform lives.
+          </p>
         </div>
-      </section> */}
+      </section>
 
       {/* WHY VOLUNTEER */}
       <section className="detail-intro" ref={(el) => (sectionRefs.current[3] = el)}>
         <div className="section-container">
           <div className="detail-intro-grid">
             <div className="detail-intro-text">
-              <span className="detail-section-tag">WHY VOLUNTEER</span>
+              <span className="detail-section-tag">Why volunteer</span>
               <h2>Make a Difference</h2>
               <p>
                 At <strong>Ashray for Life Foundation (AFLF)</strong>, we believe that change starts with
@@ -133,8 +123,9 @@ export default function Volunteer() {
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
                 <img
-                  src="images/BUTTER.jpg"
+                  src="/images/BUTTER.jpg"
                   alt="Volunteers working together"
+                  loading="lazy"
                 />
               </div>
             </div>
@@ -166,7 +157,7 @@ export default function Volunteer() {
       {/* OPPORTUNITIES */}
       <section className="detail-impact volunteer-opportunities" ref={(el) => (sectionRefs.current[5] = el)}>
         <div className="section-container">
-          <span className="detail-section-tag">OPEN POSITIONS</span>
+          <span className="detail-section-tag">Open positions</span>
           <h2>Current Opportunities</h2>
           <p className="detail-section-subtitle">
             Find a role that matches your skills and interests
@@ -192,7 +183,7 @@ export default function Volunteer() {
       <section className="volunteer-form-section" ref={(el) => (sectionRefs.current[6] = el)}>
         <div className="section-container">
           <div className="volunteer-form-card glass">
-            <span className="detail-section-tag">APPLY NOW</span>
+            <span className="detail-section-tag">Apply now</span>
             <h2>Ready to Join?</h2>
             <p>Fill out the form below and our team will get in touch with you.</p>
             {submitted ? (
@@ -209,28 +200,28 @@ export default function Volunteer() {
               <form className="volunteer-form" onSubmit={handleSubmit}>
                 <div className="volunteer-form-row">
                   <div className="volunteer-form-group">
-                    <label>Full Name *</label>
-                    <input name="name" type="text" required placeholder="Your full name" value={form.name} onChange={handleFormChange} />
+                    <label htmlFor="volunteer-name">Full Name *</label>
+                    <input id="volunteer-name" name="name" type="text" required placeholder="Your full name" value={form.name} onChange={handleFormChange} />
                   </div>
                   <div className="volunteer-form-group">
-                    <label>Email Address *</label>
-                    <input name="email" type="email" required placeholder="your@email.com" value={form.email} onChange={handleFormChange} />
-                  </div>
-                </div>
-                <div className="volunteer-form-row">
-                  <div className="volunteer-form-group">
-                    <label>Phone Number</label>
-                    <input name="phone" type="tel" placeholder="+91 98765 43210" value={form.phone} onChange={handleFormChange} />
-                  </div>
-                  <div className="volunteer-form-group">
-                    <label>City</label>
-                    <input name="city" type="text" placeholder="e.g. Mumbai" value={form.city} onChange={handleFormChange} />
+                    <label htmlFor="volunteer-email">Email Address *</label>
+                    <input id="volunteer-email" name="email" type="email" required placeholder="your@email.com" value={form.email} onChange={handleFormChange} />
                   </div>
                 </div>
                 <div className="volunteer-form-row">
                   <div className="volunteer-form-group">
-                    <label>Area of Interest *</label>
-                    <select name="interest" required value={form.interest} onChange={handleFormChange} className={form.interest ? "" : "is-placeholder"}>
+                    <label htmlFor="volunteer-phone">Phone Number</label>
+                    <input id="volunteer-phone" name="phone" type="tel" placeholder="+91 98765 43210" value={form.phone} onChange={handleFormChange} />
+                  </div>
+                  <div className="volunteer-form-group">
+                    <label htmlFor="volunteer-city">City</label>
+                    <input id="volunteer-city" name="city" type="text" placeholder="e.g. Mumbai" value={form.city} onChange={handleFormChange} />
+                  </div>
+                </div>
+                <div className="volunteer-form-row">
+                  <div className="volunteer-form-group">
+                    <label htmlFor="volunteer-interest">Area of Interest *</label>
+                    <select id="volunteer-interest" name="interest" required value={form.interest} onChange={handleFormChange} className={form.interest ? "" : "is-placeholder"}>
                       <option value="" disabled>Select an opportunity</option>
                       {opportunities.map((opp, i) => (
                         <option key={i} value={opp.title}>{opp.title}</option>
@@ -238,8 +229,8 @@ export default function Volunteer() {
                     </select>
                   </div>
                   <div className="volunteer-form-group">
-                    <label>Availability *</label>
-                    <select name="availability" required value={form.availability} onChange={handleFormChange} className={form.availability ? "" : "is-placeholder"}>
+                    <label htmlFor="volunteer-availability">Availability *</label>
+                    <select id="volunteer-availability" name="availability" required value={form.availability} onChange={handleFormChange} className={form.availability ? "" : "is-placeholder"}>
                       <option value="" disabled>When can you volunteer?</option>
                       <option value="Weekends">Weekends</option>
                       <option value="Weekdays">Weekdays</option>
@@ -249,8 +240,8 @@ export default function Volunteer() {
                   </div>
                 </div>
                 <div className="volunteer-form-group">
-                  <label>Why do you want to volunteer with AFLF? *</label>
-                  <textarea name="message" rows={4} required placeholder="Tell us about yourself and why you'd like to join us..." value={form.message} onChange={handleFormChange}></textarea>
+                  <label htmlFor="volunteer-message">Why do you want to volunteer with AFLF? *</label>
+                  <textarea id="volunteer-message" name="message" rows={4} required placeholder="Tell us about yourself and why you'd like to join us..." value={form.message} onChange={handleFormChange}></textarea>
                 </div>
                 <button type="submit" className="btn-primary-glass volunteer-submit">
                   Submit Application

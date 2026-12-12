@@ -29,7 +29,7 @@ const MedicalSupport = () => {
     <div className="medical-page">
       <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile5.png" />
+          <source media="(max-width: 768px)" srcSet="/images/banner-mobile-photo.jpg" />
           <img src="/images/banner.jpg" alt="Medical Appeals" />
         </picture>
       </section>
@@ -37,25 +37,29 @@ const MedicalSupport = () => {
       {/* HERO SECTION */}
       <section className="medical-hero">
         <div className="overlay">
-          {/* <h4>Medical Support</h4>
-          <h1>Project LIFE-LINE – Saving Lives</h1>
+          <span className="medical-eyebrow">Medical Support</span>
+          <h1>Project LIFE-LINE&nbsp;– Saving Lives</h1>
           <p>
             Every heartbeat matters. Through Project LIFE-LINE, we support
             children and individuals who need urgent, life-saving medical care
             but cannot afford it.
-          </p> */}
+          </p>
         </div>
       </section>
 
       {/* ABOUT SECTION */}
       <section className="medical-about">
-        <h2>About Project LIFE-LINE</h2>
-        <p>
-          Ashray for Life Foundation (AFLF)
-          is committed to ensuring that no life is lost due to lack of medical
-          funds. We step in for critical surgeries, emergency treatments, and
-          hospitalization support for underprivileged families.
-        </p>
+        <div className="section-container">
+          <div className="medical-about-inner">
+            <h2>About Project LIFE-LINE</h2>
+            <p>
+              Ashray for Life Foundation (AFLF)
+              is committed to ensuring that no life is lost due to lack of medical
+              funds. We step in for critical surgeries, emergency treatments, and
+              hospitalization support for underprivileged families.
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* MISSION */}

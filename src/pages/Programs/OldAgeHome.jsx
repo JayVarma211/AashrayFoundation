@@ -49,13 +49,9 @@ export default function OldAgeHome() {
   }, []);
 
   return (
-    <div className="oldage-page" style={{ '--hero-img': 'url(/images/oldage/oldage.jpg)' }}>
+    <div className="oldage-page" style={{ '--hero-img': 'url(/images/oldage/img2.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
-        <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile8.png" />
-          <img src="/images/oldage.jpg" alt="" />
-        </picture>
         <div className="detail-hero-shape detail-hero-shape--1" />
         <div className="detail-hero-shape detail-hero-shape--2" />
         <div className="section-container">
@@ -74,7 +70,7 @@ export default function OldAgeHome() {
         <div className="section-container">
           <div className="detail-intro-grid">
             <div className="detail-intro-text">
-              <span className="detail-section-tag">WELCOME TO</span>
+              <span className="detail-section-tag">Welcome to</span>
               <h2>Project Ashray Ka Aashram </h2>
               <p>
                 At <strong>AFLF (Ashray for Life Foundation)</strong>, we are dedicated to a
@@ -109,9 +105,8 @@ export default function OldAgeHome() {
             Dedicated to empowering and uplifting the lives of disadvantaged older persons
           </p>
           <div className="detail-mission-grid">
-            {missions.map((m, i) => (
-              <div key={i} className="detail-mission-card glass">
-                <div className="detail-mission-num">{String(i + 1).padStart(2, "0")}</div>
+            {missions.map((m) => (
+              <div key={m.title} className="detail-mission-card glass">
                 <h3>{m.title}</h3>
                 <p>{m.desc}</p>
               </div>
@@ -124,7 +119,7 @@ export default function OldAgeHome() {
       <section className="detail-impact" ref={(el) => (sectionRefs.current[5] = el)}>
         <div className="section-container">
           <div className="detail-impact-content">
-            <span className="detail-section-tag">OUR IMPACT</span>
+            <span className="detail-section-tag">Our impact</span>
             <h2>Giving Seniors the Dignity They Deserve</h2>
             <p>
               For many elderly individuals, old-age homes are their haven. Through Project

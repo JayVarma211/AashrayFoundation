@@ -115,7 +115,7 @@ const galleryData = [
   {
     id: 6,
     title: "Life-Line",
-    image: "/images/gallery/life1.jpg",
+    image: "/images/medical/img3.jpeg",
     description: "Life-saving medical support.",
     link: '#',
   },

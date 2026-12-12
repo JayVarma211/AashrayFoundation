@@ -10,7 +10,7 @@ const programs = [
     tag: "Education",
     icon: "school",
     link: "/programs/education",
-    image: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&h=400&fit=crop",
+    image: "/images/education/Education1.jpg",
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ const programs = [
     tag: "Women Empowerment",
     icon: "diversity_3",
     link: "/programs/women-empowerment",
-    image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&h=400&fit=crop",
+    image: "/images/NariTarang/img1.jpg",
   },
   {
     id: 3,
@@ -28,7 +28,7 @@ const programs = [
     tag: "Food & Nutrition",
     icon: "restaurant",
     link: "/programs/zero-hunger-drive",
-    image: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&h=400&fit=crop",
+    image: "/images/ZeroHunger/Hunger5.jpg",
   },
   {
     id: 4,
@@ -37,16 +37,16 @@ const programs = [
     tag: "Clean Water",
     icon: "water_drop",
     link: "/programs/jal-project",
-    image: "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=600&h=400&fit=crop",
+    image: "/images/jal/jal2.jpg",
   },
   {
     id: 5,
     title: "Ashray Ka Aashra",
     desc: "Providing care, education, and hope to orphaned children for a brighter tomorrow.",
     tag: "Orphan Care",
-    icon: "home_heart",
+    icon: "house",
     link: "/programs/orphanage",
-    image: "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=600&h=400&fit=crop",
+    image: "/images/Ashray/img1.jpg",
   },
   {
     id: 6,
@@ -55,7 +55,7 @@ const programs = [
     tag: "Medical",
     icon: "medical_services",
     link: "/programs/medical",
-    image: "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&h=400&fit=crop",
+    image: "/images/medical/img2.jpeg",
   },
   {
     id: 7,
@@ -64,7 +64,7 @@ const programs = [
     tag: "Elderly Care",
     icon: "elderly",
     link: "/programs/old-age-home",
-    image: "https://images.unsplash.com/photo-1516307365426-bea591f05011?w=600&h=400&fit=crop",
+    image: "/images/oldage/img1.jpg",
   },
   {
     id: 8,
@@ -73,7 +73,7 @@ const programs = [
     tag: "Animal Welfare",
     icon: "pets",
     link: "/programs/pashu-premi",
-    image: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&h=400&fit=crop",
+    image: "/images/Pashu/img1.jpg",
   },
 ];
 
@@ -98,14 +98,12 @@ function Programs() {
     <main className="programs-page">
       <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile4.png" />
+          <source media="(max-width: 768px)" srcSet="/images/banner-mobile-photo.jpg" />
           <img src="/images/banner.jpg" alt="Our Programs" />
         </picture>
       </section>
       {/* HERO */}
       <section className="prog-hero">
-        <div className="prog-hero-shape prog-hero-shape--1" />
-        <div className="prog-hero-shape prog-hero-shape--2" />
         <div className="section-container">
           <div className="prog-hero-content">
             <span className="prog-hero-badge glass">Our Initiatives</span>
@@ -122,17 +120,17 @@ function Programs() {
         <div className="section-container">
           <div className="prog-grid">
             {programs.map((p, i) => (
-              <Link to={p.link} key={p.id} className={`prog-card ${i % 2 === 0 ? "prog-card-offset" : ""}`}>
+              <Link to={p.link} key={p.id} className="prog-card">
                 <div className="prog-card-inner glass">
                   <div className="prog-card-image">
-                    <img src={p.image} alt={p.title} />
+                    <img src={p.image} alt={p.title} loading="lazy" />
                     <div className="prog-card-image-overlay" />
                   </div>
                   <div className="prog-card-icon-wrap">
                     <span className="material-symbol">{p.icon}</span>
                   </div>
                   <div className="prog-card-body">
-                    <h3 className="prog-card-title">{p.title}</h3>
+                    <h2 className="prog-card-title">{p.title}</h2>
                     <p className="prog-card-desc">{p.desc}</p>
                     <span className="prog-card-tag">{p.tag}</span>
                   </div>

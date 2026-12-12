@@ -49,13 +49,9 @@ export default function HungerDrive() {
   }, []);
 
   return (
-    <div className="hunger-page" style={{ '--hero-img': 'url(/images/ZeroHunger/Hunger.jpg)' }}>
+    <div className="hunger-page" style={{ '--hero-img': 'url(/images/ZeroHunger/Hunger5.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
-        <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile6.png" />
-          <img src="/images/ZeroHunger/Hunger.jpg" alt="Zero Hunger Drive" />
-        </picture>
         <div className="detail-hero-shape detail-hero-shape--1" />
         <div className="detail-hero-shape detail-hero-shape--2" />
         <div className="section-container">
@@ -74,7 +70,7 @@ export default function HungerDrive() {
         <div className="section-container">
           <div className="detail-intro-grid">
             <div className="detail-intro-text">
-              <span className="detail-section-tag">WELCOME TO</span>
+              <span className="detail-section-tag">Welcome to</span>
               <h2>Project Zero Hunger Drive</h2>
               <p>
                 At <strong>AFLF (Ashray for Life Foundation)</strong>, Project "Zero Hunger Drive" is dedicated to
@@ -109,9 +105,8 @@ export default function HungerDrive() {
             Through Project Zero Hunger Drive, we are fighting to end hunger and malnutrition
           </p>
           <div className="detail-mission-grid">
-            {missions.map((m, i) => (
-              <div key={i} className="detail-mission-card glass">
-                <div className="detail-mission-num">{String(i + 1).padStart(2, "0")}</div>
+            {missions.map((m) => (
+              <div key={m.title} className="detail-mission-card glass">
                 <h3>{m.title}</h3>
                 <p>{m.desc}</p>
               </div>
@@ -124,7 +119,7 @@ export default function HungerDrive() {
       <section className="detail-impact" ref={(el) => (sectionRefs.current[5] = el)}>
         <div className="section-container">
           <div className="detail-impact-content">
-            <span className="detail-section-tag">OUR IMPACT</span>
+            <span className="detail-section-tag">Our impact</span>
             <h2>Fighting Hunger, Restoring Hope</h2>
             <p>
               Through Project Zero Hunger Drive, we have witnessed the transformation of lives. Families who once

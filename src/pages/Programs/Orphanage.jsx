@@ -50,13 +50,9 @@ export default function Orphanage() {
   }, []);
 
   return (
-    <div className="orphanage-page" style={{ '--hero-img': 'url("/images/AKA.jpg")' }}>
+    <div className="orphanage-page" style={{ '--hero-img': 'url("/images/Ashray/img2.jpg")' }}>
       {/* HERO */}
       <section className="detail-hero">
-        <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile7.png" />
-          <img src="/images/AKA.jpg" alt="Project Ashra" />
-        </picture>
         <div className="detail-hero-shape detail-hero-shape--1" />
         <div className="detail-hero-shape detail-hero-shape--2" />
         <div className="section-container">
@@ -75,7 +71,7 @@ export default function Orphanage() {
         <div className="section-container">
           <div className="detail-intro-grid">
             <div className="detail-intro-text">
-              <span className="detail-section-tag">WELCOME TO</span>
+              <span className="detail-section-tag">Welcome to</span>
               <h2>Project Ashray Ka Aashra</h2>
               <p>
                 The <strong>AFLF (Ashray for Life Foundation)</strong>, also recognized as
@@ -112,9 +108,8 @@ export default function Orphanage() {
             Through Project Ashra, we are dedicated to creating lasting change for every child
           </p>
           <div className="detail-mission-grid">
-            {commitments.map((m, i) => (
-              <div key={i} className="detail-mission-card glass">
-                <div className="detail-mission-num">{String(i + 1).padStart(2, "0")}</div>
+            {commitments.map((m) => (
+              <div key={m.title} className="detail-mission-card glass">
                 <h3>{m.title}</h3>
                 <p>{m.desc}</p>
               </div>
@@ -127,7 +122,7 @@ export default function Orphanage() {
       <section className="detail-impact" ref={(el) => (sectionRefs.current[5] = el)}>
         <div className="section-container">
           <div className="detail-impact-content">
-            <span className="detail-section-tag">OUR IMPACT</span>
+            <span className="detail-section-tag">Our impact</span>
             <h2>Shaping Brighter Tomorrows</h2>
             <p>
               Through Project Ashra, we have witnessed the transformation of young lives.
