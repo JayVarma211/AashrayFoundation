@@ -1,28 +1,70 @@
+# Ashray for Life Foundation — website
 
+Vite + React site for Ashray for Life Foundation (AFLF), with a
+database-backed content layer and admin API on Neon.
 
+## Stack
 
-## Files
-- `index.html` — Main homepage
-- `style.css`  — Saari styles (responsive)
-- `main.js`    — Scroll animations, newsletter form
+- **Frontend:** React 18, React Router 6, Vite 5
+- **Database:** Neon Postgres
+- **Files:** Neon Object Storage (S3-compatible, public-read bucket)
+- **API:** Vercel serverless functions (source in `server/`, adapter in `api/`)
 
-## Kaise Use Karein
-1. Zip extract karo
-2. `index.html` browser mein open karo
+## Structure
 
+```
+api/
+  [...path].js         Vercel entry adapter → server/api
+client/
+  index.html           Vite entry
+  vite.config.js       Vite config (proxy /api → localhost:8787)
+  public/              images, PDFs
+  src/                 React app
+    components/        Navbar, Footer, Partners, Hero, Gallery, …
+    pages/             Home, About, Programs, Gallery, Donate, …
+    data/              legacy static data (superseded by the CMS)
+    lib/               API client + content hooks
+server/
+  api/
+    _lib/              db, auth, storage, http helpers
+    content/           public content API
+    admin/             authenticated CMS API
+    forms/             public form submissions
+  db/                  schema, seed data, seed script
+  dev.mjs              local API server
+scripts/
+  dev.mjs              runs client + server together
+legacy/                old static files, kept for reference
+```
 
-## Features
-- Sticky header with nav
-- Hero section with background image
-- Mission banner
-- Spotlight cards (with Urgent tags)
-- Get Involved section (6 cards)
-- Stories grid
-- Donate CTA section
-- Newsletter signup
-- Full footer with links
-- Scroll animations
-- Responsive design (mobile friendly)
+## Local development
 
----
+```bash
+npm install
+npm run dev          # client + API together
+```
 
+- Site → http://localhost:5173
+- API → http://localhost:8787
+
+Other commands:
+
+```bash
+npm run dev:client   # Vite only
+npm run dev:api      # API only
+npm run build        # → client/dist
+npm run db:schema    # apply server/db/schema.sql
+npm run db:seed      # seed the website content
+```
+
+One `package.json` and one `node_modules` at the root cover both the client and
+the server.
+
+## CMS
+
+Data model, API reference, upload flow and deployment notes:
+[`ADMIN-SETUP.md`](./ADMIN-SETUP.md).
+
+Status: **phases 1–3 complete** — the database, object storage, API, admin
+panel and CMS-driven public site are all in place. Every page (plus navbar and
+footer) reads from Neon, and `/admin` edits it live.

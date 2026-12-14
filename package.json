@@ -1,20 +1,33 @@
 {
-  "name": "ashray",
+  "name": "ashray-foundation",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "node scripts/dev.mjs",
+    "dev:client": "vite client",
+    "dev:api": "node --env-file=.env.local server/dev.mjs",
+    "build": "vite build client",
+    "preview": "vite preview client",
+    "db:schema": "node --env-file=.env.local server/db/apply-schema.mjs",
+    "db:seed": "node --env-file=.env.local server/db/seed.mjs",
+    "smoke:render": "node scripts/smoke-render.mjs",
+    "smoke:admin": "node scripts/smoke-admin.mjs",
+    "test:e2e": "node --env-file=.env.local scripts/e2e-admin.mjs"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1189.0",
+    "@aws-sdk/s3-request-presigner": "^3.1189.0",
+    "@neondatabase/serverless": "^1.2.2",
+    "jose": "^6.3.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.20.0"
+    "react-router-dom": "^6.20.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.2.0",
+    "puppeteer-core": "^26.1.0",
     "vite": "^5.0.0"
   }
 }
