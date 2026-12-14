@@ -635,7 +635,7 @@ function Donation({ section, siteSettings }) {
     ? settings.presets
     : site.presets || [500, 1000, 2500, 5000];
   const [amount, setAmount] = useState(presets[0]);
-  const qr = site.qrImage || "/images/qr-code.jpeg";
+  const qr = site.qrImage || "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246550/ashray/qr-code.jpg";
 
   return (
     <section className="cms-donation">

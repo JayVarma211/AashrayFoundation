@@ -81,7 +81,7 @@ function Footer() {
       <div className="footer-inner">
         <div className="footer-brand">
           <Link to="/" className="footer-logo" aria-label={`${org.name || 'Ashray for Life Foundation'} home`}>
-            <img src={org.logo || '/images/Ashray Foundation logo.png'} alt={org.name || 'Ashray for Life Foundation'} />
+            <img src={org.logo || 'https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246342/ashray/Ashray-Foundation-logo.png'} alt={org.name || 'Ashray for Life Foundation'} />
           </Link>
           <p className="footer-brand-text">
             {footer.about || 'A non-profit organisation working across seven sectors of social development.'}
@@ -117,7 +117,7 @@ function Footer() {
         <div className="footer-col footer-qr-col">
           <h2>Donate</h2>
           <QrCode
-            src={donation.qrImage || '/images/qr-code.jpeg'}
+            src={donation.qrImage || 'https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246550/ashray/qr-code.jpg'}
             alt="QR code to donate via UPI"
             className="footer-qr"
           />

@@ -4,12 +4,12 @@ import { Link } from "react-router-dom";
 import "./JalProject.css";
 
 const galleryImages = [
-  { id: 1, src: "/images/jal/imgjal1.jpg", alt: "Clean Drinking Water" },
-  { id: 2, src: "/images/jal/imgjal2.jpg", alt: "Water Purification" },
-  { id: 3, src: "/images/jal/img3.jpg", alt: "Community Water Access" },
-  { id: 4, src: "/images/jal/img4.jpg", alt: "Water Facility Installation" },
-  { id: 5, src: "/images/jal/img5.jpg", alt: "Clean Water Distribution" },
-  { id: 6, src: "/images/jal/imgjal6.jpg", alt: "Children Drinking Clean Water" },
+  { id: 1, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246486/ashray/jal/imgjal1.jpg", alt: "Clean Drinking Water" },
+  { id: 2, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246488/ashray/jal/imgjal2.jpg", alt: "Water Purification" },
+  { id: 3, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246480/ashray/jal/img3.jpg", alt: "Community Water Access" },
+  { id: 4, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246482/ashray/jal/img4.jpg", alt: "Water Facility Installation" },
+  { id: 5, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246484/ashray/jal/img5.jpg", alt: "Clean Water Distribution" },
+  { id: 6, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246489/ashray/jal/imgjal6.jpg", alt: "Children Drinking Clean Water" },
 ];
 
 const missions = [
@@ -50,7 +50,7 @@ function JalProjectStatic() {
   }, []);
 
   return (
-    <div className="jal-page" style={{ '--hero-img': 'url(/images/jal/jal2.jpg)' }}>
+    <div className="jal-page" style={{ '--hero-img': 'url(https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246493/ashray/jal/jal2.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
         <div className="detail-hero-shape detail-hero-shape--1" />
@@ -96,7 +96,7 @@ function JalProjectStatic() {
             </div>
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
-                <img src="/images/jal/imgjal1.jpg" alt="Clean Water" />
+                <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246486/ashray/jal/imgjal1.jpg" alt="Clean Water" />
               </div>
             </div>
           </div>

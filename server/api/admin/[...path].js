@@ -27,12 +27,11 @@ import {
   sendJson,
 } from "../_lib/http.js";
 import {
-  buildObjectKey,
-  deleteObject,
-  headObject,
-  presignUpload,
-  publicUrl,
-} from "../_lib/storage.js";
+  createUploadSignature,
+  cloudinaryConfig,
+  deliveryUrls,
+  destroyAsset,
+} from "../_lib/cloudinary.js";
 
 /* -------------------------------------------------------------------------- */
 /* Validation                                                                 */
@@ -125,14 +124,20 @@ const mediaSignSchema = z.object({
 });
 
 const mediaCompleteSchema = z.object({
-  key: z.string().trim().min(1).max(500),
-  contentType: z.string().trim().max(120).nullish(),
-  size: z.number().int().nonnegative().optional(),
+  public_id: z.string().trim().min(1).max(500),
+  secure_url: z.string().url().max(2000),
+  format: z.string().trim().max(20).nullish(),
+  bytes: z.number().int().nonnegative().optional(),
+  resource_type: z.enum(["image", "video", "raw"]).optional(),
+  original_filename: z.string().trim().max(300).nullish(),
   width: z.number().int().positive().nullish(),
   height: z.number().int().positive().nullish(),
   alt: z.string().max(500).nullish(),
   title: z.string().max(300).nullish(),
-  thumbKey: z.string().trim().max(500).nullish(),
+});
+
+const mediaReplaceSchema = mediaCompleteSchema.extend({
+  id: UUID,
 });
 
 const settingsSchema = z.object({
@@ -467,6 +472,19 @@ export default handle(async (req, res) => {
     }
 
     /* -- media ------------------------------------------------------------ */
+    case "GET galleries": {
+      const rows = await sql`
+        select s.id, s.heading, s.page_id,
+               p.name as page_name, p.path as page_path,
+               (select count(*) from section_items si where si.section_id = s.id)::int as item_count
+        from sections s
+        join pages p on p.id = s.page_id
+        where s.type = 'gallery'
+        order by p.sort_order, s.sort_order
+      `;
+      return sendJson(res, 200, { galleries: rows });
+    }
+
     case "GET media": {
       const limit = Math.min(Number(req.query?.limit) || 60, 200);
       const offset = Math.max(Number(req.query?.offset) || 0, 0);
@@ -491,46 +509,107 @@ export default handle(async (req, res) => {
         throw new HttpError(413, `File is too large. Max ${Math.round(type.max / 1024 / 1024)} MB.`);
       }
 
-      const key = buildObjectKey({ kind: type.kind, filename: input.filename });
-      const signed = await presignUpload({ key, contentType: input.contentType });
+      const signed = createUploadSignature();
       return sendJson(res, 200, {
-        key,
-        uploadUrl: signed.url,
-        publicUrl: publicUrl(key),
-        headers: signed.headers,
+        ...signed,
+        maxBytes: type.max,
         expiresIn: 600,
       });
     }
 
     case "POST media/complete": {
       const input = parse(mediaCompleteSchema, body);
-      if (!/^(image|pdf|video|other)\/\d{4}\/\d{2}\/[0-9a-f-]{36}-[a-z0-9.-]+$/i.test(input.key)) {
-        throw new HttpError(422, "Unexpected storage key");
+      const config = cloudinaryConfig();
+      const prefix = `${config.folder}/uploads/`;
+
+      if (!input.public_id.startsWith(prefix)) {
+        throw new HttpError(422, "Unexpected Cloudinary public id");
+      }
+      if (!input.secure_url.startsWith(`https://res.cloudinary.com/${config.cloudName}/`)) {
+        throw new HttpError(422, "Unexpected Cloudinary URL");
       }
 
-      const existing = await sql`select * from media where storage_key = ${input.key}`;
+      const existing = await sql`select * from media where storage_key = ${input.public_id}`;
       if (existing.length) return sendJson(res, 200, { media: existing[0] });
 
-      const info = await headObject(input.key);
-      const kind = input.key.split("/")[0];
-      const max = kind === "pdf" ? 25 * 1024 * 1024 : 15 * 1024 * 1024;
-      if (info.size > max) {
-        await deleteObject(input.key);
-        throw new HttpError(413, "Uploaded file is too large");
-      }
+      const urls = deliveryUrls(input.secure_url);
+      const format = String(input.format || "").toLowerCase();
+      const kind = format === "pdf" ? "pdf" : input.resource_type === "video" ? "video" : "image";
+      const mime =
+        kind === "pdf"
+          ? "application/pdf"
+          : `${input.resource_type === "raw" ? "application" : input.resource_type || "image"}/${format || "jpeg"}`;
 
       const [row] = await sql`
         insert into media (storage_key, url, thumb_url, kind, mime, size_bytes,
           width, height, title, alt, source, created_by)
-        values (${input.key}, ${publicUrl(input.key)},
-          ${input.thumbKey ? publicUrl(input.thumbKey) : null},
-          ${kind}, ${input.contentType || info.contentType},
-          ${info.size}, ${input.width ?? null}, ${input.height ?? null},
-          ${input.title ?? null}, ${input.alt ?? null}, ${"storage"}, ${session.sub})
+        values (${input.public_id}, ${urls.url}, ${urls.thumbUrl},
+          ${kind}, ${mime}, ${input.bytes ?? null},
+          ${input.width ?? null}, ${input.height ?? null},
+          ${input.title || input.original_filename || null}, ${input.alt ?? null},
+          ${"cloudinary"}, ${session.sub})
         returning *
       `;
       await writeAudit(sql, { adminId: session.sub, action: "create", entity: "media", entityId: row.id });
       return sendJson(res, 201, { media: row });
+    }
+
+    case "POST media/replace": {
+      const input = parse(mediaReplaceSchema, body);
+      const config = cloudinaryConfig();
+
+      if (!input.public_id.startsWith(`${config.folder}/uploads/`)) {
+        throw new HttpError(422, "Unexpected Cloudinary public id");
+      }
+      if (!input.secure_url.startsWith(`https://res.cloudinary.com/${config.cloudName}/`)) {
+        throw new HttpError(422, "Unexpected Cloudinary URL");
+      }
+
+      const [existing] = await sql`select * from media where id = ${input.id}`;
+      if (!existing) throw new HttpError(404, "Media not found");
+
+      const urls = deliveryUrls(input.secure_url);
+      const format = String(input.format || "").toLowerCase();
+      const kind = format === "pdf" ? "pdf" : input.resource_type === "video" ? "video" : "image";
+      const mime =
+        kind === "pdf"
+          ? "application/pdf"
+          : `${input.resource_type === "raw" ? "application" : input.resource_type || "image"}/${format || "jpeg"}`;
+
+      const [row] = await sql`
+        update media
+        set storage_key = ${input.public_id},
+            url = ${urls.url},
+            thumb_url = ${urls.thumbUrl},
+            kind = ${kind},
+            mime = ${mime},
+            size_bytes = ${input.bytes ?? null},
+            width = ${input.width ?? null},
+            height = ${input.height ?? null},
+            source = ${"cloudinary"},
+            updated_at = now()
+        where id = ${input.id}
+        returning *
+      `;
+
+      if (existing.source === "cloudinary" && existing.storage_key !== input.public_id) {
+        try {
+          await destroyAsset({
+            publicId: existing.storage_key,
+            resourceType: existing.kind === "video" ? "video" : "image",
+          });
+        } catch (error) {
+          console.warn("[media] could not delete replaced asset", existing.storage_key, error?.message);
+        }
+      }
+
+      await writeAudit(sql, {
+        adminId: session.sub,
+        action: "replace",
+        entity: "media",
+        entityId: input.id,
+      });
+      return sendJson(res, 200, { media: row });
     }
 
     case "PATCH media": {
@@ -547,11 +626,14 @@ export default handle(async (req, res) => {
       if (!UUID.safeParse(id).success) throw new HttpError(422, "Valid id is required");
       const [row] = await sql`delete from media where id = ${id} returning *`;
       if (!row) throw new HttpError(404, "Media not found");
-      if (row.source === "storage") {
+      if (row.source === "cloudinary") {
         try {
-          await deleteObject(row.storage_key);
+          await destroyAsset({
+            publicId: row.storage_key,
+            resourceType: row.kind === "video" ? "video" : "image",
+          });
         } catch (error) {
-          console.warn("[media] could not delete object", row.storage_key, error?.message);
+          console.warn("[media] could not delete Cloudinary asset", row.storage_key, error?.message);
         }
       }
       await writeAudit(sql, { adminId: session.sub, action: "delete", entity: "media", entityId: id });

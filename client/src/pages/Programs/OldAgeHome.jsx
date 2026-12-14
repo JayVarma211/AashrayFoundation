@@ -4,12 +4,12 @@ import { Link } from "react-router-dom";
 import "./OldAgeHome.css";
 
 const galleryImages = [
-  { id: 1, src: "/images/oldage/img1.jpg", alt: "Elderly Care" },
-  { id: 2, src: "/images/oldage/img2.jpg", alt: "Quality Time" },
-  { id: 3, src: "/images/oldage/img3.jpg", alt: "Celebrations" },
-  { id: 4, src: "/images/oldage/img4.jpg", alt: "Community Support" },
-  { id: 5, src: "/images/oldage/img5.jpg", alt: "Golden Years" },
-  { id: 6, src: "/images/oldage/img6.jpg", alt: "Dignity And Respect" },
+  { id: 1, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246518/ashray/oldage/img1.jpg", alt: "Elderly Care" },
+  { id: 2, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246519/ashray/oldage/img2.jpg", alt: "Quality Time" },
+  { id: 3, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246520/ashray/oldage/img3.jpg", alt: "Celebrations" },
+  { id: 4, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246520/ashray/oldage/img4.jpg", alt: "Community Support" },
+  { id: 5, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246522/ashray/oldage/img5.jpg", alt: "Golden Years" },
+  { id: 6, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246522/ashray/oldage/img6.jpg", alt: "Dignity And Respect" },
 ];
 
 const missions = [
@@ -50,7 +50,7 @@ function OldAgeHomeStatic() {
   }, []);
 
   return (
-    <div className="oldage-page" style={{ '--hero-img': 'url(/images/oldage/img2.jpg)' }}>
+    <div className="oldage-page" style={{ '--hero-img': 'url(https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246519/ashray/oldage/img2.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
         <div className="detail-hero-shape detail-hero-shape--1" />
@@ -91,7 +91,7 @@ function OldAgeHomeStatic() {
             </div>
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
-                <img src="/images/oldage/img1.jpg" alt="Elderly care" />
+                <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246518/ashray/oldage/img1.jpg" alt="Elderly care" />
               </div>
             </div>
           </div>

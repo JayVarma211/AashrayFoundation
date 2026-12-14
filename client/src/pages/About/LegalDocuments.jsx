@@ -113,8 +113,8 @@ function LegalDocumentsStatic() {
     <main className="legal-page">
       {/* <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile3.png" />
-          <img src="/images/banner.jpg" alt="Legal Documents" />
+          <source media="(max-width: 768px)" srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246362/ashray/banner-mobile3.jpg" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" alt="Legal Documents" />
         </picture>
       </section> */}
       {/* HERO */}

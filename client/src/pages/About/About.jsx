@@ -17,8 +17,8 @@ function AboutStatic() {
     <main className="page-about">
       <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile-photo.jpg" />
-          <img src="/images/banner.jpg" alt="About Us" />
+          <source media="(max-width: 768px)" srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246344/ashray/banner-mobile-photo.jpg" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" alt="About Us" />
         </picture>
       </section>
       {/* HERO */}
@@ -90,7 +90,7 @@ function AboutStatic() {
           <div className="about-founder-grid">
             <div className="about-founder-image">
               <div className="about-founder-frame glass">
-                <img src="/images/team/naresh-bhanushali.jpg" alt="Mr. Naresh Bhanushali" loading="lazy" />
+                <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246564/ashray/team/naresh-bhanushali.jpg" alt="Mr. Naresh Bhanushali" loading="lazy" />
               </div>
             </div>
             <div className="about-founder-text">

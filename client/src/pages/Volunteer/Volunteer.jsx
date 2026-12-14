@@ -124,7 +124,7 @@ function VolunteerStatic() {
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
                 <img
-                  src="/images/BUTTER.jpg"
+                  src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246387/ashray/BUTTER.jpg"
                   alt="Volunteers working together"
                   loading="lazy"
                 />

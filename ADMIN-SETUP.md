@@ -1,16 +1,16 @@
 # Admin CMS — setup & reference
 
 The website content now lives in **Neon Postgres** instead of inside `.jsx`
-files. Images and PDFs live in **Neon Object Storage** (S3-compatible, public
-read bucket). The API is a set of **Vercel serverless functions** in `/api`.
+files. Images live in **Cloudinary** under the `ashray` folder. The API is a
+set of **Vercel serverless functions** in `/api`.
 
 ```
 Browser ──► React (Vite)  ──► /api/content/*   (public reads, cached at edge)
         └─► /admin UI     ──► /api/admin/*     (JWT cookie, CRUD)
                               /api/forms/*     (public form submissions)
                                     │
-                                    ├──► Neon Postgres   (rows: text, order, URLs)
-                                    └──► Neon Object Storage (bytes: jpg, png, pdf)
+                                    ├──► Neon Postgres  (rows: text, order, URLs)
+                                    └──► Cloudinary     (images, signed uploads)
 ```
 
 ## What exists right now (Phase 1)
@@ -29,7 +29,7 @@ Browser ──► React (Vite)  ──► /api/content/*   (public reads, cached
 | Legacy static files (unused) | `legacy/` |
 | Env template | `.env.example` |
 
-Seeded: **18 pages, 81 sections, 173 items, 104 media rows**.
+Seeded: **18 pages, 83 sections, 185 items, 154 Cloudinary assets**.
 
 ## Environment variables
 
@@ -39,17 +39,16 @@ Seeded: **18 pages, 81 sections, 173 items, 104 media rows**.
 |---|---|
 | `DATABASE_URL` | Postgres connection for the app. Uses the least-privilege `ashray_app` role. |
 | `MIGRATION_DATABASE_URL` | Owner connection, only used by `npm run db:schema`. Not needed on Vercel. |
-| `STORAGE_ENDPOINT` | Branch S3 endpoint, e.g. `https://br-…storage…neon.tech` |
-| `STORAGE_REGION` | `us-east-1` |
-| `STORAGE_ACCESS_KEY_ID` | S3 access key (`nak_live_…`) |
-| `STORAGE_SECRET_ACCESS_KEY` | S3 secret (`nsk_live_…`) — server only |
-| `STORAGE_BUCKET` | `ashray-media` (public read) |
+| `CLOUDINARY_CLOUD_NAME` | `dtd7q0yi` |
+| `CLOUDINARY_API_KEY` | Cloudinary API key |
+| `CLOUDINARY_API_SECRET` | Cloudinary API secret — server only |
+| `CLOUDINARY_FOLDER` | `ashray` (all uploads go here) |
 | `AUTH_SECRET` | HMAC key for admin session cookies. Rotating it logs everyone out. |
 | `ADMIN_EMAIL` / `ADMIN_SEED_PASSWORD` | Bootstrap admin, read only by the seed script |
 | `PUBLIC_SITE_URL` | Used for cookies/CORS (`http://localhost:5173` locally) |
 
-> Treat `STORAGE_SECRET_ACCESS_KEY`, the DB password and `AUTH_SECRET` as
-> secrets. They are never sent to the browser — uploads use presigned URLs.
+> Treat `CLOUDINARY_API_SECRET`, the DB password and `AUTH_SECRET` as
+> secrets. They are never sent to the browser — uploads use signed URLs.
 
 ## Commands
 
@@ -84,10 +83,11 @@ Open **http://localhost:5173/admin** and sign in with `ADMIN_EMAIL` /
 
 | Screen | What you can do |
 |---|---|
-| Dashboard | Page list, content counts, latest form submissions |
-| Page editor | Edit page SEO/publish state, add/duplicate/delete sections, drag to reorder, show/hide, edit every field and item |
-| Media library | Upload images/PDFs, search, edit alt text, delete |
-| Site settings | Edit `org`, `nav`, `footer`, `socials`, `donation`, `seo` as JSON |
+| Dashboard | Big page cards grouped by Main / Other / Program pages, plus shortcuts to Images, Messages, Site settings and Gallery photos |
+| Page editor | Edit a page with a **live preview** on the right. Blocks have plain names (“Hero section”, “Testimonials”), a photo thumbnail and only the fields that matter. Reorder with ↑ ↓, show/hide, duplicate or remove. No JSON unless you open **Advanced** |
+| Gallery block | Open any “Photo gallery” block to see its photos. **Upload photos** adds several at once (compressed in the browser), then edit captions, reorder or remove |
+| Media library | Upload images/PDFs, search, click **Gallery** to add a photo to an album, open **Details** to rename, replace the file, edit alt text or delete |
+| Site settings | Real forms for organisation details, social links, donation (UPI, QR, amounts), SEO, footer and the menu. JSON is hidden under **Advanced (JSON)** |
 | Form inbox | Read contact/volunteer/partner/newsletter submissions, change status |
 
 Changes are written to Postgres immediately and the public site reads them on
@@ -191,8 +191,8 @@ POST   /api/admin/items/reorder         {ids:[…]}
 POST   /api/admin/items/duplicate       {id}
 
 GET    /api/admin/media?kind=&q=&limit=&offset=
-POST   /api/admin/media/sign            {filename, contentType, size} → presigned PUT
-POST   /api/admin/media/complete        {key, width, height, alt, title, thumbKey}
+POST   /api/admin/media/sign            {filename, contentType, size} → Cloudinary signature
+POST   /api/admin/media/complete        {public_id, secure_url, width, height, …}
 PATCH  /api/admin/media                 {id, alt, title}
 DELETE /api/admin/media?id=
 
@@ -208,42 +208,69 @@ GET    /api/admin/audit?limit=
 
 ## Media upload flow
 
-The browser uploads **directly to storage**; files never pass through the API
-(Vercel caps request bodies at ~4.5 MB).
+Images are compressed in the browser, then uploaded **directly to Cloudinary**;
+files never pass through the API (Vercel caps request bodies at ~4.5 MB).
 
 ```js
-// 1. ask the API for a presigned PUT
+// 1. compress: canvas resize to max 2000px, export JPEG q0.85
+//    (PNG stays PNG so transparency is preserved)
+//    see compressImage in client/src/lib/api.js
+
+// 2. ask the API for a signed upload
 const sign = await fetch("/api/admin/media/sign", {
   method: "POST",
   credentials: "include",
   headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({ filename: file.name, contentType: file.type, size: file.size }),
+  body: JSON.stringify({ filename, contentType, size }),
 }).then((r) => r.json());
 
-// 2. PUT the bytes straight to Neon Object Storage
-await fetch(sign.uploadUrl, { method: "PUT", headers: sign.headers, body: file });
+// 3. POST the file to Cloudinary
+const form = new FormData();
+form.append("file", blob, filename);
+form.append("api_key", sign.apiKey);
+form.append("timestamp", sign.timestamp);
+form.append("signature", sign.signature);
+form.append("folder", sign.folder);          // ashray/uploads
+const uploaded = await fetch(sign.uploadUrl, { method: "POST", body: form }).then((r) => r.json());
 
-// 3. register the object in Postgres
+// 4. register the asset in Postgres
 const { media } = await fetch("/api/admin/media/complete", {
   method: "POST",
   credentials: "include",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({
-    key: sign.key,
-    contentType: file.type,
-    width: img.naturalWidth,
-    height: img.naturalHeight,
+    public_id: uploaded.public_id,
+    secure_url: uploaded.secure_url,
+    format: uploaded.format,
+    bytes: uploaded.bytes,
+    width: uploaded.width,
+    height: uploaded.height,
     alt: "Description",
-    title: file.name,
+    title: filename,
   }),
 }).then((r) => r.json());
 ```
 
-Allowed: JPG, PNG, WebP, AVIF, GIF (≤15 MB), PDF (≤25 MB). Objects are served
-from the public bucket URL with `Cache-Control: immutable`.
+Allowed: JPG, PNG, WebP, AVIF, GIF (≤15 MB), PDF (≤25 MB). Delivery URLs are
+stored with `f_auto,q_auto,w_1920,c_limit` (full) and `w_800` (thumb), so
+visitors get WebP/AVIF from Cloudinary's CDN.
 
-**Thumbnails:** the client can upload a second, resized object and pass
-`thumbKey` to `media/complete`. Recommended for large gallery images.
+The `media` table stores the Cloudinary `public_id` in `storage_key` and the
+optimized URLs in `url` / `thumb_url`. Deleting a row also destroys the
+Cloudinary asset. Replacing an image from **Details** keeps the same row, so
+every page using it updates automatically; the old Cloudinary file is removed.
+Legal PDFs remain in `client/public/documents`.
+
+### Migrating existing images
+
+The one-time migration is already applied: 155 images were compressed
+(123 MB → 27.9 MB) and uploaded to `ashray/`. To repeat it:
+
+```bash
+npm run media:migrate     # compress + upload, writes a resumable manifest
+npm run media:apply-db    # rewrite media rows and settings/content JSON
+npm run media:apply-code  # rewrite /images/... literals in source files
+```
 
 ## Deploying to Vercel
 
@@ -261,7 +288,7 @@ Vercel's `/api` convention — the real handlers are in `server/api`.
 
 ## Security checklist
 
-- [x] DB credentials and storage secret are server-only
+- [x] DB credentials and Cloudinary secret are server-only
 - [x] Least-privilege Postgres role (`ashray_app`) — no DDL, no role management
 - [x] HttpOnly + SameSite=Strict session cookie, 7-day expiry, signed HMAC
 - [x] scrypt password hashing (no plaintext, no fast hashes)

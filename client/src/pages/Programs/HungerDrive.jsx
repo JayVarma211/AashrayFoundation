@@ -4,12 +4,12 @@ import { Link } from "react-router-dom";
 import "./HungerDrive.css";
 
 const galleryImages = [
-  { id: 1, src: "/images/ZeroHunger/Hunger7.jpg", alt: "Food Distribution" },
-  { id: 2, src: "/images/ZeroHunger/Hunger3.jpg", alt: "Meal Preparation" },
-  { id: 3, src: "/images/ZeroHunger/Hunger4.jpg", alt: "Community Kitchen" },
-  { id: 4, src: "/images/ZeroHunger/Hunger5.jpg", alt: "Food Packets" },
-  { id: 5, src: "/images/ZeroHunger/Hunger6.jpg", alt: "Volunteers Serving" },
-  { id: 6, src: "/images/ZeroHunger/Hunger21.jpg", alt: "Happy Children Eating" },
+  { id: 1, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246599/ashray/ZeroHunger/Hunger7.jpg", alt: "Food Distribution" },
+  { id: 2, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246594/ashray/ZeroHunger/Hunger3.jpg", alt: "Meal Preparation" },
+  { id: 3, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246595/ashray/ZeroHunger/Hunger4.jpg", alt: "Community Kitchen" },
+  { id: 4, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246597/ashray/ZeroHunger/Hunger5.jpg", alt: "Food Packets" },
+  { id: 5, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246598/ashray/ZeroHunger/Hunger6.jpg", alt: "Volunteers Serving" },
+  { id: 6, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246593/ashray/ZeroHunger/Hunger21.jpg", alt: "Happy Children Eating" },
 ];
 
 const missions = [
@@ -50,7 +50,7 @@ function HungerDriveStatic() {
   }, []);
 
   return (
-    <div className="hunger-page" style={{ '--hero-img': 'url(/images/ZeroHunger/Hunger5.jpg)' }}>
+    <div className="hunger-page" style={{ '--hero-img': 'url(https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246597/ashray/ZeroHunger/Hunger5.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
         <div className="detail-hero-shape detail-hero-shape--1" />
@@ -91,7 +91,7 @@ function HungerDriveStatic() {
             </div>
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
-                <img src="/images/ZeroHunger/Hunger1.jpg" alt="Food distribution" />
+                <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246590/ashray/ZeroHunger/Hunger1.jpg" alt="Food distribution" />
               </div>
             </div>
           </div>

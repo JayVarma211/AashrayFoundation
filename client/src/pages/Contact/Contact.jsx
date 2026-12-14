@@ -15,8 +15,8 @@ function ContactStatic() {
       {/* HERO */}
       {/* <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile1.png" />
-          <img src="/images/banner.jpg" alt="Contact Us" />
+          <source media="(max-width: 768px)" srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246354/ashray/banner-mobile1.jpg" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" alt="Contact Us" />
         </picture>
       </section> */}
       <section className="contact-hero">

@@ -1,68 +1,50 @@
 import { useState } from "react";
 import { adminPatchItem } from "../lib/api";
+import { ITEM_HAS_IMAGE, itemFieldsFor } from "./blocks";
 
-const LONG_KEYS = new Set(["description", "body", "quote", "message", "bio", "content", "subheading", "text"]);
-
-export default function ItemEditor({ item, onSaved, onCancel, onPickImage }) {
+export default function ItemEditor({ item, sectionType, onSaved, onCancel, onPickImage }) {
   const [data, setData] = useState(item.data || {});
   const [imageId, setImageId] = useState(item.image_id || "");
   const [imageUrl, setImageUrl] = useState(item.image_url || "");
-  const [mobileId, setMobileId] = useState(item.mobile_image_id || "");
   const [visible, setVisible] = useState(item.is_visible !== false);
-  const [jsonMode, setJsonMode] = useState(false);
+  const [advanced, setAdvanced] = useState(false);
   const [jsonText, setJsonText] = useState(JSON.stringify(item.data || {}, null, 2));
-  const [newKey, setNewKey] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
 
-  function updateField(key, value) {
+  const fields = itemFieldsFor(sectionType, data);
+  const hasImage = ITEM_HAS_IMAGE.has(sectionType);
+
+  function update(key, value) {
     setData((current) => ({ ...current, [key]: value }));
   }
 
-  function removeField(key) {
-    setData((current) => {
-      const next = { ...current };
-      delete next[key];
-      return next;
-    });
-  }
-
-  function addField() {
-    const key = newKey.trim();
-    if (!key) return;
-    if (!(key in data)) updateField(key, "");
-    setNewKey("");
-  }
-
-  async function chooseImage(target = "main") {
-    const media = await onPickImage(target === "main" ? imageId : mobileId);
+  async function chooseImage() {
+    const media = await onPickImage(imageId);
     if (!media) return;
-    if (target === "main") {
-      setImageId(media.id);
-      setImageUrl(media.url);
-    } else {
-      setMobileId(media.id);
-    }
+    setImageId(media.id);
+    setImageUrl(media.url);
   }
 
   async function save() {
     setError("");
-    let payloadData = data;
-    if (jsonMode) {
+    let payload = data;
+
+    if (advanced) {
       try {
-        payloadData = JSON.parse(jsonText);
+        payload = JSON.parse(jsonText);
       } catch {
-        setError("Item JSON is not valid.");
+        setError("That is not valid JSON.");
         return;
       }
     }
+
     setBusy(true);
     try {
       await adminPatchItem({
         id: item.id,
-        data: payloadData,
+        data: payload,
         image_id: imageId || null,
-        mobile_image_id: mobileId || null,
         is_visible: visible,
       });
       onSaved();
@@ -77,104 +59,85 @@ export default function ItemEditor({ item, onSaved, onCancel, onPickImage }) {
     <div className="admin-item-form">
       {error ? <div className="admin-error">{error}</div> : null}
 
-      <div className="admin-row" style={{ marginBottom: 14 }}>
-        <button
-          className={`admin-btn admin-btn--sm ${jsonMode ? "" : "admin-btn--primary"}`}
-          type="button"
-          onClick={() => setJsonMode(false)}
-        >
-          Fields
-        </button>
-        <button
-          className={`admin-btn admin-btn--sm ${jsonMode ? "admin-btn--primary" : ""}`}
-          type="button"
-          onClick={() => {
-            setJsonText(JSON.stringify(data, null, 2));
-            setJsonMode(true);
-          }}
-        >
-          JSON
-        </button>
-        <label className="admin-row" style={{ marginLeft: "auto", fontSize: 13, gap: 6 }}>
-          <input
-            type="checkbox"
-            checked={visible}
-            onChange={(event) => setVisible(event.target.checked)}
-          />
-          Visible
-        </label>
-      </div>
-
-      {jsonMode ? (
-        <textarea
-          className="admin-textarea admin-textarea--code"
-          value={jsonText}
-          onChange={(event) => setJsonText(event.target.value)}
-          spellCheck={false}
-        />
+      {advanced ? (
+        <>
+          <div className="admin-field">
+            <label>Advanced — item data (JSON)</label>
+            <textarea
+              className="admin-textarea admin-textarea--code"
+              value={jsonText}
+              onChange={(event) => setJsonText(event.target.value)}
+              spellCheck={false}
+            />
+          </div>
+          <button className="admin-btn admin-btn--sm" type="button" onClick={() => setAdvanced(false)}>
+            Back to the simple form
+          </button>
+        </>
       ) : (
         <>
-          {Object.entries(data).map(([key, value]) => {
-            const isLong = LONG_KEYS.has(key) || (typeof value === "string" && value.length > 90);
+          {fields.map((field) => {
+            const value = data[field.key] ?? "";
             return (
-              <div className="admin-field" key={key}>
-                <label style={{ display: "flex", justifyContent: "space-between" }}>
-                  <span>{key}</span>
-                  <button
-                    type="button"
-                    className="admin-btn admin-btn--ghost admin-btn--sm"
-                    onClick={() => removeField(key)}
-                  >
-                    Remove
-                  </button>
-                </label>
-                {isLong ? (
+              <div
+                className={`admin-field ${field.type === "textarea" ? "" : ""}`}
+                key={field.key}
+              >
+                <label htmlFor={`item-${field.key}`}>{field.label}</label>
+                {field.type === "textarea" ? (
                   <textarea
+                    id={`item-${field.key}`}
                     className="admin-textarea"
-                    value={typeof value === "string" ? value : JSON.stringify(value, null, 2)}
-                    onChange={(event) => updateField(key, event.target.value)}
+                    value={value}
+                    placeholder={field.placeholder}
+                    onChange={(event) => update(field.key, event.target.value)}
                   />
+                ) : field.type === "select" ? (
+                  <select
+                    id={`item-${field.key}`}
+                    className="admin-select"
+                    value={value}
+                    onChange={(event) => update(field.key, event.target.value)}
+                  >
+                    {(field.options || []).map((option) => (
+                      <option key={option} value={option}>
+                        {option}
+                      </option>
+                    ))}
+                  </select>
                 ) : (
                   <input
+                    id={`item-${field.key}`}
                     className="admin-input"
-                    value={typeof value === "string" ? value : JSON.stringify(value)}
-                    onChange={(event) => updateField(key, event.target.value)}
+                    value={value}
+                    placeholder={field.placeholder}
+                    onChange={(event) => update(field.key, event.target.value)}
                   />
                 )}
               </div>
             );
           })}
 
-          <div className="admin-row" style={{ marginBottom: 16 }}>
-            <input
-              className="admin-input"
-              placeholder="New field name (e.g. title)"
-              value={newKey}
-              onChange={(event) => setNewKey(event.target.value)}
-              onKeyDown={(event) => {
-                if (event.key === "Enter") {
-                  event.preventDefault();
-                  addField();
-                }
-              }}
-              style={{ maxWidth: 260 }}
-            />
-            <button className="admin-btn admin-btn--sm" type="button" onClick={addField}>
-              Add field
-            </button>
-          </div>
+          <button
+            className="admin-btn admin-btn--ghost admin-btn--sm"
+            type="button"
+            onClick={() => {
+              setJsonText(JSON.stringify(data, null, 2));
+              setAdvanced(true);
+            }}
+          >
+            Advanced (JSON)
+          </button>
         </>
       )}
 
-      <div className="admin-two-col">
+      {hasImage ? (
         <div className="admin-field">
-          <label>Image</label>
+          <label>Photo</label>
           <div className="admin-row">
-            {imageUrl ? (
-              <img src={imageUrl} alt="" style={{ width: 64, height: 48, objectFit: "cover", borderRadius: 6 }} />
-            ) : null}
-            <button className="admin-btn admin-btn--sm" type="button" onClick={() => chooseImage("main")}>
-              {imageId ? "Change" : "Choose image"}
+            {imageUrl ? <img className="admin-photo-preview" src={imageUrl} alt="" /> : null}
+            <button className="admin-btn admin-btn--sm" type="button" onClick={chooseImage}>
+              {imageId ? "Change photo" : "Choose photo"}
             </button>
             {imageId ? (
               <button
@@ -190,29 +153,20 @@ export default function ItemEditor({ item, onSaved, onCancel, onPickImage }) {
             ) : null}
           </div>
         </div>
+      ) : null}
 
-        <div className="admin-field">
-          <label>Mobile image (optional)</label>
-          <div className="admin-row">
-            <button className="admin-btn admin-btn--sm" type="button" onClick={() => chooseImage("mobile")}>
-              {mobileId ? "Change" : "Choose image"}
-            </button>
-            {mobileId ? (
-              <button
-                className="admin-btn admin-btn--sm admin-btn--danger"
-                type="button"
-                onClick={() => setMobileId("")}
-              >
-                Remove
-              </button>
-            ) : null}
-          </div>
-        </div>
-      </div>
+      <label className="admin-row admin-check">
+        <input
+          type="checkbox"
+          checked={visible}
+          onChange={(event) => setVisible(event.target.checked)}
+        />
+        Show this on the website
+      </label>
 
       <div className="admin-row">
         <button className="admin-btn admin-btn--primary" type="button" onClick={save} disabled={busy}>
-          {busy ? "Saving…" : "Save item"}
+          {busy ? "Saving…" : "Save"}
         </button>
         <button className="admin-btn" type="button" onClick={onCancel}>
           Cancel

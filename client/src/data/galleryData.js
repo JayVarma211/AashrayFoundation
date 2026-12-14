@@ -75,7 +75,7 @@ const galleryData = [
   {
     id: 1,
     title: "Vidhyalay",
-    image: '/images/gallery/school1.jpg',
+    image: 'https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246454/ashray/gallery/school1.jpg',
     description: "We ensure quality education for every child.",
     link: '#',
   },
@@ -83,7 +83,7 @@ const galleryData = [
   {
     id: 2,
     title: "Nari Tarang",
-    image: "/images/gallery/naritarang1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246444/ashray/gallery/naritarang1.jpg",
     description: "Empowering women with skills and confidence.",
     link: '#',
   },
@@ -91,7 +91,7 @@ const galleryData = [
   {
     id: 3,
     title: "Zero Hunger Drive",
-    image: "/images/gallery/hunger5.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246420/ashray/gallery/hunger5.jpg",
     description: "No one should sleep hungry.",
     link: '#',
   },
@@ -99,7 +99,7 @@ const galleryData = [
   {
     id: 4,
     title: "Project JAL",
-    image: "/images/gallery/jal7.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246434/ashray/gallery/jal7.jpg",
     description: "Clean water for healthy life.",
     link: '#',
   },
@@ -107,7 +107,7 @@ const galleryData = [
   {
     id: 5,
     title: "Ashray Ka Aashra",
-    image: "/images/gallery/aka3.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246413/ashray/gallery/aka3.jpg",
     description: "Care and hope for orphan children.",
     link: '#',
   },
@@ -115,7 +115,7 @@ const galleryData = [
   {
     id: 6,
     title: "Life-Line",
-    image: "/images/medical/img3.jpeg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246495/ashray/medical/img3.jpg",
     description: "Life-saving medical support.",
     link: '#',
   },
@@ -123,7 +123,7 @@ const galleryData = [
   {
     id: 7,
     title: "Sahara",
-    image: "/images/gallery/sahara1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246449/ashray/gallery/sahara1.jpg",
     description: "Dignity and care for elders.",
     link: '#',
   },
@@ -131,7 +131,7 @@ const galleryData = [
   {
     id: 8,
     title: "Pashupremi",
-    image: "/images/gallery/pashu1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246446/ashray/gallery/pashu1.jpg",
     description: "Compassion for Every Paw.",
     link: '#',
   },

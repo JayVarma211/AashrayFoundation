@@ -1,18 +1,24 @@
 import { useEffect, useRef, useState } from "react";
 import {
+  adminCreateItem,
   adminDeleteMedia,
+  adminListGalleries,
   adminListMedia,
   adminPatchMedia,
+  replaceMediaFile,
   uploadMedia,
 } from "../lib/api";
 
 export default function MediaLibrary() {
   const [items, setItems] = useState([]);
+  const [galleries, setGalleries] = useState([]);
   const [query, setQuery] = useState("");
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [notice, setNotice] = useState("");
   const [editing, setEditing] = useState(null);
+  const [galleryFor, setGalleryFor] = useState(null);
   const fileRef = useRef(null);
 
   function load(search = query) {
@@ -25,8 +31,31 @@ export default function MediaLibrary() {
 
   useEffect(() => {
     load("");
+    adminListGalleries()
+      .then((data) => setGalleries(data.galleries || []))
+      .catch(() => setGalleries([]));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  async function addToGallery(media, album) {
+    try {
+      await adminCreateItem({
+        section_id: album.id,
+        data: { title: media.title || "" },
+        image_id: media.id,
+      });
+      setGalleries((current) =>
+        current.map((entry) =>
+          entry.id === album.id ? { ...entry, item_count: entry.item_count + 1 } : entry,
+        ),
+      );
+      setGalleryFor(null);
+      setNotice(`Added to “${album.heading || album.page_name}”.`);
+      setTimeout(() => setNotice(""), 4000);
+    } catch (err) {
+      setError(err.message);
+    }
+  }
 
   async function handleUpload(event) {
     const file = event.target.files?.[0];
@@ -44,22 +73,42 @@ export default function MediaLibrary() {
     }
   }
 
-  async function handleDelete(media) {
-    if (!window.confirm(`Delete "${media.title || media.storage_key}"?`)) return;
-    try {
-      await adminDeleteMedia(media.id);
-      setItems((current) => current.filter((item) => item.id !== media.id));
-    } catch (err) {
-      setError(err.message);
-    }
-  }
-
   async function saveDetails(event) {
     event.preventDefault();
     try {
       const { media } = await adminPatchMedia(editing);
       setItems((current) => current.map((item) => (item.id === media.id ? media : item)));
       setEditing(null);
+    } catch (err) {
+      setError(err.message);
+    }
+  }
+
+  async function replaceImage(file) {
+    if (!file) return;
+    setBusy(true);
+    setError("");
+    try {
+      const media = await replaceMediaFile(editing.id, file);
+      setItems((current) => current.map((item) => (item.id === media.id ? media : item)));
+      setEditing(media);
+      setNotice("Image replaced everywhere it is used.");
+      setTimeout(() => setNotice(""), 4000);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function deleteEditing() {
+    if (!window.confirm("Delete this image? It will be removed from the website too.")) return;
+    try {
+      await adminDeleteMedia(editing.id);
+      setItems((current) => current.filter((item) => item.id !== editing.id));
+      setEditing(null);
+      setNotice("Image deleted.");
+      setTimeout(() => setNotice(""), 4000);
     } catch (err) {
       setError(err.message);
     }
@@ -96,6 +145,10 @@ export default function MediaLibrary() {
         </div>
 
         {error ? <div className="admin-error">{error}</div> : null}
+        {notice ? <div className="admin-success">{notice}</div> : null}
+        <p className="admin-muted" style={{ marginTop: 0 }}>
+          Upload a photo, then click <strong>Gallery</strong> to place it in an album.
+        </p>
         {loading ? <p className="admin-muted">Loading…</p> : null}
         {!loading && items.length === 0 ? <p className="admin-muted">No media yet.</p> : null}
 
@@ -113,6 +166,15 @@ export default function MediaLibrary() {
                 {media.title || media.storage_key}
               </div>
               <div className="admin-row" style={{ padding: "0 10px 10px", gap: 6 }}>
+                {media.kind !== "pdf" ? (
+                  <button
+                    className="admin-btn admin-btn--sm"
+                    type="button"
+                    onClick={() => setGalleryFor(media)}
+                  >
+                    Gallery
+                  </button>
+                ) : null}
                 <button
                   className="admin-btn admin-btn--sm"
                   type="button"
@@ -120,24 +182,52 @@ export default function MediaLibrary() {
                 >
                   Details
                 </button>
-                <button
-                  className="admin-btn admin-btn--sm admin-btn--danger"
-                  type="button"
-                  onClick={() => handleDelete(media)}
-                >
-                  Delete
-                </button>
               </div>
             </div>
           ))}
         </div>
       </div>
 
+      {galleryFor ? (
+        <div className="admin-modal-backdrop" onClick={() => setGalleryFor(null)}>
+          <div
+            className="admin-modal"
+            style={{ width: 560 }}
+            onClick={(event) => event.stopPropagation()}
+          >
+            <div className="admin-modal-head">
+              <h2>Add this photo to a gallery</h2>
+              <button className="admin-btn admin-btn--sm" type="button" onClick={() => setGalleryFor(null)}>
+                Close
+              </button>
+            </div>
+            <div className="admin-modal-body">
+              {galleries.length === 0 ? (
+                <p className="admin-muted">No gallery albums found. Create one from a page first.</p>
+              ) : null}
+              {galleries.map((album) => (
+                <button
+                  key={album.id}
+                  className="admin-gallery-target"
+                  type="button"
+                  onClick={() => addToGallery(galleryFor, album)}
+                >
+                  <strong>{album.heading || "Gallery"}</strong>
+                  <span>
+                    {album.page_name} · {album.item_count} photo{album.item_count === 1 ? "" : "s"}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      ) : null}
+
       {editing ? (
         <div className="admin-modal-backdrop" onClick={() => setEditing(null)}>
           <form
             className="admin-modal"
-            style={{ width: 480 }}
+            style={{ width: 560 }}
             onClick={(event) => event.stopPropagation()}
             onSubmit={saveDetails}
           >
@@ -148,6 +238,33 @@ export default function MediaLibrary() {
               </button>
             </div>
             <div className="admin-modal-body">
+              <div className="admin-media-preview">
+                {editing.kind === "pdf" ? (
+                  <span>PDF document</span>
+                ) : (
+                  <img src={editing.url} alt={editing.alt || ""} />
+                )}
+              </div>
+
+              <div className="admin-row" style={{ marginBottom: 14 }}>
+                <label className="admin-btn admin-btn--primary admin-btn--sm">
+                  {busy ? "Uploading…" : "Replace image"}
+                  <input
+                    type="file"
+                    accept="image/*"
+                    hidden
+                    disabled={busy}
+                    onChange={(event) => {
+                      replaceImage(event.target.files?.[0]);
+                      event.target.value = "";
+                    }}
+                  />
+                </label>
+                <span className="admin-muted">
+                  Upload a new file to use instead of this image. Pages that use it update automatically.
+                </span>
+              </div>
+
               <div className="admin-field">
                 <label>Title</label>
                 <input
@@ -157,16 +274,33 @@ export default function MediaLibrary() {
                 />
               </div>
               <div className="admin-field">
-                <label>Alt text</label>
+                <label>Alt text (for accessibility)</label>
                 <input
                   className="admin-input"
                   value={editing.alt || ""}
                   onChange={(event) => setEditing({ ...editing, alt: event.target.value })}
                 />
               </div>
-              <button className="admin-btn admin-btn--primary" type="submit">
-                Save
-              </button>
+
+              <div className="admin-muted" style={{ marginBottom: 16 }}>
+                {editing.width && editing.height ? `${editing.width} × ${editing.height}px · ` : ""}
+                {editing.size_bytes ? `${(editing.size_bytes / 1024).toFixed(0)} KB · ` : ""}
+                {editing.mime}
+              </div>
+
+              <div className="admin-row">
+                <button className="admin-btn admin-btn--primary" type="submit" disabled={busy}>
+                  Save details
+                </button>
+                <button
+                  className="admin-btn admin-btn--danger"
+                  type="button"
+                  onClick={deleteEditing}
+                  disabled={busy}
+                >
+                  Delete image
+                </button>
+              </div>
             </div>
           </form>
         </div>

@@ -30,8 +30,8 @@ const MedicalSupportStatic = () => {
     <div className="medical-page">
       <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile-photo.jpg" />
-          <img src="/images/banner.jpg" alt="Medical Appeals" />
+          <source media="(max-width: 768px)" srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246344/ashray/banner-mobile-photo.jpg" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" alt="Medical Appeals" />
         </picture>
       </section>
 

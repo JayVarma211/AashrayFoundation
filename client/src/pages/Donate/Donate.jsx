@@ -211,7 +211,7 @@ function DonateStatic() {
       currency: "INR",
       name: "Ashray for Life Foundation",
       description: `Donation for ${cause.label}`,
-      image: "/images/Ashray Foundation logo.png",
+      image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246342/ashray/Ashray-Foundation-logo.png",
       prefill: {
         name: form.name || "Donor",
         email: form.email || "donor@example.com",
@@ -239,8 +239,8 @@ function DonateStatic() {
       <div className="donate-page">
       {/* <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile7.png" />
-          <img src="/images/banner.jpg" alt="Donate" />
+          <source media="(max-width: 768px)" srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246379/ashray/banner-mobile7.jpg" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" alt="Donate" />
         </picture>
       </section> */}
       <section className="donate-hero">
@@ -272,8 +272,8 @@ function DonateStatic() {
     <div className="donate-page">
       {/* <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile7.png" />
-          <img src="/images/banner.jpg" alt="Donate" />
+          <source media="(max-width: 768px)" srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246379/ashray/banner-mobile7.jpg" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" alt="Donate" />
         </picture>
       </section> */}
       <section className="donate-hero">
@@ -468,7 +468,7 @@ function DonateStatic() {
             </div>
             <div className="bank-qr">
               <QrCode
-                src="/images/qr-code.jpeg"
+                src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246550/ashray/qr-code.jpg"
                 alt="Donation QR code"
                 className="donate-qr"
               />

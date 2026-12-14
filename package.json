@@ -11,6 +11,9 @@
     "preview": "vite preview client",
     "db:schema": "node --env-file=.env.local server/db/apply-schema.mjs",
     "db:seed": "node --env-file=.env.local server/db/seed.mjs",
+    "media:migrate": "node --env-file=.env.local server/db/migrate-cloudinary.mjs",
+    "media:apply-db": "node --env-file=.env.local server/db/apply-cloudinary-manifest.mjs",
+    "media:apply-code": "node --env-file=.env.local server/db/apply-cloudinary-code.mjs",
     "smoke:render": "node scripts/smoke-render.mjs",
     "smoke:admin": "node scripts/smoke-admin.mjs",
     "test:e2e": "node --env-file=.env.local scripts/e2e-admin.mjs"
@@ -28,6 +31,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.2.0",
     "puppeteer-core": "^26.1.0",
+    "sharp": "^0.35.6",
     "vite": "^5.0.0"
   }
 }

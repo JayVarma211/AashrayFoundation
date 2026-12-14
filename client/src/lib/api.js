@@ -107,6 +107,8 @@ export const adminDeleteItem = (id) =>
 export const adminReorderItems = (ids) =>
   request("/api/admin/items/reorder", { method: "POST", body: { ids } });
 
+export const adminListGalleries = (signal) => request("/api/admin/galleries", { signal });
+
 export const adminListMedia = (params = {}, signal) => {
   const query = new URLSearchParams(
     Object.entries(params).filter(([, value]) => value !== undefined && value !== ""),
@@ -115,32 +117,129 @@ export const adminListMedia = (params = {}, signal) => {
 };
 
 /**
- * Full browser → storage → database upload. Returns the media row.
- * `file` is a File from an <input type="file">.
+ * Resize + compress an image in the browser before it goes to Cloudinary.
+ * Returns the original file unchanged for PDFs, GIFs and SVGs.
  */
-export async function uploadMedia(file, { alt, title, width, height } = {}) {
+async function compressImage(file, { maxDimension = 2000, quality = 0.85 } = {}) {
+  const skip =
+    !file.type.startsWith("image/") ||
+    file.type === "image/gif" ||
+    file.type === "image/svg+xml";
+
+  if (skip) {
+    return { blob: file, name: file.name, type: file.type, width: null, height: null };
+  }
+
+  let bitmap;
+  try {
+    bitmap = await createImageBitmap(file);
+  } catch {
+    return { blob: file, name: file.name, type: file.type, width: null, height: null };
+  }
+
+  const sourceWidth = bitmap.width;
+  const sourceHeight = bitmap.height;
+  const scale = Math.min(1, maxDimension / Math.max(sourceWidth, sourceHeight));
+  const width = Math.max(1, Math.round(sourceWidth * scale));
+  const height = Math.max(1, Math.round(sourceHeight * scale));
+
+  const canvas = document.createElement("canvas");
+  canvas.width = width;
+  canvas.height = height;
+  canvas.getContext("2d").drawImage(bitmap, 0, 0, width, height);
+  if (typeof bitmap.close === "function") bitmap.close();
+
+  // Keep the familiar format: PNG stays PNG (transparency), everything else
+  // becomes a compressed JPEG. Cloudinary still serves WebP/AVIF via f_auto.
+  const keepPng = file.type === "image/png";
+  const outputType = keepPng ? "image/png" : "image/jpeg";
+  const outputExt = keepPng ? "png" : "jpg";
+  const blob = await new Promise((resolve) => canvas.toBlob(resolve, outputType, quality));
+
+  if (!blob || blob.size >= file.size) {
+    return { blob: file, name: file.name, type: file.type, width: sourceWidth, height: sourceHeight };
+  }
+
+  return {
+    blob,
+    name: file.name.replace(/\.[^.]+$/, "") + "." + outputExt,
+    type: outputType,
+    width,
+    height,
+  };
+}
+
+/**
+ * Upload an image/PDF to Cloudinary.
+ * 1. compress in the browser
+ * 2. ask the API for a signature
+ * 3. POST straight to Cloudinary
+ * 4. register the asset in Postgres
+ */
+export async function uploadToCloudinary(file) {
+  const prepared = await compressImage(file);
+
   const sign = await request("/api/admin/media/sign", {
     method: "POST",
-    body: { filename: file.name, contentType: file.type, size: file.size },
+    body: { filename: prepared.name, contentType: prepared.type, size: prepared.blob.size },
   });
 
-  const put = await fetch(sign.uploadUrl, {
-    method: "PUT",
-    headers: sign.headers,
-    body: file,
-  });
+  const form = new FormData();
+  form.append("file", prepared.blob, prepared.name);
+  form.append("api_key", sign.apiKey);
+  form.append("timestamp", String(sign.timestamp));
+  form.append("signature", sign.signature);
+  form.append("folder", sign.folder);
 
-  if (!put.ok) throw new ApiError(put.status, { error: "Upload to storage failed" });
+  const response = await fetch(sign.uploadUrl, { method: "POST", body: form });
+  const uploaded = await response.json().catch(() => ({}));
+
+  if (!response.ok) {
+    throw new ApiError(response.status, {
+      error: uploaded?.error?.message || "Cloudinary upload failed",
+    });
+  }
+
+  return { uploaded, prepared };
+}
+
+export async function uploadMedia(file, { alt, title } = {}) {
+  const { uploaded, prepared } = await uploadToCloudinary(file);
 
   const { media } = await request("/api/admin/media/complete", {
     method: "POST",
     body: {
-      key: sign.key,
-      contentType: file.type,
-      width,
-      height,
+      public_id: uploaded.public_id,
+      secure_url: uploaded.secure_url,
+      format: uploaded.format,
+      bytes: uploaded.bytes,
+      resource_type: uploaded.resource_type,
+      original_filename: uploaded.original_filename || file.name,
+      width: uploaded.width ?? prepared.width,
+      height: uploaded.height ?? prepared.height,
       alt: alt ?? null,
       title: title ?? file.name,
+    },
+  });
+
+  return media;
+}
+
+/** Replace the file behind an existing media row, keeping its references. */
+export async function replaceMediaFile(id, file) {
+  const { uploaded, prepared } = await uploadToCloudinary(file);
+
+  const { media } = await request("/api/admin/media/replace", {
+    method: "POST",
+    body: {
+      id,
+      public_id: uploaded.public_id,
+      secure_url: uploaded.secure_url,
+      format: uploaded.format,
+      bytes: uploaded.bytes,
+      resource_type: uploaded.resource_type,
+      width: uploaded.width ?? prepared.width,
+      height: uploaded.height ?? prepared.height,
     },
   });
 

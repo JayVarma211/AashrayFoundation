@@ -4,12 +4,12 @@ import { Link } from "react-router-dom";
 import "./WomenEmpowerment.css";
 
 const galleryImages = [
-  { id: 1, src: "/images/NariTarang/img2.jpg", alt: "Women Empowerment" },
-  { id: 2, src: "/images/NariTarang/img3.jpg", alt: "Vocational Training" },
-  { id: 3, src: "/images/NariTarang/img4.jpg", alt: "Skill Development" },
-  { id: 4, src: "/images/NariTarang/img5.jpg", alt: "Women Entrepreneurs" },
-  { id: 5, src: "/images/NariTarang/img6.jpg", alt: "Community Support" },
-  { id: 6, src: "/images/NariTarang/img1.jpg", alt: "Education For Girls" },
+  { id: 1, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246507/ashray/NariTarang/img2.jpg", alt: "Women Empowerment" },
+  { id: 2, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246508/ashray/NariTarang/img3.jpg", alt: "Vocational Training" },
+  { id: 3, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246510/ashray/NariTarang/img4.jpg", alt: "Skill Development" },
+  { id: 4, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246511/ashray/NariTarang/img5.jpg", alt: "Women Entrepreneurs" },
+  { id: 5, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246513/ashray/NariTarang/img6.jpg", alt: "Community Support" },
+  { id: 6, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246506/ashray/NariTarang/img1.jpg", alt: "Education For Girls" },
 ];
 
 const focusAreas = [
@@ -62,7 +62,7 @@ function WomenEmpowermentStatic() {
   }, []);
 
   return (
-    <div className="womens-page" style={{ '--hero-img': 'url(/images/NariTarang/img2.jpg)' }}>
+    <div className="womens-page" style={{ '--hero-img': 'url(https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246507/ashray/NariTarang/img2.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
         <div className="detail-hero-shape detail-hero-shape--1" />
@@ -104,7 +104,7 @@ function WomenEmpowermentStatic() {
             </div>
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
-                <img src="/images/NariTarang/Q9.jpg" alt="Women Empowerment" />
+                <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246517/ashray/NariTarang/Q9.jpg" alt="Women Empowerment" />
               </div>
             </div>
           </div>

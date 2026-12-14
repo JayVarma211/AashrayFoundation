@@ -24,7 +24,7 @@ export default function AdminLayout({ user, onLogout, children }) {
     <div className="admin-shell">
       <aside className="admin-sidebar">
         <div className="admin-brand">
-          <img src="/images/Ashray Foundation logo.png" alt="" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246342/ashray/Ashray-Foundation-logo.png" alt="" />
           <span>Ashray CMS</span>
         </div>
 

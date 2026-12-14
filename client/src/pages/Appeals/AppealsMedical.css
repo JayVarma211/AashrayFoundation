@@ -18,7 +18,7 @@
   margin: 0;
   overflow: hidden;
   border-radius: 0;
-  background: url("/images/medical/img2.jpeg") center 35% / cover no-repeat;
+  background: url("https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246494/ashray/medical/img2.jpg") center 35% / cover no-repeat;
 }
 
 .medical-hero::before {

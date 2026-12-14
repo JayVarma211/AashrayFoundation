@@ -4,12 +4,12 @@ import { Link } from "react-router-dom";
 import "./PashuPremi.css";
 
 const galleryImages = [
-  { id: 1, src: "/images/Pashu/img1.jpg", alt: "Stray Animal Care" },
-  { id: 2, src: "/images/Pashu/img2.jpg", alt: "Animal Rescue" },
-  { id: 3, src: "/images/Pashu/img3.jpg", alt: "Veterinary Care" },
-  { id: 4, src: "/images/Pashu/img4.jpg", alt: "Animal Compassion" },
-  { id: 5, src: "/images/Pashu/img5.jpg", alt: "Pet Care" },
-  { id: 6, src: "/images/Pashu/img6.jpg", alt: "Shelter Support" },
+  { id: 1, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246541/ashray/Pashu/img1.jpg", alt: "Stray Animal Care" },
+  { id: 2, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246542/ashray/Pashu/img2.jpg", alt: "Animal Rescue" },
+  { id: 3, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246543/ashray/Pashu/img3.jpg", alt: "Veterinary Care" },
+  { id: 4, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246546/ashray/Pashu/img4.jpg", alt: "Animal Compassion" },
+  { id: 5, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246547/ashray/Pashu/img5.jpg", alt: "Pet Care" },
+  { id: 6, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246548/ashray/Pashu/img6.jpg", alt: "Shelter Support" },
 ];
 
 const missions = [
@@ -58,7 +58,7 @@ function PashuPremiStatic() {
   }, []);
 
   return (
-    <div className="pashu-page" style={{ '--hero-img': 'url(/images/Pashu/img2.jpg)' }}>
+    <div className="pashu-page" style={{ '--hero-img': 'url(https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246542/ashray/Pashu/img2.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
         <div className="detail-hero-shape detail-hero-shape--1" />
@@ -100,7 +100,7 @@ function PashuPremiStatic() {
             </div>
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
-                <img src="/images/Pashu/img1.jpg" alt="Stray animal care" />
+                <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246541/ashray/Pashu/img1.jpg" alt="Stray animal care" />
               </div>
             </div>
           </div>

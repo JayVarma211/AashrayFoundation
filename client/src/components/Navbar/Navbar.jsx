@@ -60,7 +60,7 @@ function Navbar() {
           dropdown: item.children || item.dropdown,
         }))
       : defaultNavLinks;
-  const logoSrc = org.logo || '/images/Ashray Foundation logo.png';
+  const logoSrc = org.logo || 'https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246342/ashray/Ashray-Foundation-logo.png';
   const orgName = org.name || 'Ashray for Life Foundation';
 
   useEffect(() => {

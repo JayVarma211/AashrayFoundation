@@ -1,0 +1,1552 @@
+{
+  "/images/AKA.jpg": {
+    "local": "/images/AKA.jpg",
+    "publicId": "ashray/AKA",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246331/ashray/AKA.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 124706,
+    "originalBytes": 159327
+  },
+  "/images/Ashray/img1.jpg": {
+    "local": "/images/Ashray/img1.jpg",
+    "publicId": "ashray/Ashray/img1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246333/ashray/Ashray/img1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 182168,
+    "originalBytes": 203876
+  },
+  "/images/Ashray/img2.jpg": {
+    "local": "/images/Ashray/img2.jpg",
+    "publicId": "ashray/Ashray/img2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246334/ashray/Ashray/img2.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 169230,
+    "originalBytes": 222030
+  },
+  "/images/Ashray/img3.jpg": {
+    "local": "/images/Ashray/img3.jpg",
+    "publicId": "ashray/Ashray/img3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246335/ashray/Ashray/img3.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 308009,
+    "originalBytes": 387592
+  },
+  "/images/Ashray/img4.jpg": {
+    "local": "/images/Ashray/img4.jpg",
+    "publicId": "ashray/Ashray/img4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246337/ashray/Ashray/img4.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 273109,
+    "originalBytes": 353543
+  },
+  "/images/Ashray/img5.jpg": {
+    "local": "/images/Ashray/img5.jpg",
+    "publicId": "ashray/Ashray/img5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246339/ashray/Ashray/img5.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 209768,
+    "originalBytes": 267012
+  },
+  "/images/Ashray/img6.jpg": {
+    "local": "/images/Ashray/img6.jpg",
+    "publicId": "ashray/Ashray/img6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246341/ashray/Ashray/img6.jpg",
+    "width": 1600,
+    "height": 1200,
+    "format": "jpg",
+    "bytes": 205894,
+    "originalBytes": 271165
+  },
+  "/images/Ashray Foundation logo.png": {
+    "local": "/images/Ashray Foundation logo.png",
+    "publicId": "ashray/Ashray-Foundation-logo",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246342/ashray/Ashray-Foundation-logo.png",
+    "width": 1600,
+    "height": 900,
+    "format": "png",
+    "bytes": 26437,
+    "originalBytes": 126246
+  },
+  "/images/Ashraybanner.jpg": {
+    "local": "/images/Ashraybanner.jpg",
+    "publicId": "ashray/Ashraybanner",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246344/ashray/Ashraybanner.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 120209,
+    "originalBytes": 153795
+  },
+  "/images/banner-mobile-photo.jpg": {
+    "local": "/images/banner-mobile-photo.jpg",
+    "publicId": "ashray/banner-mobile-photo",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246344/ashray/banner-mobile-photo.jpg",
+    "width": 720,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 91340,
+    "originalBytes": 116147
+  },
+  "/images/banner-mobile.jpeg": {
+    "local": "/images/banner-mobile.jpeg",
+    "publicId": "ashray/banner-mobile",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246346/ashray/banner-mobile.jpg",
+    "width": 900,
+    "height": 1600,
+    "format": "jpg",
+    "bytes": 164245,
+    "originalBytes": 298209
+  },
+  "/images/banner-mobile1.png": {
+    "local": "/images/banner-mobile1.png",
+    "publicId": "ashray/banner-mobile1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246354/ashray/banner-mobile1.jpg",
+    "width": 1920,
+    "height": 3413,
+    "format": "jpg",
+    "bytes": 490901,
+    "originalBytes": 13243341
+  },
+  "/images/banner-mobile2.png": {
+    "local": "/images/banner-mobile2.png",
+    "publicId": "ashray/banner-mobile2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246358/ashray/banner-mobile2.jpg",
+    "width": 1920,
+    "height": 3413,
+    "format": "jpg",
+    "bytes": 512420,
+    "originalBytes": 11357987
+  },
+  "/images/banner-mobile3.png": {
+    "local": "/images/banner-mobile3.png",
+    "publicId": "ashray/banner-mobile3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246362/ashray/banner-mobile3.jpg",
+    "width": 1920,
+    "height": 3413,
+    "format": "jpg",
+    "bytes": 427661,
+    "originalBytes": 12229719
+  },
+  "/images/banner-mobile4.png": {
+    "local": "/images/banner-mobile4.png",
+    "publicId": "ashray/banner-mobile4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246366/ashray/banner-mobile4.jpg",
+    "width": 1920,
+    "height": 3413,
+    "format": "jpg",
+    "bytes": 490954,
+    "originalBytes": 12089182
+  },
+  "/images/banner-mobile5.png": {
+    "local": "/images/banner-mobile5.png",
+    "publicId": "ashray/banner-mobile5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246370/ashray/banner-mobile5.jpg",
+    "width": 1920,
+    "height": 3413,
+    "format": "jpg",
+    "bytes": 369035,
+    "originalBytes": 9920408
+  },
+  "/images/banner-mobile6.png": {
+    "local": "/images/banner-mobile6.png",
+    "publicId": "ashray/banner-mobile6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246375/ashray/banner-mobile6.jpg",
+    "width": 1920,
+    "height": 3413,
+    "format": "jpg",
+    "bytes": 425085,
+    "originalBytes": 11971100
+  },
+  "/images/banner-mobile7.png": {
+    "local": "/images/banner-mobile7.png",
+    "publicId": "ashray/banner-mobile7",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246379/ashray/banner-mobile7.jpg",
+    "width": 1920,
+    "height": 3413,
+    "format": "jpg",
+    "bytes": 450239,
+    "originalBytes": 13370608
+  },
+  "/images/banner-mobile8.png": {
+    "local": "/images/banner-mobile8.png",
+    "publicId": "ashray/banner-mobile8",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246383/ashray/banner-mobile8.jpg",
+    "width": 1920,
+    "height": 3413,
+    "format": "jpg",
+    "bytes": 435068,
+    "originalBytes": 12362414
+  },
+  "/images/banner.jpg": {
+    "local": "/images/banner.jpg",
+    "publicId": "ashray/banner",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246384/ashray/banner.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 159245,
+    "originalBytes": 205901
+  },
+  "/images/banner1.jpg": {
+    "local": "/images/banner1.jpg",
+    "publicId": "ashray/banner1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246386/ashray/banner1.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 237941,
+    "originalBytes": 265897
+  },
+  "/images/BUTTER.jpg": {
+    "local": "/images/BUTTER.jpg",
+    "publicId": "ashray/BUTTER",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246387/ashray/BUTTER.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 298909,
+    "originalBytes": 338887
+  },
+  "/images/education/Education1.jpg": {
+    "local": "/images/education/Education1.jpg",
+    "publicId": "ashray/education/Education1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246389/ashray/education/Education1.jpg",
+    "width": 1080,
+    "height": 1162,
+    "format": "jpg",
+    "bytes": 155036,
+    "originalBytes": 234538
+  },
+  "/images/education/Education2.jpg": {
+    "local": "/images/education/Education2.jpg",
+    "publicId": "ashray/education/Education2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246392/ashray/education/Education2.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 195857,
+    "originalBytes": 249526
+  },
+  "/images/education/Education3.jpg": {
+    "local": "/images/education/Education3.jpg",
+    "publicId": "ashray/education/Education3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246393/ashray/education/Education3.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 201284,
+    "originalBytes": 224060
+  },
+  "/images/education/Education4.jpg": {
+    "local": "/images/education/Education4.jpg",
+    "publicId": "ashray/education/Education4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246394/ashray/education/Education4.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 244284,
+    "originalBytes": 271894
+  },
+  "/images/education/Education5.jpg": {
+    "local": "/images/education/Education5.jpg",
+    "publicId": "ashray/education/Education5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246396/ashray/education/Education5.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 181541,
+    "originalBytes": 201826
+  },
+  "/images/education/Education6.jpg": {
+    "local": "/images/education/Education6.jpg",
+    "publicId": "ashray/education/Education6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246397/ashray/education/Education6.jpg",
+    "width": 1080,
+    "height": 1148,
+    "format": "jpg",
+    "bytes": 103770,
+    "originalBytes": 158765
+  },
+  "/images/education/Education78.jpg": {
+    "local": "/images/education/Education78.jpg",
+    "publicId": "ashray/education/Education78",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246399/ashray/education/Education78.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 265423,
+    "originalBytes": 335422
+  },
+  "/images/education/Educationhome.jpg": {
+    "local": "/images/education/Educationhome.jpg",
+    "publicId": "ashray/education/Educationhome",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246400/ashray/education/Educationhome.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 126970,
+    "originalBytes": 163007
+  },
+  "/images/education/img1.JPG": {
+    "local": "/images/education/img1.JPG",
+    "publicId": "ashray/education/img1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246403/ashray/education/img1.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 306335,
+    "originalBytes": 381335
+  },
+  "/images/education/img2.JPG": {
+    "local": "/images/education/img2.JPG",
+    "publicId": "ashray/education/img2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246405/ashray/education/img2.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 315177,
+    "originalBytes": 392370
+  },
+  "/images/facebook.png": {
+    "local": "/images/facebook.png",
+    "publicId": "ashray/facebook",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246409/ashray/facebook.png",
+    "width": 1493,
+    "height": 1493,
+    "format": "png",
+    "bytes": 217037,
+    "originalBytes": 689563
+  },
+  "/images/gallery/aka1.jpg": {
+    "local": "/images/gallery/aka1.jpg",
+    "publicId": "ashray/gallery/aka1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246410/ashray/gallery/aka1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 212133,
+    "originalBytes": 238366
+  },
+  "/images/gallery/aka2.jpg": {
+    "local": "/images/gallery/aka2.jpg",
+    "publicId": "ashray/gallery/aka2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246411/ashray/gallery/aka2.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 212133,
+    "originalBytes": 238366
+  },
+  "/images/gallery/aka3.jpg": {
+    "local": "/images/gallery/aka3.jpg",
+    "publicId": "ashray/gallery/aka3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246413/ashray/gallery/aka3.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 220026,
+    "originalBytes": 245250
+  },
+  "/images/gallery/hunger1.jpg": {
+    "local": "/images/gallery/hunger1.jpg",
+    "publicId": "ashray/gallery/hunger1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246414/ashray/gallery/hunger1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 208623,
+    "originalBytes": 233462
+  },
+  "/images/gallery/hunger2.jpg": {
+    "local": "/images/gallery/hunger2.jpg",
+    "publicId": "ashray/gallery/hunger2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246415/ashray/gallery/hunger2.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 159230,
+    "originalBytes": 180795
+  },
+  "/images/gallery/hunger3.jpg": {
+    "local": "/images/gallery/hunger3.jpg",
+    "publicId": "ashray/gallery/hunger3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246417/ashray/gallery/hunger3.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 305741,
+    "originalBytes": 345214
+  },
+  "/images/gallery/hunger4.jpg": {
+    "local": "/images/gallery/hunger4.jpg",
+    "publicId": "ashray/gallery/hunger4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246419/ashray/gallery/hunger4.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 290397,
+    "originalBytes": 325662
+  },
+  "/images/gallery/hunger5.jpg": {
+    "local": "/images/gallery/hunger5.jpg",
+    "publicId": "ashray/gallery/hunger5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246420/ashray/gallery/hunger5.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 210580,
+    "originalBytes": 234743
+  },
+  "/images/gallery/img3.jpg": {
+    "local": "/images/gallery/img3.jpg",
+    "publicId": "ashray/gallery/img3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246421/ashray/gallery/img3.jpg",
+    "width": 1087,
+    "height": 513,
+    "format": "jpg",
+    "bytes": 107236,
+    "originalBytes": 180841
+  },
+  "/images/gallery/img4.jpg": {
+    "local": "/images/gallery/img4.jpg",
+    "publicId": "ashray/gallery/img4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246424/ashray/gallery/img4.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 288289,
+    "originalBytes": 324217
+  },
+  "/images/gallery/img5.jpg": {
+    "local": "/images/gallery/img5.jpg",
+    "publicId": "ashray/gallery/img5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246426/ashray/gallery/img5.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 288806,
+    "originalBytes": 325746
+  },
+  "/images/gallery/jal1.jpg": {
+    "local": "/images/gallery/jal1.jpg",
+    "publicId": "ashray/gallery/jal1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246427/ashray/gallery/jal1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 235936,
+    "originalBytes": 263236
+  },
+  "/images/gallery/jal2.jpg": {
+    "local": "/images/gallery/jal2.jpg",
+    "publicId": "ashray/gallery/jal2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246428/ashray/gallery/jal2.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 247829,
+    "originalBytes": 274862
+  },
+  "/images/gallery/jal3.jpg": {
+    "local": "/images/gallery/jal3.jpg",
+    "publicId": "ashray/gallery/jal3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246431/ashray/gallery/jal3.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 258294,
+    "originalBytes": 288398
+  },
+  "/images/gallery/jal5.jpg": {
+    "local": "/images/gallery/jal5.jpg",
+    "publicId": "ashray/gallery/jal5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246432/ashray/gallery/jal5.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 256893,
+    "originalBytes": 287408
+  },
+  "/images/gallery/jal6.jpg": {
+    "local": "/images/gallery/jal6.jpg",
+    "publicId": "ashray/gallery/jal6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246433/ashray/gallery/jal6.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 225320,
+    "originalBytes": 251769
+  },
+  "/images/gallery/jal7.jpg": {
+    "local": "/images/gallery/jal7.jpg",
+    "publicId": "ashray/gallery/jal7",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246434/ashray/gallery/jal7.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 243693,
+    "originalBytes": 272698
+  },
+  "/images/gallery/jal8.jpg": {
+    "local": "/images/gallery/jal8.jpg",
+    "publicId": "ashray/gallery/jal8",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246435/ashray/gallery/jal8.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 190730,
+    "originalBytes": 212100
+  },
+  "/images/gallery/jalproject1.jpg": {
+    "local": "/images/gallery/jalproject1.jpg",
+    "publicId": "ashray/gallery/jalproject1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246437/ashray/gallery/jalproject1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 198365,
+    "originalBytes": 223149
+  },
+  "/images/gallery/nari1.jpg": {
+    "local": "/images/gallery/nari1.jpg",
+    "publicId": "ashray/gallery/nari1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246439/ashray/gallery/nari1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 300048,
+    "originalBytes": 337372
+  },
+  "/images/gallery/nari2.jpg": {
+    "local": "/images/gallery/nari2.jpg",
+    "publicId": "ashray/gallery/nari2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246440/ashray/gallery/nari2.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 278285,
+    "originalBytes": 309716
+  },
+  "/images/gallery/nari3.jpg": {
+    "local": "/images/gallery/nari3.jpg",
+    "publicId": "ashray/gallery/nari3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246441/ashray/gallery/nari3.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 244332,
+    "originalBytes": 273436
+  },
+  "/images/gallery/nari4.jpg": {
+    "local": "/images/gallery/nari4.jpg",
+    "publicId": "ashray/gallery/nari4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246442/ashray/gallery/nari4.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 257177,
+    "originalBytes": 289745
+  },
+  "/images/gallery/naritarang1.jpg": {
+    "local": "/images/gallery/naritarang1.jpg",
+    "publicId": "ashray/gallery/naritarang1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246444/ashray/gallery/naritarang1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 258032,
+    "originalBytes": 287632
+  },
+  "/images/gallery/pashu1.jpg": {
+    "local": "/images/gallery/pashu1.jpg",
+    "publicId": "ashray/gallery/pashu1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246446/ashray/gallery/pashu1.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 276437,
+    "originalBytes": 307560
+  },
+  "/images/gallery/pashu2.jpg": {
+    "local": "/images/gallery/pashu2.jpg",
+    "publicId": "ashray/gallery/pashu2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246447/ashray/gallery/pashu2.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 239326,
+    "originalBytes": 266480
+  },
+  "/images/gallery/pashu3.jpg": {
+    "local": "/images/gallery/pashu3.jpg",
+    "publicId": "ashray/gallery/pashu3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246448/ashray/gallery/pashu3.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 219369,
+    "originalBytes": 246056
+  },
+  "/images/gallery/sahara1.jpg": {
+    "local": "/images/gallery/sahara1.jpg",
+    "publicId": "ashray/gallery/sahara1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246449/ashray/gallery/sahara1.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 47502,
+    "originalBytes": 56347
+  },
+  "/images/gallery/sahara2.jpg": {
+    "local": "/images/gallery/sahara2.jpg",
+    "publicId": "ashray/gallery/sahara2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246450/ashray/gallery/sahara2.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 64470,
+    "originalBytes": 75801
+  },
+  "/images/gallery/sahara3.jpg": {
+    "local": "/images/gallery/sahara3.jpg",
+    "publicId": "ashray/gallery/sahara3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246451/ashray/gallery/sahara3.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 49233,
+    "originalBytes": 58169
+  },
+  "/images/gallery/sahara4.jpg": {
+    "local": "/images/gallery/sahara4.jpg",
+    "publicId": "ashray/gallery/sahara4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246451/ashray/gallery/sahara4.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 51704,
+    "originalBytes": 61142
+  },
+  "/images/gallery/school1.jpg": {
+    "local": "/images/gallery/school1.jpg",
+    "publicId": "ashray/gallery/school1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246454/ashray/gallery/school1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 225595,
+    "originalBytes": 249974
+  },
+  "/images/gallery/vidhyalay1.jpg": {
+    "local": "/images/gallery/vidhyalay1.jpg",
+    "publicId": "ashray/gallery/vidhyalay1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246455/ashray/gallery/vidhyalay1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 219911,
+    "originalBytes": 245647
+  },
+  "/images/gallery/vidhyalay2.jpg": {
+    "local": "/images/gallery/vidhyalay2.jpg",
+    "publicId": "ashray/gallery/vidhyalay2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246457/ashray/gallery/vidhyalay2.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 189457,
+    "originalBytes": 241468
+  },
+  "/images/gallery/vidhyalay3.jpg": {
+    "local": "/images/gallery/vidhyalay3.jpg",
+    "publicId": "ashray/gallery/vidhyalay3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246458/ashray/gallery/vidhyalay3.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 265423,
+    "originalBytes": 335422
+  },
+  "/images/gallery/vidhyalay4.jpg": {
+    "local": "/images/gallery/vidhyalay4.jpg",
+    "publicId": "ashray/gallery/vidhyalay4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246459/ashray/gallery/vidhyalay4.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 174165,
+    "originalBytes": 193806
+  },
+  "/images/gallery/vidhyalay5.JPG": {
+    "local": "/images/gallery/vidhyalay5.JPG",
+    "publicId": "ashray/gallery/vidhyalay5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246460/ashray/gallery/vidhyalay5.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 246345,
+    "originalBytes": 309771
+  },
+  "/images/gallery/zerohunger1.jpg": {
+    "local": "/images/gallery/zerohunger1.jpg",
+    "publicId": "ashray/gallery/zerohunger1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246462/ashray/gallery/zerohunger1.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 210580,
+    "originalBytes": 234743
+  },
+  "/images/instagram.png": {
+    "local": "/images/instagram.png",
+    "publicId": "ashray/instagram",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246479/ashray/instagram.png",
+    "width": 1442,
+    "height": 1396,
+    "format": "png",
+    "bytes": 302855,
+    "originalBytes": 985343
+  },
+  "/images/jal/img3.jpg": {
+    "local": "/images/jal/img3.jpg",
+    "publicId": "ashray/jal/img3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246480/ashray/jal/img3.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 225320,
+    "originalBytes": 251769
+  },
+  "/images/jal/img4.jpg": {
+    "local": "/images/jal/img4.jpg",
+    "publicId": "ashray/jal/img4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246482/ashray/jal/img4.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 198365,
+    "originalBytes": 223149
+  },
+  "/images/jal/img5.jpg": {
+    "local": "/images/jal/img5.jpg",
+    "publicId": "ashray/jal/img5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246484/ashray/jal/img5.jpg",
+    "width": 1600,
+    "height": 1131,
+    "format": "jpg",
+    "bytes": 319668,
+    "originalBytes": 398704
+  },
+  "/images/jal/imgjal1.jpg": {
+    "local": "/images/jal/imgjal1.jpg",
+    "publicId": "ashray/jal/imgjal1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246486/ashray/jal/imgjal1.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 300541,
+    "originalBytes": 375608
+  },
+  "/images/jal/imgjal2.jpg": {
+    "local": "/images/jal/imgjal2.jpg",
+    "publicId": "ashray/jal/imgjal2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246488/ashray/jal/imgjal2.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 271005,
+    "originalBytes": 335910
+  },
+  "/images/jal/imgjal6.jpg": {
+    "local": "/images/jal/imgjal6.jpg",
+    "publicId": "ashray/jal/imgjal6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246489/ashray/jal/imgjal6.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 224516,
+    "originalBytes": 281183
+  },
+  "/images/jal/jal.jpg": {
+    "local": "/images/jal/jal.jpg",
+    "publicId": "ashray/jal/jal",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246491/ashray/jal/jal.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 131398,
+    "originalBytes": 168322
+  },
+  "/images/jal/jal2.jpg": {
+    "local": "/images/jal/jal2.jpg",
+    "publicId": "ashray/jal/jal2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246493/ashray/jal/jal2.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 271005,
+    "originalBytes": 335910
+  },
+  "/images/medical/img2.jpeg": {
+    "local": "/images/medical/img2.jpeg",
+    "publicId": "ashray/medical/img2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246494/ashray/medical/img2.jpg",
+    "width": 583,
+    "height": 1280,
+    "format": "jpg",
+    "bytes": 164326,
+    "originalBytes": 155018
+  },
+  "/images/medical/img3.jpeg": {
+    "local": "/images/medical/img3.jpeg",
+    "publicId": "ashray/medical/img3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246495/ashray/medical/img3.jpg",
+    "width": 582,
+    "height": 572,
+    "format": "jpg",
+    "bytes": 69101,
+    "originalBytes": 77677
+  },
+  "/images/medical/img4.jpg": {
+    "local": "/images/medical/img4.jpg",
+    "publicId": "ashray/medical/img4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246497/ashray/medical/img4.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 199250,
+    "originalBytes": 251678
+  },
+  "/images/medical/img5.jpeg": {
+    "local": "/images/medical/img5.jpeg",
+    "publicId": "ashray/medical/img5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246497/ashray/medical/img5.jpg",
+    "width": 1366,
+    "height": 768,
+    "format": "jpg",
+    "bytes": 116488,
+    "originalBytes": 126445
+  },
+  "/images/medical/img5.jpg": {
+    "local": "/images/medical/img5.jpg",
+    "publicId": "ashray/medical/img5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246499/ashray/medical/img5.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 276626,
+    "originalBytes": 346252
+  },
+  "/images/medical/img6.jpeg": {
+    "local": "/images/medical/img6.jpeg",
+    "publicId": "ashray/medical/img6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246500/ashray/medical/img6.jpg",
+    "width": 1366,
+    "height": 768,
+    "format": "jpg",
+    "bytes": 119933,
+    "originalBytes": 132648
+  },
+  "/images/mission-bg.jpg": {
+    "local": "/images/mission-bg.jpg",
+    "publicId": "ashray/mission-bg",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246501/ashray/mission-bg.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 210580,
+    "originalBytes": 234743
+  },
+  "/images/NariTarang/AFLF INSTRA RING.png": {
+    "local": "/images/NariTarang/AFLF INSTRA RING.png",
+    "publicId": "ashray/NariTarang/AFLF-INSTRA-RING",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246503/ashray/NariTarang/AFLF-INSTRA-RING.png",
+    "width": 500,
+    "height": 500,
+    "format": "png",
+    "bytes": 8558,
+    "originalBytes": 31410
+  },
+  "/images/NariTarang/img1.jpg": {
+    "local": "/images/NariTarang/img1.jpg",
+    "publicId": "ashray/NariTarang/img1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246506/ashray/NariTarang/img1.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 316893,
+    "originalBytes": 392363
+  },
+  "/images/NariTarang/img2.jpg": {
+    "local": "/images/NariTarang/img2.jpg",
+    "publicId": "ashray/NariTarang/img2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246507/ashray/NariTarang/img2.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 203505,
+    "originalBytes": 226711
+  },
+  "/images/NariTarang/img3.jpg": {
+    "local": "/images/NariTarang/img3.jpg",
+    "publicId": "ashray/NariTarang/img3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246508/ashray/NariTarang/img3.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 271334,
+    "originalBytes": 339378
+  },
+  "/images/NariTarang/img4.jpg": {
+    "local": "/images/NariTarang/img4.jpg",
+    "publicId": "ashray/NariTarang/img4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246510/ashray/NariTarang/img4.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 258032,
+    "originalBytes": 287632
+  },
+  "/images/NariTarang/img5.jpg": {
+    "local": "/images/NariTarang/img5.jpg",
+    "publicId": "ashray/NariTarang/img5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246511/ashray/NariTarang/img5.jpg",
+    "width": 1080,
+    "height": 1073,
+    "format": "jpg",
+    "bytes": 205384,
+    "originalBytes": 317761
+  },
+  "/images/NariTarang/img6.jpg": {
+    "local": "/images/NariTarang/img6.jpg",
+    "publicId": "ashray/NariTarang/img6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246513/ashray/NariTarang/img6.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 231996,
+    "originalBytes": 257261
+  },
+  "/images/NariTarang/naariiiii.jpg": {
+    "local": "/images/NariTarang/naariiiii.jpg",
+    "publicId": "ashray/NariTarang/naariiiii",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246514/ashray/NariTarang/naariiiii.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 116157,
+    "originalBytes": 148468
+  },
+  "/images/NariTarang/Q15.jpg": {
+    "local": "/images/NariTarang/Q15.jpg",
+    "publicId": "ashray/NariTarang/Q15",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246515/ashray/NariTarang/Q15.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 140664,
+    "originalBytes": 158748
+  },
+  "/images/NariTarang/Q9.jpg": {
+    "local": "/images/NariTarang/Q9.jpg",
+    "publicId": "ashray/NariTarang/Q9",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246517/ashray/NariTarang/Q9.jpg",
+    "width": 1058,
+    "height": 1077,
+    "format": "jpg",
+    "bytes": 131744,
+    "originalBytes": 145255
+  },
+  "/images/oldage/img1.jpg": {
+    "local": "/images/oldage/img1.jpg",
+    "publicId": "ashray/oldage/img1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246518/ashray/oldage/img1.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 56218,
+    "originalBytes": 66295
+  },
+  "/images/oldage/img2.jpg": {
+    "local": "/images/oldage/img2.jpg",
+    "publicId": "ashray/oldage/img2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246519/ashray/oldage/img2.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 64470,
+    "originalBytes": 75801
+  },
+  "/images/oldage/img3.jpg": {
+    "local": "/images/oldage/img3.jpg",
+    "publicId": "ashray/oldage/img3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246520/ashray/oldage/img3.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 46592,
+    "originalBytes": 55478
+  },
+  "/images/oldage/img4.jpg": {
+    "local": "/images/oldage/img4.jpg",
+    "publicId": "ashray/oldage/img4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246520/ashray/oldage/img4.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 42908,
+    "originalBytes": 51634
+  },
+  "/images/oldage/img5.jpg": {
+    "local": "/images/oldage/img5.jpg",
+    "publicId": "ashray/oldage/img5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246522/ashray/oldage/img5.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 51704,
+    "originalBytes": 61142
+  },
+  "/images/oldage/img6.jpg": {
+    "local": "/images/oldage/img6.jpg",
+    "publicId": "ashray/oldage/img6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246522/ashray/oldage/img6.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 49233,
+    "originalBytes": 58169
+  },
+  "/images/oldage/img7.jpg": {
+    "local": "/images/oldage/img7.jpg",
+    "publicId": "ashray/oldage/img7",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246524/ashray/oldage/img7.jpg",
+    "width": 810,
+    "height": 350,
+    "format": "jpg",
+    "bytes": 47502,
+    "originalBytes": 56347
+  },
+  "/images/oldage.jpg": {
+    "local": "/images/oldage.jpg",
+    "publicId": "ashray/oldage",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246526/ashray/oldage.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 120209,
+    "originalBytes": 153795
+  },
+  "/images/partnerslogos/Q21.jpg": {
+    "local": "/images/partnerslogos/Q21.jpg",
+    "publicId": "ashray/partnerslogos/Q21",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246527/ashray/partnerslogos/Q21.jpg",
+    "width": 400,
+    "height": 60,
+    "format": "jpg",
+    "bytes": 6461,
+    "originalBytes": 9169
+  },
+  "/images/partnerslogos/Q22.jpg": {
+    "local": "/images/partnerslogos/Q22.jpg",
+    "publicId": "ashray/partnerslogos/Q22",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246527/ashray/partnerslogos/Q22.jpg",
+    "width": 400,
+    "height": 146,
+    "format": "jpg",
+    "bytes": 6808,
+    "originalBytes": 11111
+  },
+  "/images/partnerslogos/q23.jpg": {
+    "local": "/images/partnerslogos/q23.jpg",
+    "publicId": "ashray/partnerslogos/q23",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246528/ashray/partnerslogos/q23.jpg",
+    "width": 400,
+    "height": 198,
+    "format": "jpg",
+    "bytes": 11190,
+    "originalBytes": 15630
+  },
+  "/images/partnerslogos/q24.jpg": {
+    "local": "/images/partnerslogos/q24.jpg",
+    "publicId": "ashray/partnerslogos/q24",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246529/ashray/partnerslogos/q24.jpg",
+    "width": 400,
+    "height": 130,
+    "format": "jpg",
+    "bytes": 8057,
+    "originalBytes": 11399
+  },
+  "/images/partnerslogos/q25.jpg": {
+    "local": "/images/partnerslogos/q25.jpg",
+    "publicId": "ashray/partnerslogos/q25",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246530/ashray/partnerslogos/q25.jpg",
+    "width": 240,
+    "height": 240,
+    "format": "jpg",
+    "bytes": 8033,
+    "originalBytes": 11397
+  },
+  "/images/partnerslogos/q26.jpg": {
+    "local": "/images/partnerslogos/q26.jpg",
+    "publicId": "ashray/partnerslogos/q26",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246532/ashray/partnerslogos/q26.jpg",
+    "width": 351,
+    "height": 240,
+    "format": "jpg",
+    "bytes": 12541,
+    "originalBytes": 18293
+  },
+  "/images/partnerslogos/q27.jpg": {
+    "local": "/images/partnerslogos/q27.jpg",
+    "publicId": "ashray/partnerslogos/q27",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246533/ashray/partnerslogos/q27.jpg",
+    "width": 276,
+    "height": 240,
+    "format": "jpg",
+    "bytes": 9464,
+    "originalBytes": 14048
+  },
+  "/images/partnerslogos/q28.jpg": {
+    "local": "/images/partnerslogos/q28.jpg",
+    "publicId": "ashray/partnerslogos/q28",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246534/ashray/partnerslogos/q28.jpg",
+    "width": 335,
+    "height": 240,
+    "format": "jpg",
+    "bytes": 12348,
+    "originalBytes": 18293
+  },
+  "/images/partnerslogos/q29.jpg": {
+    "local": "/images/partnerslogos/q29.jpg",
+    "publicId": "ashray/partnerslogos/q29",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246534/ashray/partnerslogos/q29.jpg",
+    "width": 303,
+    "height": 240,
+    "format": "jpg",
+    "bytes": 8890,
+    "originalBytes": 12832
+  },
+  "/images/partnerslogos/q30.jpg": {
+    "local": "/images/partnerslogos/q30.jpg",
+    "publicId": "ashray/partnerslogos/q30",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246535/ashray/partnerslogos/q30.jpg",
+    "width": 400,
+    "height": 105,
+    "format": "jpg",
+    "bytes": 10321,
+    "originalBytes": 15957
+  },
+  "/images/partnerslogos/q31.jpg": {
+    "local": "/images/partnerslogos/q31.jpg",
+    "publicId": "ashray/partnerslogos/q31",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246536/ashray/partnerslogos/q31.jpg",
+    "width": 180,
+    "height": 240,
+    "format": "jpg",
+    "bytes": 7723,
+    "originalBytes": 11487
+  },
+  "/images/partnerslogos/q32.jpg": {
+    "local": "/images/partnerslogos/q32.jpg",
+    "publicId": "ashray/partnerslogos/q32",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246537/ashray/partnerslogos/q32.jpg",
+    "width": 198,
+    "height": 240,
+    "format": "jpg",
+    "bytes": 9476,
+    "originalBytes": 13034
+  },
+  "/images/partnerslogos/q33.jpg": {
+    "local": "/images/partnerslogos/q33.jpg",
+    "publicId": "ashray/partnerslogos/q33",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246537/ashray/partnerslogos/q33.jpg",
+    "width": 400,
+    "height": 65,
+    "format": "jpg",
+    "bytes": 4478,
+    "originalBytes": 6199
+  },
+  "/images/partnerslogos/q34.jpg": {
+    "local": "/images/partnerslogos/q34.jpg",
+    "publicId": "ashray/partnerslogos/q34",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246539/ashray/partnerslogos/q34.jpg",
+    "width": 400,
+    "height": 78,
+    "format": "jpg",
+    "bytes": 5925,
+    "originalBytes": 8833
+  },
+  "/images/partnerslogos/q35.jpg": {
+    "local": "/images/partnerslogos/q35.jpg",
+    "publicId": "ashray/partnerslogos/q35",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246539/ashray/partnerslogos/q35.jpg",
+    "width": 400,
+    "height": 126,
+    "format": "jpg",
+    "bytes": 8789,
+    "originalBytes": 11854
+  },
+  "/images/Pashu/img1.jpg": {
+    "local": "/images/Pashu/img1.jpg",
+    "publicId": "ashray/Pashu/img1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246541/ashray/Pashu/img1.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 276437,
+    "originalBytes": 307560
+  },
+  "/images/Pashu/img2.jpg": {
+    "local": "/images/Pashu/img2.jpg",
+    "publicId": "ashray/Pashu/img2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246542/ashray/Pashu/img2.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 219369,
+    "originalBytes": 246056
+  },
+  "/images/Pashu/img3.jpg": {
+    "local": "/images/Pashu/img3.jpg",
+    "publicId": "ashray/Pashu/img3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246543/ashray/Pashu/img3.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 239822,
+    "originalBytes": 266282
+  },
+  "/images/Pashu/img4.jpg": {
+    "local": "/images/Pashu/img4.jpg",
+    "publicId": "ashray/Pashu/img4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246546/ashray/Pashu/img4.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 239326,
+    "originalBytes": 266480
+  },
+  "/images/Pashu/img5.jpg": {
+    "local": "/images/Pashu/img5.jpg",
+    "publicId": "ashray/Pashu/img5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246547/ashray/Pashu/img5.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpg",
+    "bytes": 348589,
+    "originalBytes": 402880
+  },
+  "/images/Pashu/img6.jpg": {
+    "local": "/images/Pashu/img6.jpg",
+    "publicId": "ashray/Pashu/img6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246548/ashray/Pashu/img6.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 193669,
+    "originalBytes": 218231
+  },
+  "/images/Pashu/pashu.jpg": {
+    "local": "/images/Pashu/pashu.jpg",
+    "publicId": "ashray/Pashu/pashu",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246549/ashray/Pashu/pashu.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 103529,
+    "originalBytes": 134808
+  },
+  "/images/qr-code.jpeg": {
+    "local": "/images/qr-code.jpeg",
+    "publicId": "ashray/qr-code",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246550/ashray/qr-code.jpg",
+    "width": 695,
+    "height": 1031,
+    "format": "jpg",
+    "bytes": 98199,
+    "originalBytes": 173789
+  },
+  "/images/Sahara/img1.jpg": {
+    "local": "/images/Sahara/img1.jpg",
+    "publicId": "ashray/Sahara/img1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246551/ashray/Sahara/img1.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 288289,
+    "originalBytes": 324217
+  },
+  "/images/Sahara/img2.jpg": {
+    "local": "/images/Sahara/img2.jpg",
+    "publicId": "ashray/Sahara/img2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246553/ashray/Sahara/img2.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 288806,
+    "originalBytes": 325746
+  },
+  "/images/Sahara/img3.jpg": {
+    "local": "/images/Sahara/img3.jpg",
+    "publicId": "ashray/Sahara/img3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246555/ashray/Sahara/img3.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 250048,
+    "originalBytes": 276993
+  },
+  "/images/Sahara/img4.jpg": {
+    "local": "/images/Sahara/img4.jpg",
+    "publicId": "ashray/Sahara/img4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246556/ashray/Sahara/img4.jpg",
+    "width": 776,
+    "height": 1069,
+    "format": "jpg",
+    "bytes": 174465,
+    "originalBytes": 295786
+  },
+  "/images/Sahara/Sahara.jpg": {
+    "local": "/images/Sahara/Sahara.jpg",
+    "publicId": "ashray/Sahara/Sahara",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246557/ashray/Sahara/Sahara.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 120483,
+    "originalBytes": 155532
+  },
+  "/images/team/a2.jpeg": {
+    "local": "/images/team/a2.jpeg",
+    "publicId": "ashray/team/a2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246558/ashray/team/a2.jpg",
+    "width": 1247,
+    "height": 1600,
+    "format": "jpg",
+    "bytes": 80534,
+    "originalBytes": 167696
+  },
+  "/images/team/deepa-gupta.jpg": {
+    "local": "/images/team/deepa-gupta.jpg",
+    "publicId": "ashray/team/deepa-gupta",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246559/ashray/team/deepa-gupta.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 40824,
+    "originalBytes": 57105
+  },
+  "/images/team/deepak-karkera.jpg": {
+    "local": "/images/team/deepak-karkera.jpg",
+    "publicId": "ashray/team/deepak-karkera",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246561/ashray/team/deepak-karkera.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 37793,
+    "originalBytes": 54605
+  },
+  "/images/team/hiral-waghela.jpg": {
+    "local": "/images/team/hiral-waghela.jpg",
+    "publicId": "ashray/team/hiral-waghela",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246562/ashray/team/hiral-waghela.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 52636,
+    "originalBytes": 69740
+  },
+  "/images/team/kshitija-jadhav.jpg": {
+    "local": "/images/team/kshitija-jadhav.jpg",
+    "publicId": "ashray/team/kshitija-jadhav",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246563/ashray/team/kshitija-jadhav.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 36374,
+    "originalBytes": 52631
+  },
+  "/images/team/naresh-bhanushali.jpg": {
+    "local": "/images/team/naresh-bhanushali.jpg",
+    "publicId": "ashray/team/naresh-bhanushali",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246564/ashray/team/naresh-bhanushali.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 44043,
+    "originalBytes": 59848
+  },
+  "/images/team/pooja-pal.jpg": {
+    "local": "/images/team/pooja-pal.jpg",
+    "publicId": "ashray/team/pooja-pal",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246565/ashray/team/pooja-pal.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 39685,
+    "originalBytes": 56652
+  },
+  "/images/team/prachi-dhanawade.jpg": {
+    "local": "/images/team/prachi-dhanawade.jpg",
+    "publicId": "ashray/team/prachi-dhanawade",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246567/ashray/team/prachi-dhanawade.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 53906,
+    "originalBytes": 70277
+  },
+  "/images/team/varsha-sakhariya.jpg": {
+    "local": "/images/team/varsha-sakhariya.jpg",
+    "publicId": "ashray/team/varsha-sakhariya",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246568/ashray/team/varsha-sakhariya.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 58439,
+    "originalBytes": 76725
+  },
+  "/images/Volunteers.jpg": {
+    "local": "/images/Volunteers.jpg",
+    "publicId": "ashray/Volunteers",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246571/ashray/Volunteers.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 329993,
+    "originalBytes": 373303
+  },
+  "/images/Volunteers1.jpg": {
+    "local": "/images/Volunteers1.jpg",
+    "publicId": "ashray/Volunteers1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246572/ashray/Volunteers1.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 288289,
+    "originalBytes": 324217
+  },
+  "/images/Volunteers2.jpg": {
+    "local": "/images/Volunteers2.jpg",
+    "publicId": "ashray/Volunteers2",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246574/ashray/Volunteers2.jpg",
+    "width": 1600,
+    "height": 1131,
+    "format": "jpg",
+    "bytes": 319668,
+    "originalBytes": 398704
+  },
+  "/images/Volunteers3.jpg": {
+    "local": "/images/Volunteers3.jpg",
+    "publicId": "ashray/Volunteers3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246577/ashray/Volunteers3.jpg",
+    "width": 1350,
+    "height": 1080,
+    "format": "jpg",
+    "bytes": 298909,
+    "originalBytes": 338887
+  },
+  "/images/youtube.png": {
+    "local": "/images/youtube.png",
+    "publicId": "ashray/youtube",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246587/ashray/youtube.png",
+    "width": 1432,
+    "height": 1591,
+    "format": "png",
+    "bytes": 253579,
+    "originalBytes": 751040
+  },
+  "/images/ZeroHunger/Hunger.jpg": {
+    "local": "/images/ZeroHunger/Hunger.jpg",
+    "publicId": "ashray/ZeroHunger/Hunger",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246588/ashray/ZeroHunger/Hunger.jpg",
+    "width": 1600,
+    "height": 749,
+    "format": "jpg",
+    "bytes": 127726,
+    "originalBytes": 162675
+  },
+  "/images/ZeroHunger/Hunger1.jpg": {
+    "local": "/images/ZeroHunger/Hunger1.jpg",
+    "publicId": "ashray/ZeroHunger/Hunger1",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246590/ashray/ZeroHunger/Hunger1.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 324502,
+    "originalBytes": 409522
+  },
+  "/images/ZeroHunger/Hunger21.jpg": {
+    "local": "/images/ZeroHunger/Hunger21.jpg",
+    "publicId": "ashray/ZeroHunger/Hunger21",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246593/ashray/ZeroHunger/Hunger21.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 260178,
+    "originalBytes": 328053
+  },
+  "/images/ZeroHunger/Hunger3.jpg": {
+    "local": "/images/ZeroHunger/Hunger3.jpg",
+    "publicId": "ashray/ZeroHunger/Hunger3",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246594/ashray/ZeroHunger/Hunger3.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 226841,
+    "originalBytes": 282455
+  },
+  "/images/ZeroHunger/Hunger4.jpg": {
+    "local": "/images/ZeroHunger/Hunger4.jpg",
+    "publicId": "ashray/ZeroHunger/Hunger4",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246595/ashray/ZeroHunger/Hunger4.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 182829,
+    "originalBytes": 231206
+  },
+  "/images/ZeroHunger/Hunger5.jpg": {
+    "local": "/images/ZeroHunger/Hunger5.jpg",
+    "publicId": "ashray/ZeroHunger/Hunger5",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246597/ashray/ZeroHunger/Hunger5.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 260178,
+    "originalBytes": 328053
+  },
+  "/images/ZeroHunger/Hunger6.jpg": {
+    "local": "/images/ZeroHunger/Hunger6.jpg",
+    "publicId": "ashray/ZeroHunger/Hunger6",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246598/ashray/ZeroHunger/Hunger6.jpg",
+    "width": 1600,
+    "height": 1067,
+    "format": "jpg",
+    "bytes": 250813,
+    "originalBytes": 314957
+  },
+  "/images/ZeroHunger/Hunger7.jpg": {
+    "local": "/images/ZeroHunger/Hunger7.jpg",
+    "publicId": "ashray/ZeroHunger/Hunger7",
+    "secureUrl": "https://res.cloudinary.com/dtd7q0yi/image/upload/v1797246599/ashray/ZeroHunger/Hunger7.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpg",
+    "bytes": 262228,
+    "originalBytes": 326353
+  }
+}

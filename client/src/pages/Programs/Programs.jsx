@@ -11,7 +11,7 @@ const programs = [
     tag: "Education",
     icon: "school",
     link: "/programs/education",
-    image: "/images/education/Education1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246389/ashray/education/Education1.jpg",
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const programs = [
     tag: "Women Empowerment",
     icon: "diversity_3",
     link: "/programs/women-empowerment",
-    image: "/images/NariTarang/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246506/ashray/NariTarang/img1.jpg",
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const programs = [
     tag: "Food & Nutrition",
     icon: "restaurant",
     link: "/programs/zero-hunger-drive",
-    image: "/images/ZeroHunger/Hunger5.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246597/ashray/ZeroHunger/Hunger5.jpg",
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ const programs = [
     tag: "Clean Water",
     icon: "water_drop",
     link: "/programs/jal-project",
-    image: "/images/jal/jal2.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246493/ashray/jal/jal2.jpg",
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ const programs = [
     tag: "Orphan Care",
     icon: "house",
     link: "/programs/orphanage",
-    image: "/images/Ashray/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246333/ashray/Ashray/img1.jpg",
   },
   {
     id: 6,
@@ -56,7 +56,7 @@ const programs = [
     tag: "Medical",
     icon: "medical_services",
     link: "/programs/medical",
-    image: "/images/medical/img2.jpeg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246494/ashray/medical/img2.jpg",
   },
   {
     id: 7,
@@ -65,7 +65,7 @@ const programs = [
     tag: "Elderly Care",
     icon: "elderly",
     link: "/programs/old-age-home",
-    image: "/images/oldage/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246518/ashray/oldage/img1.jpg",
   },
   {
     id: 8,
@@ -74,7 +74,7 @@ const programs = [
     tag: "Animal Welfare",
     icon: "pets",
     link: "/programs/pashu-premi",
-    image: "/images/Pashu/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246541/ashray/Pashu/img1.jpg",
   },
 ];
 
@@ -99,8 +99,8 @@ function ProgramsStatic() {
     <main className="programs-page">
       <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile-photo.jpg" />
-          <img src="/images/banner.jpg" alt="Our Programs" />
+          <source media="(max-width: 768px)" srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246344/ashray/banner-mobile-photo.jpg" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" alt="Our Programs" />
         </picture>
       </section>
       {/* HERO */}

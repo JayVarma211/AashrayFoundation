@@ -4,12 +4,12 @@ import { Link } from "react-router-dom";
 import "./Education.css";
 
 const galleryImages = [
-  { id: 1, src: "/images/education/Education2.jpg", alt: "Education Support" },
-  { id: 2, src: "/images/education/Education3.jpg", alt: "Children Learning" },
-  { id: 3, src: "/images/education/Education4.jpg", alt: "School Activities" },
-  { id: 4, src: "/images/education/Education5.jpg", alt: "Educational Materials" },
-  { id: 5, src: "/images/education/Education6.jpg", alt: "Classroom Support" },
-  { id: 6, src: "/images/education/Education78.jpg", alt: "Students Learning" },
+  { id: 1, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246392/ashray/education/Education2.jpg", alt: "Education Support" },
+  { id: 2, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246393/ashray/education/Education3.jpg", alt: "Children Learning" },
+  { id: 3, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246394/ashray/education/Education4.jpg", alt: "School Activities" },
+  { id: 4, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246396/ashray/education/Education5.jpg", alt: "Educational Materials" },
+  { id: 5, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246397/ashray/education/Education6.jpg", alt: "Classroom Support" },
+  { id: 6, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246399/ashray/education/Education78.jpg", alt: "Students Learning" },
 ];
 
 const missions = [
@@ -49,7 +49,7 @@ function EducationStatic() {
     return () => observer.disconnect();
   }, []);
 
-  return ( <div className="education-page" style={{ '--hero-img': 'url(/images/education/Education2.jpg)' }}>
+  return ( <div className="education-page" style={{ '--hero-img': 'url(https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246392/ashray/education/Education2.jpg)' }}>
    
       {/* HERO */}
       <section className="detail-hero">
@@ -86,7 +86,7 @@ function EducationStatic() {
             </div>
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
-                <img src="/images/education/Education1.jpg" alt="Students Learning" />
+                <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246389/ashray/education/Education1.jpg" alt="Students Learning" />
               </div>
             </div>
           </div>

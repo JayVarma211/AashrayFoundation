@@ -15,7 +15,7 @@ const stories = [
     description:
       "Through our community initiatives, individuals facing difficult circumstances received the resources, guidance, and opportunities needed to rebuild their lives and move towards a brighter future.",
     image:
-      "/images/Volunteers1.jpg",
+      "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246572/ashray/Volunteers1.jpg",
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ const stories = [
     description:
       "Project JAL has successfully implemented solar-powered filtration plants in the drought-hit regions of Rajasthan, serving over 2000 families.",
     image:
-      "/images/Volunteers2.jpg",
+      "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246574/ashray/Volunteers2.jpg",
   },
   {
     id: 3,
@@ -35,7 +35,7 @@ const stories = [
     description:
       "Meet our longest-serving volunteer, Arun, who has dedicated his weekends for 5 years to ensuring the residents of Sahara never feel alone.",
     image:
-      "/images/Volunteers3.jpg",
+      "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246577/ashray/Volunteers3.jpg",
   },
 ];
 
@@ -84,49 +84,49 @@ const allProjects = [
     title: "Project Vidhyalay",
     desc: "Education initiatives for underprivileged children.",
     tag: "Education",
-    image: "/images/education/Education1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246389/ashray/education/Education1.jpg",
   },
   {
     id: 2,
     title: "Zero Hunger Drive",
     desc: "Eradicating hunger through food distribution and nutrition programs.",
     tag: "Food & Nutrition",
-    image: "/images/ZeroHunger/Hunger5.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246597/ashray/ZeroHunger/Hunger5.jpg",
   },
   {
     id: 3,
     title: "Project JAL",
     desc: "Clean water access for rural communities through conservation and filtration.",
     tag: "Clean Water",
-    image: "/images/jal/jal2.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246493/ashray/jal/jal2.jpg",
   },
   {
     id: 4,
     title: "Project Nari Tarang",
     desc: "Empowering women with education, skills, and self-reliance opportunities.",
     tag: "Women Empowerment",
-    image: "/images/NariTarang/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246506/ashray/NariTarang/img1.jpg",
   },
   {
     id: 5,
     title: "Project Ashray ka Aashra",
     desc: "Ashray Ka Aashra - comprehensive care for orphaned children.",
     tag: "Orphan Care",
-    image: "/images/Ashray/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246333/ashray/Ashray/img1.jpg",
   },
   {
     id: 6,
     title: "Project Sahara",
     desc: "Creating opportunities for self-reliance.",
     tag: "Disability Support",
-    image: "/images/Sahara/img2.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246553/ashray/Sahara/img2.jpg",
   },
   {
     id: 7,
     title: "Project Ashray ka Aashram",
     desc: "Dignified support and homes for the elderly.",
     tag: "Elderly Care",
-    image: "/images/oldage/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246518/ashray/oldage/img1.jpg",
   },
 
    {
@@ -134,7 +134,7 @@ const allProjects = [
     title: "Project Pashu Premi",
     desc: "Providing care, rescue, and protection for stray and vulnerable animals.",
     tag: "Animal Welfare",
-    image: "/images/Pashu/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246541/ashray/Pashu/img1.jpg",
   },
 ];
 
@@ -169,10 +169,10 @@ function StaticHome() {
   <picture>
     <source
       media="(max-width: 768px)"
-      srcSet="/images/banner-mobile-photo.jpg"
+      srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246344/ashray/banner-mobile-photo.jpg"
     />
     <img
-      src="/images/banner.jpg" 
+      src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" 
       alt="Ashray for Life Foundation volunteers"
     />
   </picture>
@@ -202,7 +202,7 @@ function StaticHome() {
           <div className="hero-image-col">
             <div className="hero-image-frame">
               <img
-                src="/images/banner1.jpg"
+                src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246386/ashray/banner1.jpg"
                 alt="Children smiling"
                 loading="lazy"
               />
@@ -332,7 +332,7 @@ function StaticHome() {
             </div>
           </div>
           <div className="reveal mv-image-wrap-new">
-            <img src="/images/mission-bg.jpg" alt="Our mission in action" loading="lazy" />
+            <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246501/ashray/mission-bg.jpg" alt="Our mission in action" loading="lazy" />
           </div>
         </div>
       </section>

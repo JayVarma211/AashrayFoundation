@@ -4,12 +4,12 @@ import { Link } from "react-router-dom";
 import "./Orphanage.css";
 
 const galleryImages = [
-  { id: 1, src: "/images/Ashray/img1.jpg", alt: "Ashray Project" },
-  { id: 2, src: "/images/Ashray/img2.jpg", alt: "Ashray Project" },
-  { id: 3, src: "/images/Ashray/img3.jpg", alt: "Ashray Project" },
-  { id: 4, src: "/images/Ashray/img4.jpg", alt: "Ashray Project" },
-  { id: 5, src: "/images/Ashray/img5.jpg", alt: "Ashray Project" },
-  { id: 6, src: "/images/Ashray/img6.jpg", alt: "Ashray Project" },
+  { id: 1, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246333/ashray/Ashray/img1.jpg", alt: "Ashray Project" },
+  { id: 2, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246334/ashray/Ashray/img2.jpg", alt: "Ashray Project" },
+  { id: 3, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246335/ashray/Ashray/img3.jpg", alt: "Ashray Project" },
+  { id: 4, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246337/ashray/Ashray/img4.jpg", alt: "Ashray Project" },
+  { id: 5, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246339/ashray/Ashray/img5.jpg", alt: "Ashray Project" },
+  { id: 6, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246341/ashray/Ashray/img6.jpg", alt: "Ashray Project" },
 ];
 
 
@@ -51,7 +51,7 @@ function OrphanageStatic() {
   }, []);
 
   return (
-    <div className="orphanage-page" style={{ '--hero-img': 'url("/images/Ashray/img2.jpg")' }}>
+    <div className="orphanage-page" style={{ '--hero-img': 'url("https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246334/ashray/Ashray/img2.jpg")' }}>
       {/* HERO */}
       <section className="detail-hero">
         <div className="detail-hero-shape detail-hero-shape--1" />
@@ -94,7 +94,7 @@ function OrphanageStatic() {
             </div>
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
-                <img src="/images/Ashray/img1.jpg" alt="Children at shelter" />
+                <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246333/ashray/Ashray/img1.jpg" alt="Children at shelter" />
               </div>
             </div>
           </div>

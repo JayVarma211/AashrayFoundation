@@ -14,7 +14,7 @@ export const settings = [
     value: {
       name: "Ashray for Life Foundation",
       shortName: "AFLF",
-      logo: "/images/Ashray Foundation logo.png",
+      logo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246342/ashray/Ashray-Foundation-logo.png",
       tagline: "Sampoorn Samaj Seva — holistic social service.",
       foundedYear: 2022,
       founder: "Mr. Naresh Bhanushali",
@@ -44,7 +44,7 @@ export const settings = [
     is_public: true,
     value: {
       upiId: "ashrayforlifefoundation@upi",
-      qrImage: "/images/qr-code.jpeg",
+      qrImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246550/ashray/qr-code.jpg",
       presets: [500, 1000, 2500, 5000, 10000],
       note: "Every rupee is audited and reported to donors.",
     },
@@ -131,10 +131,13 @@ export const settings = [
       defaultTitle: "Ashray for Life Foundation — Sampoorn Samaj Seva",
       defaultDescription:
         "Ashray for Life Foundation (AFLF) is an NGO founded in 2022 in Vadodara, Gujarat, working across education, hunger, water, women empowerment, orphan care, medical aid and old-age care.",
-      ogImage: "/images/banner.jpg",
+      ogImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg",
     },
   },
 ];
+
+const CLOUD_NAME = process.env.CLOUDINARY_CLOUD_NAME || "dtd7q0yi";
+const CLOUD = `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/f_auto,q_auto,w_1600,c_limit`;
 
 const PROJECTS = [
   {
@@ -142,56 +145,56 @@ const PROJECTS = [
     description: "Education initiatives for underprivileged children.",
     tag: "Education",
     link: "/programs/education",
-    image: "/images/education/Education1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246389/ashray/education/Education1.jpg",
   },
   {
     title: "Zero Hunger Drive",
     description: "Eradicating hunger through food distribution and nutrition programs.",
     tag: "Food & Nutrition",
     link: "/programs/zero-hunger-drive",
-    image: "/images/ZeroHunger/Hunger5.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246597/ashray/ZeroHunger/Hunger5.jpg",
   },
   {
     title: "Project JAL",
     description: "Clean water access for rural communities through conservation and filtration.",
     tag: "Clean Water",
     link: "/programs/jal-project",
-    image: "/images/jal/jal2.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246493/ashray/jal/jal2.jpg",
   },
   {
     title: "Project Nari Tarang",
     description: "Empowering women with education, skills, and self-reliance opportunities.",
     tag: "Women Empowerment",
     link: "/programs/women-empowerment",
-    image: "/images/NariTarang/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246506/ashray/NariTarang/img1.jpg",
   },
   {
     title: "Project Ashray ka Aashra",
     description: "Comprehensive care for orphaned children.",
     tag: "Orphan Care",
     link: "/programs/orphanage",
-    image: "/images/Ashray/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246333/ashray/Ashray/img1.jpg",
   },
   {
     title: "Project Sahara",
     description: "Creating opportunities for self-reliance.",
     tag: "Disability Support",
     link: "/programs/old-age-home",
-    image: "/images/Sahara/img2.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246553/ashray/Sahara/img2.jpg",
   },
   {
     title: "Project Ashray ka Aashram",
     description: "Dignified support and homes for the elderly.",
     tag: "Elderly Care",
     link: "/programs/old-age-home",
-    image: "/images/oldage/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246518/ashray/oldage/img1.jpg",
   },
   {
     title: "Project Pashu Premi",
     description: "Providing care, rescue, and protection for stray and vulnerable animals.",
     tag: "Animal Welfare",
     link: "/programs/pashu-premi",
-    image: "/images/Pashu/img1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246541/ashray/Pashu/img1.jpg",
   },
 ];
 
@@ -237,7 +240,7 @@ const STORIES = [
     title: "From Support to Self-Reliance",
     description:
       "Through our community initiatives, individuals facing difficult circumstances received the resources, guidance, and opportunities needed to rebuild their lives and move towards a brighter future.",
-    image: "/images/Volunteers1.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246572/ashray/Volunteers1.jpg",
   },
   {
     tag: "Project News",
@@ -245,7 +248,7 @@ const STORIES = [
     title: "Sustainable water solutions reach 5 new villages",
     description:
       "Project JAL has successfully implemented solar-powered filtration plants in the drought-hit regions of Rajasthan, serving over 2000 families.",
-    image: "/images/Volunteers2.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246574/ashray/Volunteers2.jpg",
   },
   {
     tag: "Volunteer Spotlight",
@@ -253,7 +256,7 @@ const STORIES = [
     title: "Finding purpose in the golden years of others",
     description:
       "Meet our longest-serving volunteer, Arun, who has dedicated his weekends for 5 years to ensuring the residents of Sahara never feel alone.",
-    image: "/images/Volunteers3.jpg",
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246577/ashray/Volunteers3.jpg",
   },
 ];
 
@@ -262,7 +265,7 @@ const PARTNER_LOGOS = [
   "q30.jpg", "q31.jpg", "q32.jpg", "q33.jpg", "q34.jpg", "q35.jpg",
 ].map((file, index) => ({
   data: { name: `Partner ${index + 1}` },
-  image: `/images/partnerslogos/${file}`,
+  image: `${CLOUD}/ashray/partnerslogos/${file}`,
 }));
 
 const SECTORS = [
@@ -327,14 +330,14 @@ const DOCUMENTS = [
 ];
 
 const TEAM = [
-  { name: "Mr. Naresh Bhanushali", role: "President", image: "/images/team/naresh-bhanushali.jpg" },
-  { name: "Mr. Mihir Shah", role: "Secretary", image: "/images/team/a2.jpeg" },
-  { name: "Mrs. Prachi Dhanawade", role: "Accounts Executive", image: "/images/team/prachi-dhanawade.jpg" },
-  { name: "Mr. Deepak Karkera", role: "Team Member", image: "/images/team/deepak-karkera.jpg" },
-  { name: "Mrs. Kshitija Jadhav", role: "Team Member", image: "/images/team/kshitija-jadhav.jpg" },
-  { name: "Mrs. Varsha Sakhariya", role: "Team Member", image: "/images/team/varsha-sakhariya.jpg" },
-  { name: "Mrs. Pooja Pal", role: "Team Member", image: "/images/team/pooja-pal.jpg" },
-  { name: "Miss. Hiral Waghela", role: "Team Member", image: "/images/team/hiral-waghela.jpg" },
+  { name: "Mr. Naresh Bhanushali", role: "President", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246564/ashray/team/naresh-bhanushali.jpg" },
+  { name: "Mr. Mihir Shah", role: "Secretary", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246558/ashray/team/a2.jpg" },
+  { name: "Mrs. Prachi Dhanawade", role: "Accounts Executive", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246567/ashray/team/prachi-dhanawade.jpg" },
+  { name: "Mr. Deepak Karkera", role: "Team Member", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246561/ashray/team/deepak-karkera.jpg" },
+  { name: "Mrs. Kshitija Jadhav", role: "Team Member", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246563/ashray/team/kshitija-jadhav.jpg" },
+  { name: "Mrs. Varsha Sakhariya", role: "Team Member", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246568/ashray/team/varsha-sakhariya.jpg" },
+  { name: "Mrs. Pooja Pal", role: "Team Member", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246565/ashray/team/pooja-pal.jpg" },
+  { name: "Miss. Hiral Waghela", role: "Team Member", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246562/ashray/team/hiral-waghela.jpg" },
 ];
 
 const PROGRAM_PAGES = [
@@ -345,9 +348,9 @@ const PROGRAM_PAGES = [
     heading: "Education for All, Hope for Every Child",
     description:
       "Breaking the cycle of illiteracy and poverty by ensuring every underprivileged child has access to quality education.",
-    image: "/images/education/Education2.jpg",
-    introImage: "/images/education/Education1.jpg",
-    gallery: ["Education2.jpg", "Education3.jpg", "Education4.jpg", "Education5.jpg", "Education6.jpg", "Education78.jpg"].map((f) => `/images/education/${f}`),
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246392/ashray/education/Education2.jpg",
+    introImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246389/ashray/education/Education1.jpg",
+    gallery: ["Education2.jpg", "Education3.jpg", "Education4.jpg", "Education5.jpg", "Education6.jpg", "Education78.jpg"].map((f) => `${CLOUD}/ashray/education/${f}`),
     stats: [
       { value: "500+", label: "Children Educated" },
       { value: "200+", label: "Women Empowered" },
@@ -362,9 +365,9 @@ const PROGRAM_PAGES = [
     heading: "Empowering Women, Strengthening Communities",
     description:
       "Skills, confidence and opportunities so every woman can lead an independent and dignified life.",
-    image: "/images/NariTarang/img1.jpg",
-    introImage: "/images/NariTarang/img2.jpg",
-    gallery: ["img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "img6.jpg"].map((f) => `/images/NariTarang/${f}`),
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246506/ashray/NariTarang/img1.jpg",
+    introImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246507/ashray/NariTarang/img2.jpg",
+    gallery: ["img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "img6.jpg"].map((f) => `${CLOUD}/ashray/NariTarang/${f}`),
     stats: [
       { value: "1,200+", label: "Women Trained" },
       { value: "80+", label: "Self-Help Groups" },
@@ -379,9 +382,9 @@ const PROGRAM_PAGES = [
     heading: "No One Should Sleep Hungry",
     description:
       "Nutritious meals, ration support and nutrition programmes for families facing food insecurity.",
-    image: "/images/ZeroHunger/Hunger5.jpg",
-    introImage: "/images/ZeroHunger/Hunger1.jpg",
-    gallery: ["Hunger1.jpg", "Hunger3.jpg", "Hunger4.jpg", "Hunger5.jpg", "Hunger6.jpg", "Hunger7.jpg"].map((f) => `/images/ZeroHunger/${f}`),
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246597/ashray/ZeroHunger/Hunger5.jpg",
+    introImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246590/ashray/ZeroHunger/Hunger1.jpg",
+    gallery: ["Hunger1.jpg", "Hunger3.jpg", "Hunger4.jpg", "Hunger5.jpg", "Hunger6.jpg", "Hunger7.jpg"].map((f) => `${CLOUD}/ashray/ZeroHunger/${f}`),
     stats: [
       { value: "50,000+", label: "Meals Served" },
       { value: "2,000+", label: "Families Supported" },
@@ -396,9 +399,9 @@ const PROGRAM_PAGES = [
     heading: "Clean Water, Healthier Communities",
     description:
       "Water conservation, filtration and access programmes that bring safe water within reach.",
-    image: "/images/jal/jal2.jpg",
-    introImage: "/images/jal/jal.jpg",
-    gallery: ["jal.jpg", "jal2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "imgjal1.jpg"].map((f) => `/images/jal/${f}`),
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246493/ashray/jal/jal2.jpg",
+    introImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246491/ashray/jal/jal.jpg",
+    gallery: ["jal.jpg", "jal2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "imgjal1.jpg"].map((f) => `${CLOUD}/ashray/jal/${f}`),
     stats: [
       { value: "5", label: "Villages Served" },
       { value: "2,000+", label: "Families Reached" },
@@ -413,9 +416,9 @@ const PROGRAM_PAGES = [
     heading: "A Safe Home and a Brighter Tomorrow",
     description:
       "Shelter, education and emotional support for orphaned and vulnerable children.",
-    image: "/images/Ashray/img1.jpg",
-    introImage: "/images/Ashray/img2.jpg",
-    gallery: ["img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "img6.jpg"].map((f) => `/images/Ashray/${f}`),
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246333/ashray/Ashray/img1.jpg",
+    introImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246334/ashray/Ashray/img2.jpg",
+    gallery: ["img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "img6.jpg"].map((f) => `${CLOUD}/ashray/Ashray/${f}`),
     stats: [
       { value: "120+", label: "Children Cared For" },
       { value: "6", label: "Care Homes" },
@@ -430,9 +433,9 @@ const PROGRAM_PAGES = [
     heading: "Life-Saving Care for Those Who Cannot Afford It",
     description:
       "Medical camps, surgery support and critical care for families with no means to pay.",
-    image: "/images/medical/img2.jpeg",
-    introImage: "/images/medical/img3.jpeg",
-    gallery: ["img2.jpeg", "img3.jpeg", "img4.jpg", "img5.jpeg", "img6.jpeg"].map((f) => `/images/medical/${f}`),
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246494/ashray/medical/img2.jpg",
+    introImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246495/ashray/medical/img3.jpg",
+    gallery: ["img2.jpeg", "img3.jpeg", "img4.jpg", "img5.jpeg", "img6.jpeg"].map((f) => `${CLOUD}/ashray/medical/${f}`),
     stats: [
       { value: "800+", label: "Patients Treated" },
       { value: "60+", label: "Surgeries Supported" },
@@ -447,9 +450,9 @@ const PROGRAM_PAGES = [
     heading: "Dignity and Companionship in the Golden Years",
     description:
       "Safe shelter, healthcare and companionship for elderly people who have nowhere else to turn.",
-    image: "/images/oldage/img1.jpg",
-    introImage: "/images/oldage/img2.jpg",
-    gallery: ["img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "img6.jpg"].map((f) => `/images/oldage/${f}`),
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246518/ashray/oldage/img1.jpg",
+    introImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246519/ashray/oldage/img2.jpg",
+    gallery: ["img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "img6.jpg"].map((f) => `${CLOUD}/ashray/oldage/${f}`),
     stats: [
       { value: "90+", label: "Elders Supported" },
       { value: "3", label: "Care Centres" },
@@ -464,9 +467,9 @@ const PROGRAM_PAGES = [
     heading: "Compassion for Every Paw",
     description:
       "Rescue, treatment and rehabilitation for stray and injured animals.",
-    image: "/images/Pashu/img1.jpg",
-    introImage: "/images/Pashu/img2.jpg",
-    gallery: ["img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "img6.jpg"].map((f) => `/images/Pashu/${f}`),
+    image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246541/ashray/Pashu/img1.jpg",
+    introImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246542/ashray/Pashu/img2.jpg",
+    gallery: ["img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg", "img5.jpg", "img6.jpg"].map((f) => `${CLOUD}/ashray/Pashu/${f}`),
     stats: [
       { value: "1,500+", label: "Animals Rescued" },
       { value: "400+", label: "Sterilisations" },
@@ -476,7 +479,7 @@ const PROGRAM_PAGES = [
   },
 ];
 
-const GALLERY_IMAGE_BASE = "/images/gallery";
+const GALLERY_IMAGE_BASE = `${CLOUD}/ashray/gallery`;
 
 function programSections(program) {
   return [
@@ -533,8 +536,8 @@ export const pages = [
     sections: [
       {
         type: "banner",
-        image: "/images/banner.jpg",
-        mobileImage: "/images/banner-mobile-photo.jpg",
+        image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg",
+        mobileImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246344/ashray/banner-mobile-photo.jpg",
         image_alt: "Ashray for Life Foundation volunteers",
       },
       {
@@ -543,7 +546,7 @@ export const pages = [
         heading: "Creating A Better Future Together",
         subheading:
           "We are dedicated to providing sustainable support for those in need, bridging the gap between hope and reality through community-driven initiatives.",
-        image: "/images/banner1.jpg",
+        image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246386/ashray/banner1.jpg",
         image_alt: "Children smiling",
         settings: {
           headingPrefix: "Creating A Better ",
@@ -597,7 +600,7 @@ export const pages = [
       {
         type: "missionVision",
         heading: "Our Mission & Our Vision",
-        image: "/images/mission-bg.jpg",
+        image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246501/ashray/mission-bg.jpg",
         settings: { headingWhite: "Our Mission & ", headingAccent: "Our Vision" },
         items: [
           {
@@ -688,7 +691,7 @@ export const pages = [
     seo_description:
       "Founded in 2022 in Vadodara, Gujarat, AFLF works across seven sectors of social development with 100% transparency.",
     sections: [
-      { type: "banner", image: "/images/banner.jpg", mobileImage: "/images/banner-mobile-photo.jpg", image_alt: "About Us" },
+      { type: "banner", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg", mobileImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246344/ashray/banner-mobile-photo.jpg", image_alt: "About Us" },
       {
         type: "hero",
         eyebrow: "About Us",
@@ -734,7 +737,7 @@ export const pages = [
         heading: "Mr. Naresh Bhanushali",
         body:
           "Shri Naresh Bhanushali, the founder of Ashray for Life Foundation (AFLF), is a passionate social worker from Vadodara, Gujarat. His vision is to create a self-sustaining and inclusive support system for the most vulnerable members of society.\n\nUnder his leadership, AFLF has grown from a vision into a movement that touches lives across all seven sectors of social impact.",
-        image: "/images/team/naresh-bhanushali.jpg",
+        image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246564/ashray/team/naresh-bhanushali.jpg",
         settings: { cta: { label: "Meet Our Team", to: "/about/management-team" } },
       },
     ],
@@ -779,7 +782,7 @@ export const pages = [
     seo_description:
       "Education, women empowerment, zero hunger, clean water, orphan care, medical aid, old-age care and animal welfare.",
     sections: [
-      { type: "banner", image: "/images/banner.jpg", mobileImage: "/images/banner-mobile-photo.jpg", image_alt: "Our Programs" },
+      { type: "banner", image: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg", mobileImage: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246344/ashray/banner-mobile-photo.jpg", image_alt: "Our Programs" },
       {
         type: "hero",
         eyebrow: "Our Initiatives",

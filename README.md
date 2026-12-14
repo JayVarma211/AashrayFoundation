@@ -7,7 +7,7 @@ database-backed content layer and admin API on Neon.
 
 - **Frontend:** React 18, React Router 6, Vite 5
 - **Database:** Neon Postgres
-- **Files:** Neon Object Storage (S3-compatible, public-read bucket)
+- **Images:** Cloudinary (`ashray` folder), signed direct uploads
 - **API:** Vercel serverless functions (source in `server/`, adapter in `api/`)
 
 ## Structure
@@ -18,7 +18,7 @@ api/
 client/
   index.html           Vite entry
   vite.config.js       Vite config (proxy /api → localhost:8787)
-  public/              images, PDFs
+  public/              documents + robots.txt (images live in Cloudinary)
   src/                 React app
     components/        Navbar, Footer, Partners, Hero, Gallery, …
     pages/             Home, About, Programs, Gallery, Donate, …
@@ -55,6 +55,7 @@ npm run dev:api      # API only
 npm run build        # → client/dist
 npm run db:schema    # apply server/db/schema.sql
 npm run db:seed      # seed the website content
+npm run media:migrate # compress + upload client/public images to Cloudinary
 ```
 
 One `package.json` and one `node_modules` at the root cover both the client and

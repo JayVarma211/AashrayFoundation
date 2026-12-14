@@ -4,12 +4,10 @@ import { Link } from "react-router-dom";
 import "./Medical.css";
 
 const galleryImages = [
-  { id: 1, src: "/images/Sahara/img1.jpg", alt: "Medical care" },
-  { id: 2, src: "/images/Sahara/img2.jpg", alt: "Surgery support" },
-  { id: 3, src: "/images/Sahara/img3.jpg", alt: "Hospital care" },
-  // { id: 4, src: "/images/Sahara/img4.jpg", alt: "Child healthcare" },
-  // { id: 5, src: "/images/Sahara/img5.jpg", alt: "Medical treatment" },
-  // { id: 6, src: "/images/Sahara/img6.jpg", alt: "Hope and healing" },
+  { id: 1, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246551/ashray/Sahara/img1.jpg", alt: "Medical care" },
+  { id: 2, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246553/ashray/Sahara/img2.jpg", alt: "Surgery support" },
+  { id: 3, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246555/ashray/Sahara/img3.jpg", alt: "Hospital care" },
+  // { id: 4, src: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246556/ashray/Sahara/img4.jpg", alt: "Child healthcare" },
 ];
 
 const missions = [
@@ -50,7 +48,7 @@ function MedicalStatic() {
   }, []);
 
   return (
-    <div className="medical-page" style={{ '--hero-img': 'url(/images/medical/img3.jpeg)' }}>
+    <div className="medical-page" style={{ '--hero-img': 'url(https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246495/ashray/medical/img3.jpg)' }}>
       {/* HERO */}
       <section className="detail-hero">
         <div className="detail-hero-shape detail-hero-shape--1" />
@@ -95,7 +93,7 @@ function MedicalStatic() {
             <div className="detail-intro-image">
               <div className="detail-image-frame glass">
                 <img
-                  src="/images/Sahara/img4.jpg"
+                  src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246556/ashray/Sahara/img4.jpg"
                   alt="Medical care"
                 />
               </div>

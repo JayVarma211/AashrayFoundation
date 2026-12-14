@@ -7,6 +7,7 @@
  */
 import { neon } from "@neondatabase/serverless";
 import { hashPassword } from "../api/_lib/auth.js";
+import { publicIdFromUrl, withTransform, TRANSFORMS } from "../api/_lib/cloudinary.js";
 import { pages, settings } from "./seed-data.js";
 
 if (!process.env.DATABASE_URL) {
@@ -24,12 +25,15 @@ async function ensureMedia(url, alt) {
   if (!url) return null;
   if (mediaCache.has(url)) return mediaCache.get(url);
 
-  const key = `legacy:${url}`;
+  const isCloudinary = url.startsWith("https://res.cloudinary.com/");
+  const key = isCloudinary ? publicIdFromUrl(url) : `legacy:${url}`;
   const kind = /\.pdf($|\?)/i.test(url) ? "pdf" : "image";
+  const thumb = isCloudinary ? withTransform(url, TRANSFORMS.thumb) : null;
+
   const [row] = await sql`
-    insert into media (storage_key, url, kind, source, alt)
-    values (${key}, ${url}, ${kind}, ${"legacy"}, ${alt ?? null})
-    on conflict (storage_key) do update set url = excluded.url
+    insert into media (storage_key, url, thumb_url, kind, source, alt)
+    values (${key}, ${url}, ${thumb}, ${kind}, ${isCloudinary ? "cloudinary" : "legacy"}, ${alt ?? null})
+    on conflict (storage_key) do update set url = excluded.url, thumb_url = excluded.thumb_url
     returning id
   `;
   mediaCache.set(url, row.id);

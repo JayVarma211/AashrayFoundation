@@ -3,15 +3,15 @@ import { useState } from "react";
 import "./ManagementTeam.css";
 
 const teamMembers = [
-  { id: 1, name: "Mr. Naresh Bhanushali", role: "President", photo: "/images/team/naresh-bhanushali.jpg" },
-  { id: 2, name: "Mr. Mihir Shah", role: "Secretary", photo: "/images/team/a2.jpeg" },
-  { id: 4, name: "Mrs. Prachi Dhanawade", role: "Accounts Executive", photo: "/images/team/prachi-dhanawade.jpg" },
-  { id: 5, name: "Mr. Deepak Karkera", role: "Team Member", photo: "/images/team/deepak-karkera.jpg" },
+  { id: 1, name: "Mr. Naresh Bhanushali", role: "President", photo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246564/ashray/team/naresh-bhanushali.jpg" },
+  { id: 2, name: "Mr. Mihir Shah", role: "Secretary", photo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246558/ashray/team/a2.jpg" },
+  { id: 4, name: "Mrs. Prachi Dhanawade", role: "Accounts Executive", photo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246567/ashray/team/prachi-dhanawade.jpg" },
+  { id: 5, name: "Mr. Deepak Karkera", role: "Team Member", photo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246561/ashray/team/deepak-karkera.jpg" },
   
-  { id: 7, name: "Mrs. Kshitija Jadhav", role: "Team Member", photo: "/images/team/kshitija-jadhav.jpg" },
-  { id: 8, name: "Mrs. Varsha Sakhariya", role: "Team Member", photo: "/images/team/varsha-sakhariya.jpg" },
-  { id: 9, name: "Mrs. Pooja Pal", role: "Team Member", photo: "/images/team/pooja-pal.jpg" },
-  { id: 10, name: "Miss. Hiral Waghela", role: "Team Member", photo: "/images/team/hiral-waghela.jpg" },
+  { id: 7, name: "Mrs. Kshitija Jadhav", role: "Team Member", photo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246563/ashray/team/kshitija-jadhav.jpg" },
+  { id: 8, name: "Mrs. Varsha Sakhariya", role: "Team Member", photo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246568/ashray/team/varsha-sakhariya.jpg" },
+  { id: 9, name: "Mrs. Pooja Pal", role: "Team Member", photo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246565/ashray/team/pooja-pal.jpg" },
+  { id: 10, name: "Miss. Hiral Waghela", role: "Team Member", photo: "https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246562/ashray/team/hiral-waghela.jpg" },
 ];
 
 const initials = (name) => {
@@ -28,8 +28,8 @@ function ManagementTeamStatic() {
     <main className="management-page">
       {/* <section className="bsct-home-hero-section">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/images/banner-mobile2.png" />
-          <img src="/images/banner.jpg" alt="Management Team" />
+          <source media="(max-width: 768px)" srcSet="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246358/ashray/banner-mobile2.jpg" />
+          <img src="https://res.cloudinary.com/dtd7q0yi/image/upload/f_auto,q_auto,w_1600,c_limit/v1797246384/ashray/banner.jpg" alt="Management Team" />
         </picture>
       </section> */}
       {/* HERO */}
